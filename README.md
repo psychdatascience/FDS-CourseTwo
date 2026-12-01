@@ -1,12 +1,53 @@
 # FDS-CourseTwo: Foundations of Data Science II
 
-The second course in data science for psychology students (**FDS-II, PSY 371F**). It reviews the tools of the first course and then moves on to data wrangling, simulation, regression, machine learning, time series, SQL and AI, ending with a seven-part series that builds neural networks from scratch.
+The second course in data science for psychology students (**FDS-II, PSY 371F**). It starts by reviewing the tools of the first course, then covers data wrangling, simulation, regression, machine learning, time series, databases and AI, and ends with a seven-part series that builds every major kind of neural network from scratch.
 
-Everything is taught through **Jupyter notebooks** that you run, change and extend yourself.
+Everything is taught through **Jupyter notebooks**: short explanations, code you run and change yourself, and exercises with solutions.
+
+## What you will be able to do
+
+- work like a data scientist: the terminal, Git and GitHub, Jupyter;
+- load, clean, reshape and combine real datasets with pandas;
+- make clear single and multi-panel figures with matplotlib and seaborn;
+- simulate a process, fit a regression and judge its fit;
+- train and evaluate machine-learning models, and recognise overfitting;
+- analyse time series and query databases with SQL;
+- use large language models from Python;
+- explain, and write from scratch, the neural networks behind modern AI.
+
+## Course map
+
+```mermaid
+flowchart LR
+    A[Tools<br/>terminal, Git, Jupyter] --> B[Python review<br/>NumPy]
+    B --> C[Visualisation<br/>matplotlib, seaborn]
+    B --> D[Working with data<br/>pandas, wrangling]
+    C --> E[Models<br/>simulation, regression]
+    D --> E
+    E --> F[Machine learning]
+    E --> G[Time series]
+    D --> H[Databases<br/>SQL]
+    F --> I[AI<br/>language models]
+    F --> J[Neural networks<br/>from scratch]
+    G --> J
+```
 
 ---
 
 ## Getting started
+
+### Option 1: in your browser, nothing to install
+
+Click an **Open in Colab** badge in the tables below: the notebook opens in Google Colab and runs on Google's computers (a Google account is needed). The neural-network tutorials (28 to 34) need nothing else.
+
+Tutorials that read files from the [`data/`](data) folder need a copy of the repository. In the first cell of the Colab notebook, run:
+
+```python
+!git clone https://github.com/psychdatascience/FDS-CourseTwo.git
+%cd FDS-CourseTwo
+```
+
+### Option 2: on your own computer (recommended for the course)
 
 1. **Get the material.** Clone the repository (Tutorials 2 and 3 show how), or use **Code → Download ZIP** on GitHub:
    ```bash
@@ -23,7 +64,13 @@ Everything is taught through **Jupyter notebooks** that you run, change and exte
    ```bash
    jupyter lab
    ```
-   Run a notebook **from the top** (**Run → Run All Cells**, or one cell at a time with Shift-Enter): later cells use variables defined in earlier ones.
+
+### Working through a tutorial
+
+1. **Run it from the top** (**Run → Run All Cells**, or one cell at a time with Shift-Enter): later cells use variables defined in earlier ones. A `NameError` usually means an earlier cell has not been run.
+2. **Read, then change things.** Edit a number, re-run the cell and see what happens: that is the fastest way to understand the code.
+3. **Predict before you run.** Before each exercise, guess the result; the surprises are where the learning happens.
+4. **Check your work** against the solutions file only after you have tried.
 
 ---
 
@@ -40,93 +87,98 @@ Each tutorial has a number and a short name, `tuNN_Topic`. Most come in several 
 | `tuNN_re_...` | a **review** of material from the first course |
 | `.md` / `.pdf` | tutorials done in the terminal or in a database tool rather than in Python |
 
-Try the exercises yourself before opening a solutions file.
-
 ---
 
 ## The tutorials
 
-The full list, with dates, is in [TutorialList.md](TutorialList.md).
+The complete list, with topic notes, is in [TutorialList.md](TutorialList.md).
 
 ### Tools of the trade
-| # | tutorial |
-|---|---|
-| 1 | [Using the terminal](tu01_re_terminalExercise.ipynb) |
-| 2 | [Git and GitHub](tu02_re_GitGitHubExercise.md) ([commands](tu02_re_gitCommandsRef.md), [glossary](tu02_re_gitGlossary.md)) |
-| 3 | [Git branches](tu03_re_gitBranchingExercise.md) ([commands](tu03_re_gitBranchCommandsRef.md)) |
-| 4 | [Jupyter notebooks](tu04_re_Python_Notebook_Review.ipynb) |
+
+| # | tutorial | solutions | run online |
+|---|---|---|---|
+| 1 | [Using the terminal](tu01_re_terminalExercise.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu01_re_terminalExercise.ipynb) |
+| 2 | [Git and GitHub](tu02_re_GitGitHubExercise.md) |  |  |
+| 3 | [Git branches](tu03_re_gitBranchingExercise.md) |  |  |
+| 4 | [Jupyter notebooks](tu04_re_Python_Notebook_Review.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu04_re_Python_Notebook_Review.ipynb) |
+
+Reference sheets: [Git commands](tu02_re_gitCommandsRef.md), [Git glossary](tu02_re_gitGlossary.md), [branch commands](tu03_re_gitBranchCommandsRef.md).
 
 ### Python review
-| # | tutorial |
-|---|---|
-| 5 | [Objects and variables](tu05_re_Python_Variable_Review.ipynb) |
-| 6 | [Ifs, loops and functions](tu06_re_IfsLoopsFunctions.ipynb) |
-| 7 | [NumPy](tu07_re_BasicNumpy.ipynb) |
+
+| # | tutorial | solutions | run online |
+|---|---|---|---|
+| 5 | [Objects and variables](tu05_re_Python_Variable_Review.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu05_re_Python_Variable_Review.ipynb) |
+| 6 | [Ifs, loops and functions](tu06_re_IfsLoopsFunctions.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu06_re_IfsLoopsFunctions.ipynb) |
+| 7 | [NumPy](tu07_re_BasicNumpy.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu07_re_BasicNumpy.ipynb) |
 
 ### Visualisation
-| # | tutorial |
-|---|---|
-| 8 | [Matplotlib](tu08_re_MatPlotLib.ipynb) |
-| 9 | [Multi-panel figures](tu09_multiAxesFigs.ipynb) |
-| 10 | [Multi-panel figures II](tu10_multiAxesFigs_2.ipynb) |
-| 12 | [Seaborn](tu12_SeabornReview.ipynb) |
+
+| # | tutorial | solutions | run online |
+|---|---|---|---|
+| 8 | [Matplotlib](tu08_re_MatPlotLib.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu08_re_MatPlotLib.ipynb) |
+| 9 | [Multi-panel figures](tu09_multiAxesFigs.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu09_multiAxesFigs.ipynb) |
+| 10 | [Multi-panel figures II](tu10_multiAxesFigs_2.ipynb) | [solutions](tu10_multiAxesFigs_2_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu10_multiAxesFigs_2.ipynb) |
+| 12 | [Seaborn](tu12_SeabornReview.ipynb) | [solutions](tu12_SeabornReview_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu12_SeabornReview.ipynb) |
 
 ### Working with data
-| # | tutorial |
-|---|---|
-| 11 | [Pandas](tu11_re_PandasReview.ipynb) |
-| 13 | [Data wrangling](tu13_DataWrangling.ipynb) |
-| 14 | [Data wrangling II](tu14_DataWranglingII.ipynb) |
-| 15 | [Data wrangling III](tu15_DataWranglingIII.ipynb) |
+
+| # | tutorial | solutions | run online |
+|---|---|---|---|
+| 11 | [Pandas](tu11_re_PandasReview.ipynb) | [solutions](tu11_re_PandasReview_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu11_re_PandasReview.ipynb) |
+| 13 | [Data wrangling](tu13_DataWrangling.ipynb) | [solutions](tu13_DataWrangling_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu13_DataWrangling.ipynb) |
+| 14 | [Data wrangling II](tu14_DataWranglingII.ipynb) | [solutions](tu14_DataWranglingII_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu14_DataWranglingII.ipynb) |
+| 15 | [Data wrangling III](tu15_DataWranglingIII.ipynb) | [solutions](tu15_DataWranglingIII_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu15_DataWranglingIII.ipynb) |
 
 ### Models, simulation and machine learning
-| # | tutorial |
-|---|---|
-| 16 | [Simulations](tu16_SimulationsI.ipynb) |
-| 16.5 | [Optimization](tu16o5_Optimization.ipynb) |
-| 17 | [Linear regression](tu17_LinearRegression_I.ipynb) |
-| 18 | [Linear regression II](tu18_LinearRegression_II.ipynb) |
-| 19 | [Machine learning: training and test sets, linear predictors, nearest neighbours](tu19_MachineLearningI.ipynb) |
-| 20 | [Machine learning II: SVMs, PCA, naive Bayes](tu20_MachineLearningII.ipynb) |
-| 21 | [Time series](tu21_TimeSeries_I.ipynb) |
-| 22 | [Time series II](tu22_TimeSeries_II.ipynb) |
+
+| # | tutorial | solutions | run online |
+|---|---|---|---|
+| 16 | [Simulations](tu16_SimulationsI.ipynb) | [solutions](tu16_SimulationsI_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu16_SimulationsI.ipynb) |
+| 16.5 | [Optimization](tu16o5_Optimization.ipynb) | [solutions](tu16o5_Optimization_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu16o5_Optimization.ipynb) |
+| 17 | [Linear regression](tu17_LinearRegression_I.ipynb) | [solutions](tu17_LinearRegression_I_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu17_LinearRegression_I.ipynb) |
+| 18 | [Linear regression II](tu18_LinearRegression_II.ipynb) | [solutions](tu18_LinearRegression_II_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu18_LinearRegression_II.ipynb) |
+| 19 | [Machine learning: training and test sets, linear predictors, nearest neighbours](tu19_MachineLearningI.ipynb) | [solutions](tu19_MachineLearningI_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu19_MachineLearningI.ipynb) |
+| 20 | [Machine learning II: SVMs, PCA, naive Bayes](tu20_MachineLearningII.ipynb) | [solutions](tu20_MachineLearningII_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu20_MachineLearningII.ipynb) |
+| 21 | [Time series](tu21_TimeSeries_I.ipynb) | [solutions](tu21_TimeSeries_I_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu21_TimeSeries_I.ipynb) |
+| 22 | [Time series II](tu22_TimeSeries_II.ipynb) | [solutions](tu22_TimeSeries_II_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu22_TimeSeries_II.ipynb) |
 
 ### Databases
-| # | tutorial |
-|---|---|
-| 24 | [SQL I: databases and queries](tu24_Intro2SQL.md) |
-| 25 | [SQL II: SQLiteStudio, advanced queries](tu25_SQLII_InClass.md) |
-| 26 | [SQL III: SQLite from Python](tu26_SQL_From_Python.ipynb) |
+
+| # | tutorial | solutions | run online |
+|---|---|---|---|
+| 24 | [SQL I: databases and queries](tu24_Intro2SQL.md) |  |  |
+| 25 | [SQL II: SQLiteStudio, advanced queries](tu25_SQLII_InClass.md) | [solutions](tu25_SQLII_InClass_S.md) |  |
+| 26 | [SQL III: SQLite from Python](tu26_SQL_From_Python.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu26_SQL_From_Python.ipynb) |
 
 ### Artificial intelligence
-| # | tutorial |
-|---|---|
-| 23 | [Talking to machines: large language models through the API](tu23_Introduction_to_AI_using_Python.ipynb) |
-| 27 | [Data from AI](tu27_intro_to_DataFromAI.ipynb) |
+
+| # | tutorial | solutions | run online |
+|---|---|---|---|
+| 23 | [Talking to machines: large language models through the API](tu23_Introduction_to_AI_using_Python.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu23_Introduction_to_AI_using_Python.ipynb) |
+| 27 | [Data from AI](tu27_intro_to_DataFromAI.ipynb) | [solutions](tu27_intro_to_DataFromAI_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu27_intro_to_DataFromAI.ipynb) |
+
+Both need an OpenAI API key; Tutorial 23 explains how to get one.
 
 ### Neural networks from scratch
 
-Seven tutorials that build every major kind of neural network **with nothing but NumPy**, so that no step is hidden. Each section opens with an introduction, an analogy and a note on its history (much of which comes from psychology), and each tutorial ends with the whole network written in a handful of lines.
+Seven tutorials that build every major kind of neural network **with nothing but NumPy**, so that no step is hidden. Every section opens with an introduction, an analogy and a note on its history (much of which comes from psychology), and every tutorial ends with the whole network written in a handful of lines. They are meant to be done in order: each reuses ideas from the ones before, and the last shows how an image generator is assembled from the networks of Tutorials 29, 30 and 32.
 
-| # | tutorial | the idea in one picture |
-|---|---|---|
-| 28 | [Multilayer perceptron](tu28_NeuralNetworks_PaperSheet.ipynb) | each neuron folds a sheet of paper until it hugs the data |
-| 29 | [Convolutional networks](tu29_ConvolutionalNeuralNetworks.ipynb) | small stencils slide over a picture, like the visual cortex's edge detectors |
-| 30 | [Autoencoders](tu30_Autoencoders.ipynb) | describing a drawing over the phone with only two numbers |
-| 31 | [Recurrent networks](tu31_RecurrentNeuralNetworks.ipynb) | reading with a working memory; finding words in a stream of letters |
-| 32 | [Attention and transformers](tu32_Transformers.ipynb) | a cocktail party where every word listens to the others |
-| 33 | [Reinforcement learning](tu33_ReinforcementLearning.ipynb) | learning from rewards, from a rat in a maze to dopamine neurons |
-| 34 | [Diffusion models](tu34_DiffusionModels.ipynb) | a drop of ink in water, played backwards |
-
-They are meant to be done in order: each one reuses ideas from the ones before, and the last shows how an image generator is assembled from the networks of Tutorials 29, 30 and 32.
+| # | tutorial | solutions | run online | the idea in one picture |
+|---|---|---|---|---|
+| 28 | [Multilayer perceptron](tu28_NeuralNetworks_PaperSheet.ipynb) | [solutions](tu28_NeuralNetworks_PaperSheet_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu28_NeuralNetworks_PaperSheet.ipynb) | each neuron folds a sheet of paper until it hugs the data |
+| 29 | [Convolutional networks](tu29_ConvolutionalNeuralNetworks.ipynb) | [solutions](tu29_ConvolutionalNeuralNetworks_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu29_ConvolutionalNeuralNetworks.ipynb) | small stencils slide over a picture, like the edge detectors of the visual cortex |
+| 30 | [Autoencoders](tu30_Autoencoders.ipynb) | [solutions](tu30_Autoencoders_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu30_Autoencoders.ipynb) | describing a drawing over the phone with only two numbers |
+| 31 | [Recurrent networks](tu31_RecurrentNeuralNetworks.ipynb) | [solutions](tu31_RecurrentNeuralNetworks_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu31_RecurrentNeuralNetworks.ipynb) | reading with a working memory; finding words in a stream of letters |
+| 32 | [Attention and transformers](tu32_Transformers.ipynb) | [solutions](tu32_Transformers_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu32_Transformers.ipynb) | a cocktail party where every word listens to the others |
+| 33 | [Reinforcement learning](tu33_ReinforcementLearning.ipynb) | [solutions](tu33_ReinforcementLearning_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu33_ReinforcementLearning.ipynb) | learning from rewards, from a rat in a maze to dopamine neurons |
+| 34 | [Diffusion models](tu34_DiffusionModels.ipynb) | [solutions](tu34_DiffusionModels_S.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tu34_DiffusionModels.ipynb) | a drop of ink in water, played backwards |
 
 ---
 
 ## Final project
 
 Students work in groups of two or three on a project of their choice: analysing a public dataset or simulating a phenomenon. See the [final project guidelines](FDSIIFinalProjectGuidelines.md).
-
----
 
 ## Also in this repository
 
@@ -138,7 +190,9 @@ Students work in groups of two or three on a project of their choice: analysing 
 | [`Other/`](Other) | additional material |
 | [`TutorialList.md`](TutorialList.md) | the complete list of tutorials and topic notes |
 
----
+## Found a mistake?
+
+Open an [issue](https://github.com/psychdatascience/FDS-CourseTwo/issues), or fix it yourself with a pull request: fork the repository, make the change on a branch and open a pull request, exactly as practised in Tutorials 2 and 3.
 
 ## License
 
