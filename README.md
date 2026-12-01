@@ -1,8 +1,10 @@
-# FDS-CourseTwo: Foundations of Data Science II
+# Foundations of Psychological Data Science II
 
 The second course in data science for psychology students (**FDS-II, PSY 371F**). It starts by reviewing the tools of the first course, then covers data wrangling, simulation, regression, machine learning, time series, databases and AI, and ends with a seven-part series that builds every major kind of neural network from scratch.
 
 Everything is taught through **Jupyter notebooks**: short explanations, code you run and change yourself, and exercises with solutions.
+
+**Part of a two-course series:** [Foundations of Psychological Data Science I](https://github.com/psychdatascience/FDS-CourseOne), which starts from zero (Jupyter, Git, Python, NumPy, pandas) → this course.
 
 ![YOURLIFE_1](https://user-images.githubusercontent.com/2119795/148850045-ebc1c54e-bf78-4f36-a0fd-adbb0e42fb7b.png)
 
@@ -21,16 +23,16 @@ Everything is taught through **Jupyter notebooks**: short explanations, code you
 
 ```mermaid
 flowchart LR
-    A[Tools<br/>terminal, Git, Jupyter] --> B[Python review<br/>NumPy]
-    B --> C[Visualisation<br/>matplotlib, seaborn]
-    B --> D[Working with data<br/>pandas, wrangling]
-    C --> E[Models<br/>simulation, regression]
+    A[Tools<br/>terminal, Git, Jupyter<br/>Tutorials 1-4] --> B[Python review<br/>NumPy<br/>Tutorials 5-7]
+    B --> C[Visualisation<br/>matplotlib, seaborn<br/>Tutorials 8-10, 12]
+    B --> D[Working with data<br/>pandas, wrangling<br/>Tutorials 11, 13-15]
+    C --> E[Models<br/>simulation, regression<br/>Tutorials 16-18]
     D --> E
-    E --> F[Machine learning]
-    E --> G[Time series]
-    D --> H[Databases<br/>SQL]
-    F --> I[AI<br/>language models]
-    F --> J[Neural networks<br/>from scratch]
+    E --> F[Machine learning<br/>Tutorials 19-20]
+    E --> G[Time series<br/>Tutorials 21-22]
+    D --> H[Databases<br/>SQL<br/>Tutorials 24-26]
+    F --> I[AI<br/>language models<br/>Tutorials 23, 27]
+    F --> J[Neural networks<br/>from scratch<br/>Tutorials 28-34]
     G --> J
 ```
 
@@ -179,7 +181,7 @@ Seven tutorials that build every major kind of neural network **with nothing but
 
 ---
 
-## Final project
+## Projects
 
 Students work in groups of two or three on a project of their choice: analysing a public dataset or simulating a phenomenon. See the [project guidelines](projects/ProjectGuidelines.md) (groups, project types, finding data) and the [deliverables guidelines](projects/ProjectDeliverables.md) (how to structure the write-up and presentation).
 
