@@ -31,6 +31,14 @@
 | 024      | SQL I : databases and queries |
 | 025  | SQL II : SQLiteStudio, advance queries |
 |  026  | SQL III : SQLite API |
+|  027  | Intro to data from AI |
+|  028  | Neural networks I: a multilayer perceptron from scratch (a sheet of paper that hugs the data) |
+|  029  | Neural networks II: convolutional neural networks from scratch (filters, pooling, softmax) |
+|  030  | Neural networks III: autoencoders (compression, code space, anomalies) |
+|  031  | Neural networks IV: recurrent networks (memory, Elman's word discovery, LSTM) |
+|  032  | Neural networks V: attention and transformers (embeddings, self-attention, positions) |
+|  033  | Neural networks VI: reinforcement learning (prediction errors, Q-learning, dopamine, deep RL) |
+|  034  | Neural networks VII: diffusion models (creating from noise, steering, image generators) |
 
 
 
