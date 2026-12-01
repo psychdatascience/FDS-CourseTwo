@@ -4,6 +4,8 @@ The second course in data science for psychology students (**FDS-II, PSY 371F**)
 
 Everything is taught through **Jupyter notebooks**: short explanations, code you run and change yourself, and exercises with solutions.
 
+![YOURLIFE_1](https://user-images.githubusercontent.com/2119795/148850045-ebc1c54e-bf78-4f36-a0fd-adbb0e42fb7b.png)
+
 ## What you will be able to do
 
 - work like a data scientist: the terminal, Git and GitHub, Jupyter;
@@ -179,7 +181,7 @@ Seven tutorials that build every major kind of neural network **with nothing but
 
 ## Final project
 
-Students work in groups of two or three on a project of their choice: analysing a public dataset or simulating a phenomenon. See the [final project guidelines](FDSIIFinalProjectGuidelines.md).
+Students work in groups of two or three on a project of their choice: analysing a public dataset or simulating a phenomenon. See the [project guidelines](projects/ProjectGuidelines.md) (groups, project types, finding data) and the [deliverables guidelines](projects/ProjectDeliverables.md) (how to structure the write-up and presentation).
 
 ## Also in this repository
 
@@ -191,6 +193,8 @@ Students work in groups of two or three on a project of their choice: analysing 
 | [`Other/`](Other) | additional material |
 | [`unused/`](unused) | drafts, scratch files and copies no longer used in the course, kept for reference |
 | [`TutorialList.md`](TutorialList.md) | the complete list of tutorials and topic notes |
+| [`projects/`](projects) | final project guidelines and deliverables |
+| [`course-notes/`](course-notes) | the instructors' planning notes for the course |
 
 ## Found a mistake?
 
