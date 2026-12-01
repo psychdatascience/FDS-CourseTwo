@@ -32,7 +32,7 @@
 | 025  | SQL II : SQLiteStudio, advance queries |
 |  026  | SQL III : SQLite API |
 |  027  | Intro to data from AI |
-|  028  | Neural networks I: a sheet of paper that hugs the data (numpy, from scratch) |
+|  028  | Neural networks I: a multilayer perceptron from scratch (a sheet of paper that hugs the data) |
 
 
 
