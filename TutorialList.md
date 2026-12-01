@@ -35,7 +35,8 @@
 |  028  | Neural networks I: a multilayer perceptron from scratch (a sheet of paper that hugs the data) |
 |  029  | Neural networks II: convolutional neural networks from scratch (filters, pooling, softmax) |
 |  030  | Neural networks III: autoencoders (compression, code space, anomalies) |
-|  031  | Neural networks IV: attention and transformers (embeddings, self-attention, positions) |
+|  031  | Neural networks IV: recurrent networks (memory, Elman's word discovery, LSTM) |
+|  032  | Neural networks V: attention and transformers (embeddings, self-attention, positions) |
 
 
 
