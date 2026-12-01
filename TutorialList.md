@@ -38,6 +38,7 @@
 |  031  | Neural networks IV: recurrent networks (memory, Elman's word discovery, LSTM) |
 |  032  | Neural networks V: attention and transformers (embeddings, self-attention, positions) |
 |  033  | Neural networks VI: reinforcement learning (prediction errors, Q-learning, dopamine, deep RL) |
+|  034  | Neural networks VII: diffusion models (creating from noise, steering, image generators) |
 
 
 
