@@ -31,6 +31,8 @@
 | 024      | SQL I : databases and queries |
 | 025  | SQL II : SQLiteStudio, advance queries |
 |  026  | SQL III : SQLite API |
+|  027  | Intro to data from AI |
+|  028  | Neural networks I: a sheet of paper that hugs the data (numpy, from scratch) |
 
 
 
