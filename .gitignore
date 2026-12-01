@@ -3,3 +3,6 @@
 
 .tu17_LinearRegression_HW_S.ipynb.layout
 .jupyter/desktop-workspaces/default-37a8.jupyterlab-workspace
+
+# Jupyter automatic backups
+.ipynb_checkpoints/
