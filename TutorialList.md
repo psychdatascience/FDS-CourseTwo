@@ -11,8 +11,7 @@
 | 004      | Jupyter notebook review |
 | 005      | Python: Objects and variables |
 | 006      | Python: loops and functions |
-| 007      | Numpy review |
-| 008      | Matplotlib review |
+| 007–008  | NumPy and Matplotlib review: arrays, and plotting them (merged for Spring 2027) |
 | 009      | Multi-panel figures (matplotlib) |
 | 010      | Multi-panel figures II |
 | 011      | Pandas review |
