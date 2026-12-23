@@ -9,8 +9,7 @@
 | 002      | Git           |
 | 003      | Git branches |
 | 004      | Jupyter notebook review |
-| 005      | Python: Objects and variables |
-| 006      | Python: loops and functions |
+| 005–006  | Python review: objects, types, ifs, loops and functions (merged for Spring 2027) |
 | 007      | Numpy review |
 | 008      | Matplotlib review |
 | 009      | Multi-panel figures (matplotlib) |
