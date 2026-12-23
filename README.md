@@ -111,13 +111,12 @@ Reference sheets: [Git commands](tutorials/tu02_re_GitCommands.md), [Git glossar
 | # | tutorial | solutions | run online |
 |---|---|---|---|
 | 5–6 | [Python review: objects, types, ifs, loops and functions](tutorials/tu05_re_PythonVariables.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu05_re_PythonVariables.ipynb) |
-| 7 | [NumPy](tutorials/tu07_re_Numpy.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu07_re_Numpy.ipynb) |
+| 7–8 | [NumPy and Matplotlib review: arrays, and plotting them](tutorials/tu07_re_Numpy.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu07_re_Numpy.ipynb) |
 
 ### Visualisation
 
 | # | tutorial | solutions | run online |
 |---|---|---|---|
-| 8 | [Matplotlib](tutorials/tu08_re_Matplotlib.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu08_re_Matplotlib.ipynb) |
 | 9 | [Multi-panel figures](tutorials/tu09_MultiPanelFigures.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu09_MultiPanelFigures.ipynb) |
 | 10 | [Multi-panel figures II](tutorials/tu10_MultiPanelFiguresII.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu10_MultiPanelFiguresII.ipynb) |
 | 12 | [Seaborn](tutorials/tu12_Seaborn.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu12_Seaborn.ipynb) |
