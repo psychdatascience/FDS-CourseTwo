@@ -7,8 +7,7 @@
 | -------- | ------            |
 | 001      | Using the terminal |
 | 002      | Git           |
-| 003      | Git branches |
-| 004      | Jupyter notebook review |
+| 003–004  | Jupyter notebooks, Git branches and pull requests, in pairs (merged for Spring 2027; tu04 kept as optional reading) |
 | 005      | Python: Objects and variables |
 | 006      | Python: loops and functions |
 | 007      | Numpy review |
