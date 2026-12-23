@@ -5,8 +5,7 @@
 
 | Tutorial | Topics            |
 | -------- | ------            |
-| 001      | Using the terminal |
-| 002      | Git           |
+| 001–002  | The terminal, Git and GitHub: a warm-up (merged for Spring 2027) |
 | 003      | Git branches |
 | 004      | Jupyter notebook review |
 | 005      | Python: Objects and variables |

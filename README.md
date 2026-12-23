@@ -101,8 +101,7 @@ The complete list, with topic notes, is in [TutorialList.md](TutorialList.md).
 
 | # | tutorial | solutions | run online |
 |---|---|---|---|
-| 1 | [Using the terminal](tutorials/tu01_re_Terminal.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu01_re_Terminal.ipynb) |
-| 2 | [Git and GitHub](tutorials/tu02_re_GitGitHub.md) |  |  |
+| 1–2 | [The terminal, Git and GitHub: a warm-up](tutorials/tu02_re_GitGitHub.md) |  |  |
 | 3 | [Git branches](tutorials/tu03_re_GitBranches.md) |  |  |
 | 4 | [Jupyter notebooks](tutorials/tu04_re_JupyterNotebooks.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu04_re_JupyterNotebooks.ipynb) |
 
