@@ -9,8 +9,7 @@
 | 003–004  | Jupyter notebooks, Git branches and pull requests, in pairs (merged for Spring 2027; tu04 kept as optional reading) |
 | 005–006  | Python review: objects, types, ifs, loops and functions (merged for Spring 2027) |
 | 007–008  | NumPy and Matplotlib review: arrays, and plotting them (merged for Spring 2027) |
-| 009      | Multi-panel figures (matplotlib) |
-| 010      | Multi-panel figures II |
+| 009–010  | Multi-panel figures: subplot, subplots and subplot_mosaic (merged for Spring 2027) |
 | 011      | Pandas review |
 | 012      | Seaborn review|
 | 013      | Data wrangling|
