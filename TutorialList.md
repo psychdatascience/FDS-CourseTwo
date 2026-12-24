@@ -21,8 +21,7 @@
 | 018      | Regression II |
 | 019      | Machine Learning |
 | 020      | Machine learning II |
-| 021      | Time series I |
-| 022      | Time series II |
+| 021–022  | Time series: dates, times and real data over time (merged for Spring 2027, with a new exercise) |
 | 023      | Intro to LLM / ChatGPT API|
 | 024      | SQL I : databases and queries |
 | 025  | SQL II : SQLiteStudio, advance queries |
