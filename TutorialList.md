@@ -14,8 +14,7 @@
 | 011      | Pandas review |
 | 012      | Seaborn review|
 | 013      | Data wrangling|
-| 014      | Data wrangling II |
-| 015      | Data wrangling III |
+| 014–015  | Data wrangling II: groups, duplicates and transformations (merged for Spring 2027) |
 | 016      | Simulations|
 | 017      | Regression  |
 | 018      | Regression II |
