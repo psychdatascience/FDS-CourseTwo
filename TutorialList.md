@@ -17,7 +17,7 @@
 | 014      | Data wrangling II |
 | 015      | Data wrangling III |
 | 016      | Simulations|
-| 017      | Regression  |
+| 016.5–017 | Optimization and linear regression (merged for Spring 2027) |
 | 018      | Regression II |
 | 019      | Machine Learning |
 | 020      | Machine learning II |
