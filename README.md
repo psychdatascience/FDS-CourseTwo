@@ -155,9 +155,7 @@ Reference sheets: [Git commands](tutorials/tu02_re_GitCommands.md), [Git glossar
 
 | # | tutorial | solutions | run online |
 |---|---|---|---|
-| 23 | [Talking to machines: large language models through the API](tutorials/tu23_TalkingToMachines.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu23_TalkingToMachines.ipynb) |
-| 23 | [Introduction to large language models and AI](tutorials/tu23_LanguageModelsIntro.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu23_LanguageModelsIntro.ipynb) |
-| 27 | [Data from AI](tutorials/tu27_DataFromAI.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu27_DataFromAI.ipynb) |
+| 23 + 27 | [AI with Python: language models, prompts and data](tutorials/tu23_LanguageModelsIntro.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu23_LanguageModelsIntro.ipynb) |
 
 Both need an OpenAI API key; Tutorial 23 explains how to get one.
 
