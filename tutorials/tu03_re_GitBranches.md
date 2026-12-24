@@ -140,7 +140,7 @@ Here is the plan for Part 2, which you will repeat in Part 3 and in your project
 
 ### Make a new repo on GitHub
 
-This is just for the class exercise, so you can name it anything you want. Larry named his "classBranchTest". (Use a new repo rather than last class's one, so the history stays easy to read.)
+This is just for the class exercise, so you can name it anything you want. In this example it is called "classBranchTest". (Use a new repo rather than last class's one, so the history stays easy to read.)
 
 Tick the box for adding a README file (you should always have a README file, in our opinion). Notice that near the bottom GitHub says
 
@@ -156,7 +156,7 @@ In your new repo, click the **Add file** button and select **Create new file**. 
 
 ![New File](images/newFileInMain.png)
 
-As you can see, Larry added a new Markdown (`.md`) file with one line in it. Do the same with any name and line you like.
+As you can see, the example adds a new Markdown (`.md`) file with one line in it. Do the same with any name and line you like.
 
 When you click **Commit changes** to save your new file, GitHub gives you a couple of options (see Figure 2):
 

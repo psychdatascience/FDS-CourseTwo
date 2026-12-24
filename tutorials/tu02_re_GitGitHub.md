@@ -29,7 +29,7 @@ By the end of this class you will be able to:
 | Part 2: Git and GitHub | Make a repository, clone it, then send changes up to GitHub and bring changes down | 45 minutes |
 | What to turn in | A link and three paths, on Canvas | 5 minutes |
 
-Work at your own pace. If you get stuck on a step for more than a few minutes, ask Larry, Gabriele or Franco: getting unstuck quickly is part of learning these tools, not a sign that you are behind.
+Work at your own pace. If you get stuck on a step for more than a few minutes, ask for help in class: getting unstuck quickly is part of learning these tools, not a sign that you are behind.
 
 ### Prerequisites
 
@@ -48,7 +48,7 @@ Work at your own pace. If you get stuck on a step for more than a few minutes, a
 
 ### A few words we will use a lot
 
-- **Directory** is the terminal word for a folder. A **path** is the address of a file or directory, written as directory names separated by `/` (on Windows, PowerShell also accepts `\`). For example, `/Users/ana/Documents/thesis.docx`.
+- **Directory** is the terminal word for a folder. A **path** is the address of a file or directory, written as directory names separated by `/` (on Windows, PowerShell also accepts `\`). For example, `/Users/yourname/Documents/thesis.docx`.
 - Your **home directory** is your own personal folder (on a Mac `/Users/yourname`, on Linux `/home/yourname`, on Windows `C:\Users\yourname`). The shortcut for it is `~`.
 - The **root directory**, written `/`, is the very top of the file system: every other directory lives somewhere inside it.
 - The **working directory** is the directory your terminal is "standing in" right now. Commands act there unless you give them another path.
@@ -102,7 +102,7 @@ and look around with `ls` (or `ls -p`). On a Mac you will see directories such a
 
 **Check your understanding:** are there directories at the root with the same names as directories in your home folder (for example, `Library` on a Mac)? Why might that be? (Hint: think about which settings and files belong to *you*, and which belong to *every* user of the computer.)
 
-Show Larry, Gabriele or Franco anything interesting you find along the way.
+If you find anything interesting along the way, share it with the class.
 
 ## Easter egg hunt
 
@@ -182,13 +182,13 @@ If you have a project that you've been working on outside of Git and GitHub (say
 
 First, use `cd` to go to the directory where you want the repo to live. Many people keep all their repos together in one folder, such as `~/Documents/GitHub`. If you don't have such a folder yet, you can make one with `mkdir ~/Documents/GitHub` (`mkdir` means **m**a**k**e **dir**ectory).
 
-For example, Larry named his repo "tempTest", so he moved to his GitHub directory:
+For example, if your repo is called "tempTest", first move to your GitHub directory:
 
 `cd ~/Documents/GitHub`
 
-And then cloned his new repo:
+And then clone the new repo:
 
-`git clone https://github.com/lkcormack/tempTest`
+`git clone https://github.com/yourusername/tempTest`
 
 Use your own address instead: on your repo's GitHub page, click the green **Code** button and copy the HTTPS address shown there. `git clone` prints a few lines such as `Cloning into 'tempTest'...` and `Receiving objects: 100%`. When it finishes, you have a new folder with the same name as your repo. Move into it with `cd` (for example `cd tempTest`), because every Git command below has to be run from inside the repo folder.
 
@@ -306,7 +306,7 @@ This is also why Git works so well with code: because the files are plain text, 
 
 So far, changes have flowed *up*, from your computer to GitHub. Now let's go the other way. This happens all the time in real projects: a teammate pushes a change, or you edit a file on GitHub from another computer, and your laptop needs to catch up.
 
-On your repo's GitHub page, create a new file using **Add file → Create new file**. Larry made a new file called `fileOnGitHub.py` that contained the code `print("I'm a new file created on GitHub!")`, but you can do whatever you wish. Click **Commit changes** to save it.
+On your repo's GitHub page, create a new file using **Add file → Create new file**. In this example, the new file is called `fileOnGitHub.py` and contains the code `print("I'm a new file created on GitHub!")`, but you can do whatever you wish. Click **Commit changes** to save it.
 
 Your local copy does not know about this new commit yet. Let's fetch the changes from the terminal (inside your repo folder) with
 
@@ -318,14 +318,14 @@ Unfortunately, the output of fetch isn't particularly helpful (a few lines such 
 
 `git log --oneline origin`
 
-`git log` lists commits, newest first. The `--oneline` option just keeps the output mercifully short (one line per commit: the short ID and the message), and `origin` asks for the history of the GitHub copy rather than your local one. If you look at the top line of the log, you can see the commit that created the new file on GitHub. In Larry's case:
+`git log` lists commits, newest first. The `--oneline` option just keeps the output mercifully short (one line per commit: the short ID and the message), and `origin` asks for the history of the GitHub copy rather than your local one. If you look at the top line of the log, you can see the commit that created the new file on GitHub. In our example:
 
 ```
 (base) $ git log --oneline origin                                         20:45
 2e89271 (origin/main, origin/HEAD) Create fileOnGitHub.py
 ```
 
-(The `(base) $` part and the time are just Larry's prompt; you type only what comes after the `$`. Your commit ID will be different, and you will also see your earlier commits listed below this line. If the log fills the screen and shows a `:` at the bottom, press `q` to get your prompt back.)
+(The `(base) $` part and the time are just part of the prompt in this example; you type only what comes after the `$`. Your commit ID will be different, and you will also see your earlier commits listed below this line. If the log fills the screen and shows a `:` at the bottom, press `q` to get your prompt back.)
 
 That looks good: nothing looks like it's going to destroy the local repo, so let's incorporate, or **merge**, the changes!
 
@@ -339,7 +339,7 @@ Voilà! Now you have the new file (again, you can confirm this with an `ls`), an
 
 Using `git fetch` and then `git merge` is considered the safe way to update your local repo with changes made to the origin (the GitHub repo), because you get to inspect the changes in between. `git pull origin` does both steps at once: it fetches and immediately merges. That makes it the quick but slightly "dangerous" way to sync your local repo with the version on GitHub, to be used when you are ***absolutely sure*** that the version on GitHub is what you want. It doesn't stop to show you anything first; it just incorporates any changes on the origin into your local branch.
 
-To see this, create another new file on the GitHub version of your repo, just like you did above. (Larry made a file called `yetAnotherFileOnGitHub.py`.)
+To see this, create another new file on the GitHub version of your repo, just like you did above. (In this example, the file is called `yetAnotherFileOnGitHub.py`.)
 
 Once you've created another new file, go back to your terminal and type
 
@@ -387,7 +387,7 @@ Next class you will refresh Jupyter notebooks and learn **branches** and **pull 
 
 > [!NOTE]
 >
-> \* **About text editors in the terminal.** Macs and most versions of Linux come with a terminal-based text editor called "nano" (Git Bash on Windows includes it too). It is easy to use and great for quick, simple edits. Larry loves it.
+> \* **About text editors in the terminal.** Macs and most versions of Linux come with a terminal-based text editor called "nano" (Git Bash on Windows includes it too). It is easy to use and great for quick, simple edits.
 >
 > To edit an existing file using nano, just type `nano <existing filename>` at the terminal. To create a new file and edit it, type `touch <new filename>` to create the empty file, and then `nano <new filename>` to edit it. (Typing `nano <new filename>` directly also works.) The shortcuts are listed at the bottom of the nano screen, where `^` means the control key: `control-O` then return saves, and `control-X` exits.
 >
