@@ -85,7 +85,7 @@ All tutorials are in the [`tutorials/`](tutorials) folder, together with the `da
 | file | what it is |
 |---|---|
 | `tuNN_Topic.ipynb` | the tutorial, with exercises for you to complete |
-| `tuNN_Topic_HW.ipynb` | the **homework** |
+| `tuNN_Topic_HW.ipynb` | the **in-class exercise** that goes with the tutorial (finish it after class if you need to) |
 | `tuNN_re_...` | a **review** of material from the first course |
 | `.md` / `.pdf` | tutorials done in the terminal or in a database tool rather than in Python |
 
