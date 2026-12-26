@@ -24,9 +24,9 @@
 | 021      | Time series I |
 | 022      | Time series II |
 | 023      | Intro to LLM / ChatGPT API|
-| 024      | SQL I : databases and queries |
-| 025  | SQL II : SQLiteStudio, advance queries |
-|  026  | SQL III : SQLite API |
+| 024      | SQL I : databases and queries (optional self-study) |
+| 025  | SQL II : SQLiteStudio, advanced queries (optional self-study) |
+|  026  | SQL III : SQLite API (optional self-study) |
 |  027  | Intro to data from AI |
 |  028  | Neural networks I: a multilayer perceptron from scratch (a sheet of paper that hugs the data) |
 |  029  | Neural networks II: convolutional neural networks from scratch (filters, pooling, softmax) |
