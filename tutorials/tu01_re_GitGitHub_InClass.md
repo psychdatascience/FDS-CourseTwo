@@ -8,14 +8,14 @@
 >
 > Working through these problems yourself is how the skills stick, and the instructor and TAs are always glad to help, in class and in office hours.
 
-This short exercise checks that your computer is ready for the semester and that you can find your way around from the terminal. It takes about 20 to 30 minutes. You will take a **screenshot after each step** and hand in all the screenshots as **one PDF on Canvas**.
+This short exercise checks that your computer is ready for the semester and that you can find your way around from the terminal. It takes about 30 to 40 minutes, most of it waiting for the course environment to install. You will take a **screenshot after each step** and hand in all the screenshots as **one PDF on Canvas**.
 
 **Due:** at the end of class (11:59 pm the same day at the latest).
 
 ### What you need
 
 - The terminal: **Terminal** on Mac, **Git Bash** or the **Anaconda Prompt** on Windows, any terminal on Linux.
-- Anaconda (Python and Jupyter), Git and your GitHub account, set up as in the [pre-class tutorial](tu01_re_GitGitHub_PreClass.md).
+- Anaconda (or Miniconda), Git and your GitHub account, set up as in the [pre-class tutorial](tu01_re_GitGitHub_PreClass.md). You will create the course's Python environment in this exercise.
 
 ### How to take a screenshot
 
@@ -38,13 +38,11 @@ ls
 
 `pwd` prints the folder you are in (your home folder), and `ls` lists what is in it. **Screenshot 1.**
 
-### Step 2: Are the tools installed?
+### Step 2: Are Git and conda installed?
 
 ```bash
 git --version
-python --version
 conda --version
-jupyter --version
 ```
 
 Each command should print a version number. If one prints "command not found", ask the instructor or a TA now: we will fix it together. **Screenshot 2.**
@@ -60,41 +58,56 @@ pwd
 
 You now have a folder `FDS2` inside `Documents`, and `pwd` shows that you are in it. **Screenshot 3.**
 
-### Step 4: Get the course tutorials
+### Step 4: Get the course material
 
-Clone the course repository and move into its `tutorials` folder:
+Clone the course repository and move into it:
 
 ```bash
 git clone https://github.com/psychdatascience/FDS-CourseTwo.git
-cd FDS-CourseTwo/tutorials
-pwd
+cd FDS-CourseTwo
+ls
 ```
 
-**Screenshot 4.**
+`ls` shows the course folders (`tutorials`, `projects`, ...) and the file `environment.yml`. **Screenshot 4.**
 
-### Step 5: Look around
+### Step 5: Create the course's Python environment
+
+An **environment** is a separate, self-contained Python installation with exactly the libraries this course needs, in versions that work together. Everyone in the class uses the same one, called `fds2`, so code that works for one of us works for all of us. The recipe is in `environment.yml`. Create the environment from it (this downloads the libraries and takes about 5 to 10 minutes, so start it right away), then switch it on and check it:
 
 ```bash
+conda env create -f environment.yml
+conda activate fds2
+python --version
+jupyter --version
+```
+
+`python --version` should print Python 3.12, and the start of your terminal prompt should now show `(fds2)`. **Screenshot 5.**
+
+From now on, **every time** you open a terminal to work on this course, type `conda activate fds2` before starting Jupyter. (If the course's `environment.yml` changes during the semester, update your environment with `conda env update -f environment.yml --prune`.)
+
+### Step 6: Look around
+
+```bash
+cd tutorials
 ls
 ls *_PreClass*
 ls data
 cd ..
-ls
 ```
 
-The first `ls` shows every tutorial file. `ls *_PreClass*` lists only the pre-class tutorials (the `*` matches anything), and `ls data` lists the datasets we will use. `cd ..` moves you up one folder, back to `FDS-CourseTwo`. **Screenshot 5.**
+The first `ls` shows every tutorial file. `ls *_PreClass*` lists only the pre-class tutorials (the `*` matches anything), and `ls data` lists the datasets we will use. `cd ..` moves you up one folder, back to `FDS-CourseTwo`. **Screenshot 6.**
 
-### Step 6: Check Git
+### Step 7: Check Git
 
 ```bash
 git status
 git log --oneline -3
 ```
 
-`git status` should say that you are on this semester's branch (`2027/spring`) and that there is nothing to commit, and `git log` shows the three most recent changes to the course. **Screenshot 6.**
+`git status` should say that you are on this semester's branch (`2027/spring`) and that there is nothing to commit, and `git log` shows the three most recent changes to the course. **Screenshot 7.**
 
 ---
 
 ## What to turn in
 
-Put your six screenshots, in order, into one document (Word, Pages or Google Docs all work), write the step number above each one, and save or export it as a **PDF**. Upload the PDF to the **In-class exercise 01** assignment on Canvas.
+Put your seven screenshots, in order, into one document (Word, Pages or Google Docs all work), write the step number above each one, and save or export it as a **PDF**. Upload the PDF to the **In-class exercise 01** assignment on Canvas.

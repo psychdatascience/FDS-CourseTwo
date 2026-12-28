@@ -1,0 +1,25 @@
+# The Python environment for FDS II (PSY 371F).
+# Create it once from the FDS-CourseTwo folder:   conda env create -f environment.yml
+# Use it every time before starting Jupyter:       conda activate fds2
+# Update it when this file changes:                conda env update -f environment.yml --prune
+name: fds2
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - numpy
+  - pandas
+  - numexpr
+  - bottleneck
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scipy
+  - wordcloud   # one example in the tutorials
+  - openai      # Tutorial 14 (needs an API key)
+  - pip
+# Optional, large: PyTorch, used only in the optional "meet PyTorch" parts of
+# Tutorials 16-22. Install it later with:  conda install -n fds2 -c conda-forge pytorch
