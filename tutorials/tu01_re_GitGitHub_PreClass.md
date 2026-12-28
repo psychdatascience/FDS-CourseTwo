@@ -1,5 +1,7 @@
 # The terminal, Git and GitHub: a warm-up
 
+**Before you start:** read the [background reading for this tutorial](readings/tu01_re_GitGitHub_Reading.md) (optional, but it will help you understand the material and prepare for the class activities).
+
 > **Rules for this tutorial and its exercise.**
 >
 > - **No AI tools.** Please do not use ChatGPT, Claude, Gemini, GitHub Copilot, or AI features built into an editor, notebook or browser to write, fix or explain your code or your answers.
