@@ -1,4 +1,4 @@
-*Reading for Tutorial 24: SQL II, SQLiteStudio and advanced queries (optional self-study). Optional: this reading is not required, but it will help you understand the material and prepare for the exercises.*
+*Reading for Tutorial 24: SQL II, Letos and advanced queries (optional self-study). Optional: this reading is not required, but it will help you understand the material and prepare for the exercises.*
 
 # SQL II: Filtering, Grouping, Categorising and Joining
 
@@ -19,7 +19,7 @@ The two joins you use most:
 - **INNER JOIN** keeps only rows that have a match in both tables.
 - **LEFT JOIN** keeps every row of the left table, filling in missing values (`NULL`) where the right table has no match. This is how you find, for example, customers who never placed an order.
 
-The tutorial mentions that SQLite does not support `RIGHT JOIN` and `FULL JOIN`. That was true for a long time, but SQLite added both in version 3.39.0 (2022), so recent versions accept them. A `RIGHT JOIN` is always the same as a `LEFT JOIN` with the tables swapped, so you never strictly need it.
+You may read online that SQLite does not support `RIGHT JOIN` and `FULL JOIN`. That was true for a long time, but SQLite added both in version 3.39.0 (2022), so recent versions accept them. A `RIGHT JOIN` is always the same as a `LEFT JOIN` with the tables swapped, so you never strictly need it.
 
 ## Summaries: aggregate functions and GROUP BY
 
@@ -46,7 +46,7 @@ SQLite has no separate Boolean type: true and false are stored as the integers 1
 
 ## More code examples
 
-These examples use Python's built-in `sqlite3` module with a small made-up database of a memory experiment, so you can try every clause without any extra program. The same SQL works in SQLiteStudio.
+These examples use Python's built-in `sqlite3` module with a small made-up database of a memory experiment, so you can try every clause without any extra program. The same SQL works in Letos.
 
 **Setting up a tiny study database.** The setup is repeated in every example so each one runs on its own.
 
@@ -161,7 +161,7 @@ con.close()
 
 Start from the table that has one row per event you want to describe (here, sessions), then join each table that adds the information you need, one `JOIN ... ON ...` per table. If your result has far more rows than you expect, a join condition is probably missing or wrong.
 
-**Saving a result as a view.** In SQLiteStudio, a finished query can be saved with the "Create view from query" button; in SQL it is `CREATE VIEW name AS SELECT ...`. Check the view by opening its data tab.
+**Saving a result as a view.** In Letos, a finished query can be saved with the "Create view from query" button; in SQL it is `CREATE VIEW name AS SELECT ...`. Check the view by opening its data tab.
 
 **Debugging tips.** Build a query a clause at a time and run it after each addition. Write keywords in capitals and put each clause on its own line so mistakes stand out. Use single quotes for text values.
 
