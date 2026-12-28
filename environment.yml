@@ -11,13 +11,14 @@ dependencies:
   - notebook
   - ipykernel
   - numpy
-  - pandas
+  - pandas>=3
   - numexpr
   - bottleneck
-  - matplotlib
-  - seaborn
+  - matplotlib>=3.7
+  - seaborn>=0.13
   - scikit-learn
   - scipy
+  - openpyxl    # Tutorial 06 writes Excel files
   - wordcloud   # one example in the tutorials
   - openai      # Tutorial 14 (needs an API key)
   - pip
