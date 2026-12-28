@@ -25,15 +25,16 @@ Everything is taught through **Jupyter notebooks**: short explanations, code you
 flowchart LR
     A[Tools<br/>terminal, Git, Jupyter<br/>Tutorials 1-2] --> B[Python review<br/>NumPy<br/>Tutorials 3-4]
     B --> C[Visualisation<br/>matplotlib, seaborn<br/>Tutorials 4-6]
-    B --> D[Working with data<br/>pandas, wrangling<br/>Tutorials 6-8]
-    C --> E[Models<br/>simulation, regression<br/>Tutorials 9-11]
+    B --> D[Working with data<br/>pandas, wrangling, reshaping<br/>Tutorials 6-9]
+    D --> G[Time series<br/>Tutorial 10]
+    C --> E[Models and inference<br/>simulation, resampling, regression<br/>Tutorials 11-14]
     D --> E
-    E --> F[Machine learning<br/>Tutorials 12-13]
-    E --> G[Time series<br/>Tutorial 15]
-    D -.-> H[Databases, optional<br/>SQL self-study<br/>Tutorials 23-25]
-    F --> I[AI<br/>language models<br/>Tutorial 14]
-    F --> J[Neural networks<br/>from scratch<br/>Tutorials 16-22]
-    G --> J
+    G --> E
+    E --> F[Machine learning<br/>Tutorials 15-16]
+    F --> J[Neural networks<br/>for data analysis<br/>Tutorials 17-19, 21]
+    F --> I[AI<br/>language models<br/>Tutorial 20]
+    J -.-> K[Neural networks, optional<br/>autoencoders, recurrent, diffusion<br/>Tutorials 22-24]
+    D -.-> H[Databases, optional<br/>SQL self-study<br/>Tutorials 25-27]
 ```
 
 ---
@@ -53,7 +54,7 @@ Work in Jupyter (Notebook or JupyterLab) running in your web browser, on a local
    conda env create -f environment.yml
    conda activate fds2
    ```
-   Type `conda activate fds2` each time before you start Jupyter. A few optional parts of Tutorials 16–22 also use PyTorch, which you can add with `conda install -n fds2 -c conda-forge pytorch`. Tutorial 14 needs an OpenAI API key.
+   Type `conda activate fds2` each time before you start Jupyter. A few optional parts of Tutorials 17–24 also use PyTorch, which you can add with `conda install -n fds2 -c conda-forge pytorch`. Tutorial 20 needs an OpenAI API key.
 4. **Open the notebooks:**
    ```bash
    jupyter lab
@@ -118,38 +119,52 @@ Reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git gloss
 | 7 | [Data wrangling](tutorials/tu07_DataWrangling_PreClass.ipynb) |  |
 | 8 | [Data wrangling II: groups, duplicates and transformations](tutorials/tu08_DataWranglingII_PreClass.ipynb) |  |
 
-### Models, simulation and machine learning
+### Reshaping data and time series
 
 | # | tutorial | solutions |
 |---|---|---|
-| 9 | [Simulations](tutorials/tu09_Simulations_PreClass.ipynb) |  |
-| 10 | [Optimization and linear regression](tutorials/tu10_Optimization_PreClass.ipynb) |  |
-| 11 | [Linear regression II](tutorials/tu11_LinearRegressionII_PreClass.ipynb) |  |
-| 12 | [Machine learning: training and test sets, linear predictors, nearest neighbours](tutorials/tu12_MachineLearning_PreClass.ipynb) |  |
-| 13 | [Machine learning II: SVMs, PCA, naive Bayes](tutorials/tu13_MachineLearningII_PreClass.ipynb) |  |
-| 15 | [Time series: dates, times and real data over time](tutorials/tu15_TimeSeries_PreClass.ipynb) |  |
+| 9 | Reshaping and combining data: merge, melt, pivot and groupby (in preparation) |  |
+| 10 | [Time series: dates, times and real data over time](tutorials/tu10_TimeSeries_PreClass.ipynb) |  |
+
+### Models, inference and machine learning
+
+| # | tutorial | solutions |
+|---|---|---|
+| 11 | [Simulations](tutorials/tu11_Simulations_PreClass.ipynb) |  |
+| 12 | Inference by resampling: bootstrap confidence intervals and permutation tests (in preparation) |  |
+| 13 | [Optimization and linear regression](tutorials/tu13_Optimization_PreClass.ipynb) |  |
+| 14 | [Linear regression II](tutorials/tu14_LinearRegressionII_PreClass.ipynb) |  |
+| 15 | [Machine learning: training and test sets, linear predictors, logistic regression, nearest neighbours](tutorials/tu15_MachineLearning_PreClass.ipynb) |  |
+| 16 | [Machine learning II: SVMs, PCA, naive Bayes](tutorials/tu16_MachineLearningII_PreClass.ipynb) |  |
+
+### Neural networks for data analysis
+
+Four tutorials build the main kinds of neural network **with nothing but NumPy**, so that no step is hidden, and then use them on real data. Every section opens with an introduction, an analogy and a note on its history (much of which comes from psychology). They are meant to be done in order: each reuses ideas from the ones before. Tutorial 20, on language models, sits between them because it builds on the transformers of Tutorial 19.
+
+| # | tutorial | solutions | the idea in one picture |
+|---|---|---|---|
+| 17 | [Multilayer perceptron](tutorials/tu17_NeuralNetworks_PaperSheet_PreClass.ipynb) |  | each neuron folds a sheet of paper until it hugs the data |
+| 18 | [Convolutional networks](tutorials/tu18_ConvolutionalNeuralNetworks_PreClass.ipynb) |  | small stencils slide over a picture, like the edge detectors of the visual cortex |
+| 19 | [Attention and transformers](tutorials/tu19_Transformers_PreClass.ipynb) |  | a cocktail party where every word listens to the others |
+| 21 | [Reinforcement learning](tutorials/tu21_ReinforcementLearning_PreClass.ipynb) |  | learning from rewards, from a rat in a maze to dopamine neurons |
 
 ### Artificial intelligence
 
 | # | tutorial | solutions |
 |---|---|---|
-| 14 | [AI with Python: language models, prompts and data](tutorials/tu14_LanguageModelsIntro_PreClass.ipynb) |  |
+| 20 | [AI with Python: language models, prompts and data](tutorials/tu20_LanguageModelsIntro_PreClass.ipynb) |  |
 
 It needs an OpenAI API key; the tutorial explains how to get one.
 
-### Neural networks from scratch
+### Neural networks (optional self-study)
 
-Seven tutorials that build every major kind of neural network **with nothing but NumPy**, so that no step is hidden. Every section opens with an introduction, an analogy and a note on its history (much of which comes from psychology), and every tutorial ends with the whole network written in a handful of lines. They are meant to be done in order: each reuses ideas from the ones before, and the last shows how an image generator is assembled from the networks of Tutorials 17, 18 and 20.
+Three more networks, not covered in class, for anyone who wants to go further. The last shows how an image generator is assembled from the networks of Tutorials 18, 22 and 19.
 
 | # | tutorial | solutions | the idea in one picture |
 |---|---|---|---|
-| 16 | [Multilayer perceptron](tutorials/tu16_NeuralNetworks_PaperSheet_PreClass.ipynb) |  | each neuron folds a sheet of paper until it hugs the data |
-| 17 | [Convolutional networks](tutorials/tu17_ConvolutionalNeuralNetworks_PreClass.ipynb) |  | small stencils slide over a picture, like the edge detectors of the visual cortex |
-| 18 | [Autoencoders](tutorials/tu18_Autoencoders_PreClass.ipynb) |  | describing a drawing over the phone with only two numbers |
-| 19 | [Recurrent networks](tutorials/tu19_RecurrentNeuralNetworks_PreClass.ipynb) |  | reading with a working memory; finding words in a stream of letters |
-| 20 | [Attention and transformers](tutorials/tu20_Transformers_PreClass.ipynb) |  | a cocktail party where every word listens to the others |
-| 21 | [Reinforcement learning](tutorials/tu21_ReinforcementLearning_PreClass.ipynb) |  | learning from rewards, from a rat in a maze to dopamine neurons |
-| 22 | [Diffusion models](tutorials/tu22_DiffusionModels_PreClass.ipynb) (optional self-study, not covered in class) |  | a drop of ink in water, played backwards |
+| 22 | [Autoencoders](tutorials/tu22_Autoencoders_PreClass.ipynb) |  | describing a drawing over the phone with only two numbers |
+| 23 | [Recurrent networks](tutorials/tu23_RecurrentNeuralNetworks_PreClass.ipynb) |  | reading with a working memory; finding words in a stream of letters |
+| 24 | [Diffusion models](tutorials/tu24_DiffusionModels_PreClass.ipynb) |  | a drop of ink in water, played backwards |
 
 ### Databases (optional self-study)
 
@@ -157,9 +172,9 @@ These three tutorials are not covered in class this semester, and nothing in the
 
 | # | tutorial | solutions |
 |---|---|---|
-| 23 | [SQL I: databases and queries](tutorials/tu23_SQL_PreClass.md) |  |
-| 24 | [SQL II: SQLiteStudio, advanced queries](tutorials/tu24_SQLII_PreClass.md) |  |
-| 25 | [SQL III: SQLite from Python](tutorials/tu25_SQLFromPython_PreClass.ipynb) |  |
+| 25 | [SQL I: databases and queries](tutorials/tu25_SQL_PreClass.md) |  |
+| 26 | [SQL II: Letos, advanced queries](tutorials/tu26_SQLII_PreClass.md) |  |
+| 27 | [SQL III: SQLite from Python](tutorials/tu27_SQLFromPython_PreClass.ipynb) |  |
 
 ---
 
