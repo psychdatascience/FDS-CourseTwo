@@ -62,10 +62,10 @@ You now have a folder `FDS2` inside `Documents`, and `pwd` shows that you are in
 
 ### Step 4: Get the course tutorials
 
-Clone the course repository, **naming this semester's branch** (`2027/spring`), and move into its `tutorials` folder:
+Clone the course repository and move into its `tutorials` folder:
 
 ```bash
-git clone --branch 2027/spring https://github.com/psychdatascience/FDS-CourseTwo.git
+git clone https://github.com/psychdatascience/FDS-CourseTwo.git
 cd FDS-CourseTwo/tutorials
 pwd
 ```
@@ -91,7 +91,7 @@ git status
 git log --oneline -3
 ```
 
-`git status` should say that you are on branch `2027/spring` and that there is nothing to commit, and `git log` shows the three most recent changes to the course. **Screenshot 6.**
+`git status` should say that you are on this semester's branch (`2027/spring`) and that there is nothing to commit, and `git log` shows the three most recent changes to the course. **Screenshot 6.**
 
 ---
 
