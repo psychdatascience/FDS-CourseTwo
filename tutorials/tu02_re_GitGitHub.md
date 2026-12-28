@@ -1,5 +1,13 @@
 # The terminal, Git and GitHub: a warm-up
 
+> **Rules for this tutorial and its exercise.**
+>
+> - **No AI tools.** Please do not use ChatGPT, Claude, Gemini, GitHub Copilot, or AI features built into an editor, notebook or browser to write, fix or explain your code or your answers.
+> - **Only the tools this tutorial asks for.** Use the terminal (and, where the tutorial says so, GitHub or Jupyter in your web browser). IDEs and code editors (such as VS Code, PyCharm, Spyder or Cursor) are not allowed.
+> - **Nothing else open.** Keep only this tutorial and the tools it asks you to use open on your computer, and please close all other windows and browser tabs.
+>
+> Working through these problems yourself is how the skills stick, and the instructor and TAs are always glad to help, in class and in office hours.
+
 Welcome back! This first hands-on class wakes up two sets of muscles from FDS I that you will use in every single class this semester.
 
 In **Part 1** you explore your computer's file system from the **terminal** (the text window where you type commands instead of clicking) and hunt for a few hidden "easter eggs": the places where everyday commands, and Python itself, actually live on your computer. In **Part 2** you practise the everyday **Git** and **GitHub** workflow that keeps your projects, and their whole history, safely backed up. Everything happens in the terminal and on the GitHub website: there is no Python to write yet.
@@ -200,7 +208,7 @@ Do a quick
 
 `git status`
 
-`git status` describes the state of your repo: which **branch** you are on (a branch is a line of development; every repo starts with one called `main`, and you will learn much more about branches next class), whether your copy is ahead of or behind GitHub, and which files have changed. It never changes anything, so you can run it as often as you like. It should say something like
+`git status` describes the state of your repo: which **branch** you are on (a branch is a line of development; every repo starts with one called `main`, and you will learn much more about branches in the next tutorial, *Jupyter notebooks, Git branches and pull requests* (tu03)), whether your copy is ahead of or behind GitHub, and which files have changed. It never changes anything, so you can run it as often as you like. It should say something like
 
 ```
 On branch main
@@ -383,7 +391,7 @@ This gives you not only a backup in case anything should happen to your computer
 
 ### Coming up next
 
-Next class you will refresh Jupyter notebooks and learn **branches** and **pull requests**: a way to try out changes safely without touching `main`, and to propose changes to a teammate's repository so they can review them before they are merged. That is exactly how your group will work together on its project, and it builds directly on the clone, commit, push and pull cycle you practised today.
+In the next tutorial, *Jupyter notebooks, Git branches and pull requests* (tu03), you will refresh Jupyter notebooks and learn **branches** and **pull requests**: a way to try out changes safely without touching `main`, and to propose changes to a teammate's repository so they can review them before they are merged. That is exactly how your group will work together on its project, and it builds directly on the clone, commit, push and pull cycle you practised today.
 
 > [!NOTE]
 >
