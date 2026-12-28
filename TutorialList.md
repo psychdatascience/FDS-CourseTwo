@@ -5,7 +5,7 @@ Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, 
 | Tutorial | Topics | Files |
 | -------- | ------ | ----- |
 | 01 | The terminal, Git and GitHub: a warm-up | [tu01_re_GitGitHub_PreClass.md](tutorials/tu01_re_GitGitHub_PreClass.md), [tu01_re_GitGitHub_InClass.md](tutorials/tu01_re_GitGitHub_InClass.md); reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git glossary](tutorials/reference/GitGlossary.md) |
-| 02 | Jupyter notebooks, Git branches and pull requests, in pairs | [tu02_re_GitBranches_PreClass.md](tutorials/tu02_re_GitBranches_PreClass.md), [tu02_re_GitBranches_InClass.md](tutorials/tu02_re_GitBranches_InClass.md); [branch commands](tutorials/reference/GitBranchCommands.md); optional reading: [the full Jupyter review](tutorials/reference/JupyterNotebooks_FullReview.ipynb) |
+| 02 | Jupyter notebooks, Git branches and pull requests (pull requests in pairs in class) | [tu02_re_GitBranches_PreClass.md](tutorials/tu02_re_GitBranches_PreClass.md), [tu02_re_GitBranches_InClass.md](tutorials/tu02_re_GitBranches_InClass.md); [branch commands](tutorials/reference/GitBranchCommands.md); optional reading: [the full Jupyter review](tutorials/reference/JupyterNotebooks_FullReview.ipynb) |
 | 03 | Python review: objects, types, ifs, loops and functions | [tu03_re_PythonVariables_PreClass.ipynb](tutorials/tu03_re_PythonVariables_PreClass.ipynb), [tu03_re_PythonVariables_InClass.ipynb](tutorials/tu03_re_PythonVariables_InClass.ipynb) |
 | 04 | NumPy and Matplotlib review: arrays, and plotting them | [tu04_re_Numpy_PreClass.ipynb](tutorials/tu04_re_Numpy_PreClass.ipynb), [tu04_re_Numpy_InClass.ipynb](tutorials/tu04_re_Numpy_InClass.ipynb) |
 | 05 | Multi-panel figures: subplot, subplots and subplot_mosaic | [tu05_MultiPanelFigures_PreClass.ipynb](tutorials/tu05_MultiPanelFigures_PreClass.ipynb), [tu05_MultiPanelFigures_InClass.ipynb](tutorials/tu05_MultiPanelFigures_InClass.ipynb) |
@@ -27,32 +27,5 @@ Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, 
 | 21 | Neural networks VI: reinforcement learning (prediction errors, Q-learning, dopamine, deep RL) | [tu21_ReinforcementLearning_PreClass.ipynb](tutorials/tu21_ReinforcementLearning_PreClass.ipynb), [tu21_ReinforcementLearning_InClass.ipynb](tutorials/tu21_ReinforcementLearning_InClass.ipynb) |
 | 22 | Neural networks VII: diffusion models (creating from noise, steering, image generators) (optional self-study) | [tu22_DiffusionModels_PreClass.ipynb](tutorials/tu22_DiffusionModels_PreClass.ipynb), [tu22_DiffusionModels_InClass.ipynb](tutorials/tu22_DiffusionModels_InClass.ipynb) |
 | 23 | SQL I: databases and queries (optional self-study) | [tu23_SQL_PreClass.md](tutorials/tu23_SQL_PreClass.md), [tu23_SQL_InClass.md](tutorials/tu23_SQL_InClass.md) |
-| 24 | SQL II: SQLiteStudio, advanced queries (optional self-study) | [tu24_SQLII_PreClass.md](tutorials/tu24_SQLII_PreClass.md) |
+| 24 | SQL II: Letos, advanced queries (optional self-study) | [tu24_SQLII_PreClass.md](tutorials/tu24_SQLII_PreClass.md) |
 | 25 | SQL III: SQLite from Python (optional self-study) | [tu25_SQLFromPython_PreClass.ipynb](tutorials/tu25_SQLFromPython_PreClass.ipynb) |
-
-
----
-Topics notes
-- Review FDS-CourseOne
-  - github, terminal
-  - Python programming
-  - Libraries:
-      - Numpy
-      - Matplotlib
-      - Seaborn
-      - Pandas
-- Curve Fitting
-- Simulations
-- Bootstrapping
-- Probability Distributions
-- Machine Learning: Clustering
-- Machine Learning: Support Vector Machines
-- Machine Learning: Regression
-- Machine Learning: Bayesian
-- Advanced Plotting
-    - Multipanel figures
-    - Animations
-
-- Final Projects - maybe? KISS!
-
-- SQL (make part of a separate course)

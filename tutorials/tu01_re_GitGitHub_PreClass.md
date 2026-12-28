@@ -15,7 +15,7 @@
 >
 > Working through these problems yourself is how the skills stick, and the instructor and TAs are always glad to help, in class and in office hours.
 
-Welcome back! This first hands-on class wakes up two sets of muscles from FDS I that you will use in every single class this semester.
+Welcome back! This first tutorial, which you work through on your own before our first class, wakes up two sets of muscles from FDS I that you will use in every single class this semester.
 
 In **Part 1** you explore your computer's file system from the **terminal** (the text window where you type commands instead of clicking) and hunt for a few hidden "easter eggs": the places where everyday commands, and Python itself, actually live on your computer. In **Part 2** you practise the everyday **Git** and **GitHub** workflow that keeps your projects, and their whole history, safely backed up. Everything happens in the terminal and on the GitHub website: there is no Python to write yet.
 
@@ -29,7 +29,7 @@ The terminal matters for the same reason. Real research data live in folders and
 
 ### Learning goals
 
-By the end of this class you will be able to:
+By the end of this tutorial you will be able to:
 
 - Navigate the file system from the terminal (`pwd`, `cd`, `ls`, `find`)
 - Create a repository on GitHub and clone it to your computer
@@ -44,15 +44,18 @@ By the end of this class you will be able to:
 | Part 2: Git and GitHub | Make a repository, clone it, then send changes up to GitHub and bring changes down | 45 minutes |
 | What to turn in | A link and three paths, on Canvas | 5 minutes |
 
-Work at your own pace. If you get stuck on a step for more than a few minutes, ask for help in class: getting unstuck quickly is part of learning these tools, not a sign that you are behind.
+Work at your own pace; you can split the work over more than one sitting. If you get stuck on a step for more than a few minutes, write down the command you typed and what the terminal printed, then ask us in office hours or at the start of class: getting unstuck quickly is part of learning these tools, not a sign that you are behind.
+
+Along the way you will find short **Try it** and **Check your understanding** questions. Each takes a minute or two: answer them in your own notes before you read on. They are not handed in, but they are the quickest way to find out whether an idea has really clicked.
 
 ### Prerequisites
 
 - Internet access
+- **Anaconda** (free at [anaconda.com/download](https://www.anaconda.com/download)), or the smaller Miniconda. It provides Python, Jupyter and the `conda` command, which you will use in the in-class exercise to create the course's Python environment. If you installed it for FDS I, you already have it.
 - A terminal and Git:
   - **Mac:** the built-in **Terminal** app (in Applications → Utilities). Git comes with Apple's command-line tools; if typing `git --version` asks you to install them, say yes.
   - **Linux:** any terminal.
-  - **Windows:** **Git Bash**, which is installed together with [Git for Windows](https://git-scm.com/download/win), is the easiest choice, because it understands the same commands as Mac and Linux. PowerShell (inside the Windows **Terminal** app) also works for most of Part 2, but several Part 1 commands behave differently there; we point out the differences as we go.
+  - **Windows:** **Git Bash**, which is installed together with [Git for Windows](https://git-scm.com/download/win), is the one to use, because it understands the same commands as Mac and Linux (the in-class exercise needs it too). PowerShell (inside the Windows **Terminal** app) also works for most of Part 2, but several Part 1 commands behave differently there; we point out the differences as we go.
 - A GitHub account (free at [github.com](https://github.com))
 - From FDS I, if you want a refresher:
   - [Introduction to the computer file system](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu04_TerminalAndFileSystem.md) and [additional practice](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu04_FileSystemExercises.md)
@@ -115,9 +118,11 @@ Once you have explored your home directory, pop up to the very top of the file s
 
 and look around with `ls` (or `ls -p`). On a Mac you will see directories such as `Applications`, `Library`, `System`, `Users`, `bin` and `usr`; on Linux, `home`, `bin`, `usr` and `etc`. In Git Bash on Windows, `/` is the folder where Git for Windows was installed, and your actual drive is at `/c`.
 
+**Check your understanding:** you start in your home directory, `/Users/yourname`, and type `cd Documents`, then `cd ..`, then `cd /`, then `cd usr`, then `cd bin`. Without running anything, what will `pwd` print now? (On Linux, start from `/home/yourname`; the answer is the same.)
+
 **Check your understanding:** are there directories at the root with the same names as directories in your home folder (for example, `Library` on a Mac)? Why might that be? (Hint: think about which settings and files belong to *you*, and which belong to *every* user of the computer.)
 
-If you find anything interesting along the way, share it with the class.
+If you find anything interesting along the way, make a note of it and share it with the class.
 
 ## Easter egg hunt
 
@@ -149,6 +154,8 @@ And this finds anything whose name starts with "Python" in the Documents folder:
 This time there are five matches, including files buried several levels deep (like `./Documents/PythonTesting/.idea/PythonTesting.iml`), which shows that `find` looks inside every subdirectory.
 
 The splat (`*`) is a **wildcard**: it matches any run of characters, including none at all. It can also go at the beginning or in the middle, and you can use more than one (so `*.*` matches any file name with a dot in it, such as `notes.txt`). Keep the quotation marks around the name: without them, the terminal tries to expand the `*` itself before `find` ever sees it.
+
+**Check your understanding:** you run `find ~/Documents -name "*.csv"`. Which of these would it print: `~/Documents/data.csv`, `~/Documents/study1/raw/survey.csv`, `~/Desktop/notes.csv`? Why?
 
 A few practical tips for the hunt:
 
@@ -187,7 +194,7 @@ Name your new repo whatever you want, for example "inClassRep". Tick **Add a REA
 
 Now edit the README on GitHub: click `README.md`, then the pencil icon, add a line such as "This is an FDS test repo", and click **Commit changes** to save. (On GitHub, saving an edit *is* making a commit.)
 
-A note for later: it is possible to make a new repo on your computer first and then connect it to GitHub, but it is easier to go in the direction we use today, creating the repo on GitHub and cloning it to your computer.
+A note for later: it is possible to make a new repo on your computer first and then connect it to GitHub, but it is easier to go in the direction we use here, creating the repo on GitHub and cloning it to your computer.
 
 If you have a project that you've been working on outside of Git and GitHub (say, last semester's analysis folder), the easiest thing to do is create an empty repo on GitHub, clone it, copy or move your existing files into the repo folder, and then `git add` them to the repo (you will see `git add` in a few minutes).
 
@@ -230,7 +237,7 @@ nothing to commit, working tree clean
 
 Now for the core loop: change a file on your computer, save the change as a commit, and send it to GitHub.
 
-Make a change to your `README.md` file, for example add a sentence about what you hope to learn this semester. Use any text editor\* you like (see the note on text files and the note on `nano` below). Just make sure it stays a plain text file, and save it.
+Make a change to your `README.md` file, for example add a sentence about what you hope to learn this semester. Use any plain-text editor\* (`nano` in the terminal, TextEdit in plain-text mode on a Mac, or Notepad on Windows), not a code editor (see the note on text files and the note on `nano` below). Just make sure it stays a plain text file, and save it.
 
 Do a `git status` again. The output should now include `modified:   README.md` (usually in red), under the heading `Changes not staged for commit`. Git has noticed that the file is different from the last commit, but it has not saved anything yet.
 
@@ -264,7 +271,7 @@ Now go to the remote copy of your repo on GitHub (refresh the browser tab if it'
 
 What you just did, edit → commit → push, is our basic workflow for editing files and using GitHub as a backup service. If anything were to happen to your laptop, all would not be lost, because all of your work (including the history of changes) is safely stored on GitHub's servers and can be accessed from any computer.
 
-**Check your understanding:** after `git commit` but before `git push`, if your laptop fell into a lake, would GitHub have your README change? (No: a commit lives only on your computer until you push it.)
+**Check your understanding:** after `git commit` but before `git push`, if your laptop fell into a lake, would GitHub have your README change? In one sentence each, what does a commit do, and what does a push do?
 
 ## Add a new file locally and push
 
@@ -297,6 +304,8 @@ Now we can commit, and then push up to the GitHub repo:
 
 (The `-a` is not needed here, because the file is already staged, but it does no harm.)
 
+**Check your understanding:** suppose you edit `README.md` *and* create a new file `notes.txt`, then run only `git commit -a -m "update"` (no `git add`). Which of the two changes is in the commit? What will `git status` show about `notes.txt` afterwards?
+
 (Optional) `git status`: it should say you are ahead of 'origin/main' by 1 commit.
 
 `git push origin`
@@ -314,6 +323,8 @@ You might think that all plain text files end with a `.txt` extension. Some do, 
 In reality, many of the files we deal with are plain text files too. This tutorial, `tu01_re_GitGitHub_PreClass.md`, is a plain text file. It has the `.md` extension to tell you, other people, the operating system and other applications that the text inside is written in **Markdown**, a simple way of marking headings, bold text and lists with symbols like `#` and `**`, and can be treated as such. Same with `.py` files, `.R` files, `.csv` data files, and so on: these are all plain text files, and the extension tells the world that they contain Python code, R code or comma-separated data.
 
 The nice thing about plain text files is that you can edit them in ***anything***: from a terminal-based editor like `nano` or `vi`, to bare-bones graphical editors like CotEditor or TextEdit (Mac) or Notepad (Windows), to Microsoft Word or Google Docs. If you use something like the last two, however, make sure you save the file as ***plain text***, not `.docx` or another word-processor format! (TextEdit on a Mac also starts in "rich text" mode; choose **Format → Make Plain Text** first.)
+
+**Check your understanding:** which of these are plain text files: `thesis.docx`, `analysis.py`, `reaction_times.csv`, `README.md`, `poster.png`? How could you check one you are not sure about?
 
 This is also why Git works so well with code: because the files are plain text, Git can show you exactly which lines changed between two versions.
 
@@ -350,6 +361,8 @@ That looks good: nothing looks like it's going to destroy the local repo, so let
 
 Voilà! Now you have the new file (again, you can confirm this with an `ls`), and your local repo is in sync with the `origin` version on GitHub! Run `git status` to see `Your branch is up to date with 'origin/main'`.
 
+**Check your understanding:** right after `git fetch`, but before `git merge`, would `ls` show `fileOnGitHub.py`? Would `git log --oneline origin` show the commit that created it? What does that tell you about where `fetch` puts the new commits?
+
 ## Change a file on GitHub and pull
 
 Using `git fetch` and then `git merge` is considered the safe way to update your local repo with changes made to the origin (the GitHub repo), because you get to inspect the changes in between. `git pull origin` does both steps at once: it fetches and immediately merges. That makes it the quick but slightly "dangerous" way to sync your local repo with the version on GitHub, to be used when you are ***absolutely sure*** that the version on GitHub is what you want. It doesn't stop to show you anything first; it just incorporates any changes on the origin into your local branch.
@@ -366,7 +379,7 @@ Many people (including your instructors) fall into the habit of using `git pull 
 
 **What if pull or merge complains?** If you have uncommitted changes to the same file that GitHub changed, Git refuses with a message like `Your local changes would be overwritten by merge`. That is Git protecting your work: commit your changes first (`git commit -a -m "..."`), then pull again. If Git ever reports a **conflict** (both sides changed the same lines), don't panic and ask us; you will learn to resolve conflicts later in the semester.
 
-**Try it:** edit `README.md` on GitHub *and* edit a *different* file on your computer. Commit your local change, then run `git pull origin` followed by `git push origin`. Can you explain, using `git status` and `git log --oneline`, what happened at each step?
+**Try it:** edit `README.md` on GitHub *and* edit a *different* file on your computer. Commit your local change, then run `git pull origin` followed by `git push origin`. Can you explain, using `git status` and `git log --oneline`, what happened at each step? (If the pull stops with a message about `divergent branches` and how to reconcile them, run `git config --global pull.rebase false` once and pull again. If Git then opens an editor for a merge message, just keep the message it wrote: in `nano` press `control-X`; in `vi` press `esc`, type `:wq` and press return.)
 
 ---
 
@@ -398,7 +411,7 @@ This gives you not only a backup in case anything should happen to your computer
 
 ### Coming up next
 
-In the next tutorial, *Jupyter notebooks, Git branches and pull requests* (tu02), you will refresh Jupyter notebooks and learn **branches** and **pull requests**: a way to try out changes safely without touching `main`, and to propose changes to a teammate's repository so they can review them before they are merged. That is exactly how your group will work together on its project, and it builds directly on the clone, commit, push and pull cycle you practised today.
+In the next tutorial, *Jupyter notebooks, Git branches and pull requests* (tu02), you will refresh Jupyter notebooks and learn **branches** and **pull requests**: a way to try out changes safely without touching `main`, and to propose changes to a teammate's repository so they can review them before they are merged. That is exactly how your group will work together on its project, and it builds directly on the clone, commit, push and pull cycle you practised here.
 
 > [!NOTE]
 >

@@ -117,24 +117,56 @@ cat notes.txt               # the file as it is now
 
 ## Getting ready for the in-class exercise
 
-In class you work through the tutorial itself, hands on, and turn in a link to your repository and the paths of a few programs you found. Here is what helps most.
+The in-class exercise for Tutorial 01 is a setup check. You use the terminal to look around your computer, connect conda to your terminal, create the course's Python environment, get the course material with `git clone`, and check it with `git status`. You take a screenshot after each step and hand them all in as one PDF. Here is the background that makes those steps make sense.
 
-**Know where you are.** Almost every terminal problem in this class comes from being in the wrong directory. Make `pwd` a reflex before you run `find`, `git clone` or any Git command. The message `fatal: not a git repository` simply means "you are not inside a repository folder right now".
+**Pick the right terminal.** On a Mac, use the **Terminal** app; on Linux, any terminal. On Windows, use **Git Bash**, which is installed with Git for Windows. Windows has other text windows too (the Command Prompt, PowerShell and the Anaconda Prompt), but they speak different command languages: `pwd` and `ls` behave differently or not at all, and options such as `mkdir -p` are not understood. Git Bash speaks the same language (called **bash**) as Mac and Linux terminals, so every command in this course works the same way for everyone.
 
-**Read paths like addresses.** A path that starts with `/` begins at the root of the file system; a path that starts with `~` begins at your home directory; a path with neither begins where you are now. `..` means "one level up". Try predicting where a `cd` will take you before you press return.
+**Know where you are.** Almost every terminal problem in this class comes from being in the wrong directory. Make `pwd` a reflex before you run `git clone` or any Git command. Paths work like addresses: a path that starts with `/` begins at the root of the file system, a path that starts with `~` begins at your home directory, and a path with neither begins where you are now. `..` means "one level up". For example, this makes a folder for a different project and moves into it:
 
-**Use `find` patiently.** `find` searches a directory *and everything inside it*, so the place you start from matters: starting high in the tree searches more but takes longer. Messages such as `Permission denied` or `Operation not permitted` are normal when you search system folders and do not mean you did anything wrong. Remember to keep quotation marks around names that contain the `*` wildcard. As a warm-up, use `find` to look for something you know exists, such as a file in your own Documents folder, before you go hunting for programs.
+```bash
+cd ~/Documents
+mkdir -p PsychLab
+cd PsychLab
+pwd
+```
 
-**Keep the two directions straight.** Push sends your commits *up* to GitHub. Fetch, merge and pull bring commits *down* from GitHub. A good habit is to run `git status` before and after each of them and read what it says.
+`mkdir -p` makes the folder only if it is not there already (without `-p`, it complains when the folder exists), and `pwd` confirms where you ended up.
 
-**Expect a sign-in step on your first push.** GitHub does not accept your account password in the terminal. Your computer may open a browser window for you to sign in, or ask for a personal access token. This is normal and only has to be set up once per computer; ask for help if it gets in your way.
+**What `conda init` does.** A terminal does not automatically know where programs live: it searches a list of folders called the **PATH**. Running `conda init` once adds a few lines to the start-up file of your shell (the program that reads your commands), so that every new terminal window can find `conda` and use `conda activate`. That is why you have to close the terminal and open a new one afterwards: the start-up file is only read when a terminal opens. The shell's name matters: Git Bash and most Linux terminals run **bash**, and the Mac Terminal runs **zsh**, so the command is `conda init bash` or `conda init zsh`. On Windows, Git Bash cannot find conda until this is done, which is why you run `conda init bash` from the Anaconda Prompt, which already knows where conda is.
+
+**What an environment is.** A conda **environment** is a separate folder with its own Python and its own set of libraries. A recipe file (by convention `environment.yml`) lists what goes in it, and `conda env create -f <file>` builds it. Here is a tiny recipe for an imaginary lab project:
+
+```yaml
+name: memorylab
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+```
+
+`conda env create -f memorylab.yml` would build an environment called `memorylab`; `conda activate memorylab` switches it on (the prompt then starts with `(memorylab)`), and `conda deactivate` switches it off again. `conda env list` shows every environment on your computer, with a `*` next to the active one. Creating an environment downloads many files, so it can take several minutes: start it early and let it run.
+
+**Cloning a repository you do not own.** `git clone <address>` works for any public repository, not only your own: you get a full copy, with its history, in a new folder named after the repository. You can read and run everything in it. (You could not push changes back to someone else's repository unless they give you access; that is what pull requests, in Tutorial 02, are for.)
+
+**Read `git status` carefully.** Its first line names the branch you are on. A repository can have many branches, and the one you land on after cloning is the repository's **default branch**, which its owner chooses; it is not always called `main`. The next lines tell you whether your copy matches GitHub's and whether any files have changed. For example, in a repository whose default branch is called `analysis`, a fresh clone says:
+
+```
+On branch analysis
+Your branch is up to date with 'origin/analysis'.
+
+nothing to commit, working tree clean
+```
+
+**Screenshots that tell the story.** A good screenshot of a terminal shows both the command you typed and everything the terminal printed in reply, so that someone else can see exactly what happened. Take each one right after the step it belongs to, and put them in order in one document before you save it as a PDF.
 
 **Common mistakes to watch for:**
 
-- Committing but forgetting to push (your change is not on GitHub yet).
-- Creating a new file but forgetting to `git add` it (`commit -a` only includes files Git already tracks).
-- Saving a code or Markdown file from a word processor in a word-processor format instead of plain text.
-- Cloning a repository inside another repository. Clone from a general folder, such as `~/Documents/GitHub`.
+- Typing the commands in the Anaconda Prompt or PowerShell on Windows instead of Git Bash.
+- Forgetting to close and reopen the terminal after `conda init`.
+- Running `conda env create` from a folder that does not contain `environment.yml` (check with `ls` first).
+- Forgetting `conda activate` in a new terminal window: each new window starts outside the environment.
+- Cloning a repository inside another repository. Clone from a general folder.
 
 ## Key ideas
 

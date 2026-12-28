@@ -2,7 +2,7 @@
 
 # SQL III: SQLite from Python with sqlite3 and pandas
 
-In Tutorials 23 and 24 you wrote SQL in SQLiteStudio. Tutorial 25 brings SQL into Jupyter: you connect to a database from Python, send queries, and load the results straight into a pandas DataFrame, without exporting CSV files by hand. This reading explains the tools that make this possible, where they came from, why query parameters matter, and how to prepare for the tutorial's tasks.
+In Tutorials 23 and 24 you wrote SQL in Letos. Tutorial 25 brings SQL into Jupyter: you connect to a database from Python, send queries, and load the results straight into a pandas DataFrame, without exporting CSV files by hand. This reading explains the tools that make this possible, where they came from, why query parameters matter, and how to prepare for the tutorial's tasks.
 
 ## Why query a database from Python?
 
