@@ -194,7 +194,7 @@ Joining information from multiple tables is a fundamental aspect of SQL. After a
 
 Here is a diagram showing the four types of joins. A represents the left table and B represents the right table.
 
-  <img src="/Users/lkcormack/Documents/GitHub/FDS-CourseTwo/data/SQL-Join-Types.png" alt="SQL JOIN explained - IONOS" style="zoom:50%;" />
+  <img src="data/SQL-Join-Types.png" alt="SQL JOIN explained - IONOS" style="zoom:50%;" />
 
   Most often, we want to do an inner join; in SQL, you can specify this with `INNER JOIN`, but this is also the default if you just use `JOIN`.
 
@@ -262,7 +262,7 @@ Aliases are completely optional. They can make columns in a view more descriptiv
 Consider a query on the `rexon_metals.db` database where we need to join the `customer`, `product`, and `customer_order` tables. Without aliases, it looks like this:
 
 ```sqlite
-SELECT customer.customer_name, product.description, product.price
+SELECT customer.name, product.description, product.price
 FROM customer_order
 JOIN customer ON customer_order.customer_id = customer.customer_id
 JOIN product ON customer_order.product_id = product.product_id;
@@ -271,7 +271,7 @@ JOIN product ON customer_order.product_id = product.product_id;
 Here’s the same query using aliases to make it more concise:
 
 ```sqlite
-SELECT c.customer_name, p.description, p.price
+SELECT c.name, p.description, p.price
 FROM customer_order co
 JOIN customer c ON co.customer_id = c.customer_id
 JOIN product p ON co.product_id = p.product_id;
@@ -283,7 +283,9 @@ Whether you use aliases or not is totally up to you (or your boss or team leader
 
 ### 6. Exercises
 
-**A**. Make a View that has columns 1) station_number, 2) days_with_precipitation (which will be an aggregation of the `GROUP BY` following a `WHERE` filter), and 3) a station_type indicating whether the station was a “Wet Station” or a “Dry Station” depending whether the station got more than 6 days of rain or not. Order the View by days_with_precipitation.Hint: Since the weather station data is a single table, we won’t need to use a join, but we will to use aggregations and a `CASE - WHEN - ELSE`.Hint: Since the weather station data is a single table, we won’t need to use a join, but we will to use aggregations and a `CASE - WHEN - ELSE`.
+**A**. Make a View that has columns 1) station_number, 2) days_with_precipitation (which will be an aggregation of the `GROUP BY` following a `WHERE` filter), and 3) a station_type indicating whether the station was a “Wet Station” or a “Dry Station” depending whether the station got more than 6 days of rain or not. Order the View by days_with_precipitation.
+
+Hint: Since the weather station data is a single table, we won’t need to use a join, but we will need to use aggregations and a `CASE - WHEN - ELSE`.
 
 **B**. Use JOIN to create a view from the rexon_metals.db showing customer name (customer.name)  and price paid (customer_order.order_qty * product.price) for each order.
 
