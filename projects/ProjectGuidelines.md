@@ -2,6 +2,18 @@
 
 Work in groups of 2 or 3. Please self-select these groups ASAP. Once you have your group, create a public GitHub repository for it (one of the team members will take the lead in doing this using their GitHub account). This way you can collaborate on writing the code via GitHub  [pull requests (PR)](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). Having a GitHub repo to which everybody has contributed is a  requirement for the project.
 
+#### Project proposal
+
+Before you start, your group sends the instructor on Canvas **who is in the group** and a **project proposal**, written with the [project proposal template](ProjectProposalTemplate.docx). The proposal is at most **two pages**, in 10-point Arial, and has these parts:
+
+1. **Abstract:** 3 to 5 sentences on the topic, the dataset, the goal of the analysis and what you expect to learn.
+2. **Dataset description:** what the data are, their size, source and key variables, with a working URL to the dataset.
+3. **Research questions or hypotheses:** specific and measurable, and answerable with the variables in the dataset.
+4. **Analytical approach:** the methods you will use (descriptive statistics, visualization, inferential tests, simulations or machine learning), which variables each analysis uses, and why each method fits your questions.
+5. **Tools and deliverables:** what you will hand in.
+
+Your project starts once the instructor has approved the group and the proposal. The approval deadlines for each project are in the syllabus.
+
 #### Basic project types
 
 * Analyze a publically available dataset to answer an interesting question or questions.
