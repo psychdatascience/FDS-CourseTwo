@@ -1,5 +1,7 @@
 ## Introduction to SQL
 
+**Before you start:** read the [background reading for this tutorial](readings/tu23_SQL_Reading.md) (optional, but helpful).
+
 > **Rules for this tutorial and its exercise.**
 >
 > - **No AI tools.** Please do not use ChatGPT, Claude, Gemini, GitHub Copilot, or AI features built into an editor, notebook or browser to write, fix or explain your code or your answers.
