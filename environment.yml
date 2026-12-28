@@ -20,7 +20,7 @@ dependencies:
   - scipy
   - openpyxl    # Tutorial 06 writes Excel files
   - wordcloud   # one example in the tutorials
-  - openai      # Tutorial 14 (needs an API key)
+  - openai      # Tutorial 20 (needs an API key)
   - pip
 # Optional, large: PyTorch, used only in the optional "meet PyTorch" parts of
-# Tutorials 16-22. Install it later with:  conda install -n fds2 -c conda-forge pytorch
+# Tutorials 17-24. Install it later with:  conda install -n fds2 -c conda-forge pytorch

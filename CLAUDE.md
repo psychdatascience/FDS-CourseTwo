@@ -42,16 +42,16 @@ These are the rules for any AI agent (Claude Code or another tool) working on Fo
 
 ## 5. Names and structure of the course material
 
-- Tutorials are numbered **01–25 in teaching order, with no gaps and no half numbers** (no `16o5`). One tutorial per number.
+- Tutorials are numbered **01–27 in teaching order, with no gaps and no half numbers** (no `16o5`). One tutorial per number.
 - File names: tutorial `tutorials/tuNN_Title_PreClass.(ipynb|md)`; in-class exercise `tutorials/tuNN_Title_InClass.(ipynb|md)`; solutions add `_S` (`tuNN_Title_PreClass_S.ipynb`, `tuNN_Title_InClass_S.ipynb`); reading `tutorials/readings/tuNN_Title_Reading.md`; review tutorials keep `re_` (`tu03_re_PythonVariables_…`).
 - Never call the exercises "homework" or `HW`: they are **in-class exercises** (`_InClass`).
 - Reference sheets used by several tutorials go in `tutorials/reference/`, without numbers. Data go in `tutorials/data/` (the source of truth). No PDF copies of Markdown files; no duplicate or old versions in `tutorials/` (move retired material to `unused/`).
-- Tutorial 22 (diffusion models) and tutorials 23–25 (SQL) are **optional self-study**, not covered in class.
+- Tutorials 22–24 (autoencoders, recurrent networks, diffusion models) and 25–27 (SQL) are **optional self-study**, not covered in class.
 - FDS I uses two-digit numbers too (`tu01`–`tu22`); its solutions keep their own old numbers.
 
 ## 6. Content rules for tutorials, exercises and readings
 
-- **Rules statement.** Every tutorial and in-class exercise starts with "Rules for this tutorial and its exercise": no AI tools; Jupyter (Notebook or JupyterLab) in the web browser on a local copy of the file, no IDEs or code editors (VS Code, PyCharm, Spyder, Cursor) and no online notebook services (Colab); nothing else open. Tutorial 14 allows calling a language model as the exercise asks; terminal, Git and SQL tutorials say "only the tools this tutorial asks for".
+- **Rules statement.** Every tutorial and in-class exercise starts with "Rules for this tutorial and its exercise": no AI tools; Jupyter (Notebook or JupyterLab) in the web browser on a local copy of the file, no IDEs or code editors (VS Code, PyCharm, Spyder, Cursor) and no online notebook services (Colab); nothing else open. Tutorial 20 allows calling a language model as the exercise asks; terminal, Git and SQL tutorials say "only the tools this tutorial asks for".
 - **Never recommend** AI tools for coursework, IDEs or Colab anywhere in the material.
 - **No class dates** (or semester-specific dates) in tutorials, exercises or readings. Refer to tutorials by number and name. Dates live only in the syllabus and on Canvas.
 - **In-class exercises fit in under one hour** (class is 1 h 15 min; aim for about 50 minutes of required work). Extra questions are marked "(optional)" in the heading with the line "*Optional: do this if you finish the required questions early.*", never deleted. A required question must not depend on an optional one.
@@ -65,7 +65,9 @@ These are the rules for any AI agent (Claude Code or another tool) working on Fo
 - Tutorials are due **11:59 pm on Monday and Wednesday**, the evening before class (tutorial 02 is due on its class day when Monday is a holiday). In-class exercises are due **at the end of class, or 11:59 pm the same day (Tuesday or Thursday) at the latest**.
 - Spring 2027: 28 classes, last class **Thu Apr 22** with Project 2 presentations; Apr 15 and Apr 20 are project work classes.
 - **Projects** (two, in groups of 2–3): the group and a proposal written with `projects/ProjectProposalTemplate.docx` (at most two pages, 10-point Arial) must be approved by the instructor before work starts (Spring 2027: Feb 16 and Apr 6). Deliverables for each project: an **APA-style report of at most 10 pages**, the **GitHub repository**, and the **PowerPoint slides** of a **10-minute presentation**. Groups are expected to work together outside class too. The template, `projects/ProjectGuidelines.md`, `projects/ProjectDeliverables.md` and the syllabus must always agree.
-- The syllabus docx is built from `tools/build_syllabus.js` with `node tools/build_syllabus.js syllabus/<file>.docx` (needs the `docx` npm package; install it in a temporary folder, not in the repository). The PDF is exported from Word by the instructor. Do not edit historical planning documents.
+- **One source for dates:** `tools/schedule.json` (in the syllabus repository) holds every class date, the tutorial list and the project deadlines. Change dates there only.
+- **Syllabus:** `tools/build_all.sh` builds the Word file, a web page and the student PDF (printed by Chrome or Chromium) from `tools/build_syllabus.js` and `schedule.json` (needs Node.js with the `docx` npm package on `NODE_PATH`; install it in a temporary folder, not in the repository). Placeholders in `[[double brackets]]` are for the instructor to fill in. Do not edit historical planning documents.
+- **Canvas:** `tools/build_canvas.py --out <file>.imscc` builds the importable Canvas course: the syllabus page, one module per week, every assignment with its due date and points (10 per tutorial and exercise, 100 per project; groups weighted 30/25/25/20), readings as pages, and the tutorials, data, template and videos as files (needs the `markdown` Python package). Videos that the instructor has not checked stay hidden. Rebuild it after any change to the material or the schedule; do not edit a Canvas course by hand where the package can do it.
 - The week-1 background survey (`canvas/background_survey/`) is imported into Canvas; its answers stay on Canvas.
 
 ## 8. Autograder

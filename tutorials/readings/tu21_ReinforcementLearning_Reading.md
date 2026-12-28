@@ -45,7 +45,7 @@ trial 10: error 0.134, expectation now 0.893
 trial 15: error 0.044, expectation now 0.965
 ```
 
-The expectation rises quickly at first and then more and more slowly, because each step is proportional to the remaining error. This **negatively accelerated** learning curve is what conditioning experiments typically show. After $n$ trials the remaining error is $(1 - \alpha)^n$, here $0.8^{15} \approx 0.035$, which is the same exponential fading you met in the leaky memory of Tutorial 19.
+The expectation rises quickly at first and then more and more slowly, because each step is proportional to the remaining error. This **negatively accelerated** learning curve is what conditioning experiments typically show. After $n$ trials the remaining error is $(1 - \alpha)^n$, here $0.8^{15} \approx 0.035$, which is the same exponential fading you met in the leaky memory of Tutorial 23.
 
 The key insight of Rescorla and Wagner is that learning is driven by **surprise**, not by mere pairing. When several cues are present, they **share** one prediction error: their predictions add up, and all of them are corrected by the same error. A striking consequence is **blocking**, discovered by **Leon Kamin** (1969). If a light already predicts food perfectly, then adding a tone alongside the light teaches the animal almost nothing about the tone, even though the tone is paired with food many times:
 
@@ -389,7 +389,7 @@ A Q-table needs one entry for each state and action, which is impossible for a g
 - **TD-Gammon.** In the early 1990s **Gerald Tesauro** at IBM trained a neural network with TD learning to play backgammon by playing against itself. It reached the level of the best human players and even changed how experts played some opening moves.
 - **DQN.** In 2015 a team at DeepMind led by **Volodymyr Mnih** published a **deep Q-network** that learned to play 49 Atari video games from the screen pixels and the score alone, reaching human-level play on many of them, with one network design and one set of settings for all games. Two tricks made it stable: **experience replay** (storing past steps and learning from random samples of them, loosely compared with the replay of experiences in the hippocampus during rest) and a slowly updated copy of the network for computing targets.
 - **AlphaGo.** In March 2016 **AlphaGo** (David Silver and colleagues) defeated **Lee Sedol**, one of the world's strongest Go players, by four games to one. It combined networks trained on human games and then by self-play with a search through possible future moves. Its successor, AlphaGo Zero (2017), learned from self-play alone, without human games.
-- **Language models.** **Reinforcement learning from human feedback** is one of the steps used to turn a next-word predictor (Tutorial 20) into a helpful assistant: people rate the model's answers, a network learns to predict their ratings, and the language model is trained to produce answers with high predicted ratings.
+- **Language models.** **Reinforcement learning from human feedback** is one of the steps used to turn a next-word predictor (Tutorial 19) into a helpful assistant: people rate the model's answers, a network learns to predict their ratings, and the language model is trained to produce answers with high predicted ratings.
 
 Sutton and Barto wrote the textbook that defined the field, *Reinforcement Learning: An Introduction*, and received the 2024 ACM Turing Award, often called the Nobel Prize of computing, for their foundational work on reinforcement learning.
 

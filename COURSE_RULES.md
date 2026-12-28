@@ -27,7 +27,7 @@ Welcome, and thank you for helping with Foundations of Psychological Data Scienc
 - Tutorials are numbered **01 to 25** in the order we teach them, with no gaps.
 - Each tutorial has a pre-class file and an in-class exercise with matching names, for example `tu04_re_Numpy_PreClass.ipynb` and `tu04_re_Numpy_InClass.ipynb`. Solutions add `_S`. Readings are in `tutorials/readings/`, for example `tu04_re_Numpy_Reading.md`.
 - We say "in-class exercise", not "homework".
-- Tutorial 22 (diffusion models) and tutorials 23–25 (SQL) are optional self-study.
+- Tutorials 22–24 (autoencoders, recurrent networks, diffusion models) and 25–27 (SQL) are optional self-study.
 
 ## What every tutorial and exercise must have, and must not have
 
@@ -41,7 +41,7 @@ Welcome, and thank you for helping with Foundations of Psychological Data Scienc
 
 - Tutorials are due **11:59 pm Monday and Wednesday**, the evening before class. In-class exercises are due **at the end of class**, or 11:59 pm the same day at the latest.
 - Two group projects (groups of 2–3). Each starts with the group and a **proposal** (at most two pages, using `projects/ProjectProposalTemplate.docx`) approved by the instructor. Each ends with an **APA-style report of at most 10 pages**, the **GitHub repository** and the **PowerPoint slides** of a **10-minute presentation**. Groups also work together outside class.
-- The syllabus is built from `tools/build_syllabus.js` in the syllabus repository; after a change, rebuild the Word file and export the PDF from Word.
+- All class dates live in one file, `tools/schedule.json`, in the syllabus repository. From it, `tools/build_all.sh` builds the syllabus (Word, web page and student PDF), and `tools/build_canvas.py` builds the Canvas course package with every module and due date. After a change, rebuild both, and the syllabus and Canvas will always agree.
 
 ## Grading with the autograder
 
