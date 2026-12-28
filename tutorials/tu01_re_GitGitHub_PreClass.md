@@ -48,10 +48,10 @@ Work at your own pace. If you get stuck on a step for more than a few minutes, a
   - **Windows:** **Git Bash**, which is installed together with [Git for Windows](https://git-scm.com/download/win), is the easiest choice, because it understands the same commands as Mac and Linux. PowerShell (inside the Windows **Terminal** app) also works for most of Part 2, but several Part 1 commands behave differently there; we point out the differences as we go.
 - A GitHub account (free at [github.com](https://github.com))
 - From FDS I, if you want a refresher:
-  - [Introduction to the computer file system](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu02_IntroToFileSystem.md) and [additional practice](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu02_Additional_FileSystem.md)
-  - [Introduction to the Unix/Linux terminal](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu02_terminal.md)
-  - [Introduction to Git and GitHub](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu01_IntroductionToGitAndGitHub.md) and [making a repository](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu02_MakeARepo_IntroToMD.md)
-  - [Git via the terminal](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu03_GitViaTerminal.md), [advanced Git](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu03_git.md) and [cloning repositories](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu03_gitClone.md)
+  - [Introduction to the computer file system](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu04_TerminalAndFileSystem.md) and [additional practice](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu04_FileSystemExercises.md)
+  - [Introduction to the Unix/Linux terminal](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu04_ShellCommands.md)
+  - [Introduction to Git and GitHub](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu02_GitHubOverview.md) and [making a repository](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu03_MakeARepoAndMarkdown.md)
+  - [Git via the terminal](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu05_GitViaTerminal.md), [advanced Git](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu05_GitBasicsExercise.md) and [cloning repositories](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu05_GitClone.md)
 - Keep the [Git commands](reference/GitCommands.md) and [Git glossary](reference/GitGlossary.md) reference sheets open as you work.
 
 ### A few words we will use a lot

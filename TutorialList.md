@@ -1,11 +1,11 @@
 ### FDS-II (PSY 371F)  Listing of Tutorials
 
-Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, worked through before class, and most have an `_InClass` file, the in-class exercise done in class. Reference sheets that go with several tutorials are in [tutorials/reference/](tutorials/reference/). Tutorials 23 to 25 (SQL) are optional self-study and are not covered in class.
+Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, worked through before class, and an `_InClass` file, the in-class exercise done in class (tutorials 24 and 25, optional self-study, have their exercises inside the tutorial). Reference sheets that go with several tutorials are in [tutorials/reference/](tutorials/reference/). Tutorials 23 to 25 (SQL) are optional self-study and are not covered in class.
 
 | Tutorial | Topics | Files |
 | -------- | ------ | ----- |
-| 01 | The terminal, Git and GitHub: a warm-up | [tu01_re_GitGitHub_PreClass.md](tutorials/tu01_re_GitGitHub_PreClass.md); reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git glossary](tutorials/reference/GitGlossary.md) |
-| 02 | Jupyter notebooks, Git branches and pull requests, in pairs | [tu02_re_GitBranches_PreClass.md](tutorials/tu02_re_GitBranches_PreClass.md); [branch commands](tutorials/reference/GitBranchCommands.md); optional reading: [the full Jupyter review](tutorials/reference/JupyterNotebooks_FullReview.ipynb) |
+| 01 | The terminal, Git and GitHub: a warm-up | [tu01_re_GitGitHub_PreClass.md](tutorials/tu01_re_GitGitHub_PreClass.md), [tu01_re_GitGitHub_InClass.md](tutorials/tu01_re_GitGitHub_InClass.md); reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git glossary](tutorials/reference/GitGlossary.md) |
+| 02 | Jupyter notebooks, Git branches and pull requests, in pairs | [tu02_re_GitBranches_PreClass.md](tutorials/tu02_re_GitBranches_PreClass.md), [tu02_re_GitBranches_InClass.md](tutorials/tu02_re_GitBranches_InClass.md); [branch commands](tutorials/reference/GitBranchCommands.md); optional reading: [the full Jupyter review](tutorials/reference/JupyterNotebooks_FullReview.ipynb) |
 | 03 | Python review: objects, types, ifs, loops and functions | [tu03_re_PythonVariables_PreClass.ipynb](tutorials/tu03_re_PythonVariables_PreClass.ipynb), [tu03_re_PythonVariables_InClass.ipynb](tutorials/tu03_re_PythonVariables_InClass.ipynb) |
 | 04 | NumPy and Matplotlib review: arrays, and plotting them | [tu04_re_Numpy_PreClass.ipynb](tutorials/tu04_re_Numpy_PreClass.ipynb), [tu04_re_Numpy_InClass.ipynb](tutorials/tu04_re_Numpy_InClass.ipynb) |
 | 05 | Multi-panel figures: subplot, subplots and subplot_mosaic | [tu05_MultiPanelFigures_PreClass.ipynb](tutorials/tu05_MultiPanelFigures_PreClass.ipynb), [tu05_MultiPanelFigures_InClass.ipynb](tutorials/tu05_MultiPanelFigures_InClass.ipynb) |
