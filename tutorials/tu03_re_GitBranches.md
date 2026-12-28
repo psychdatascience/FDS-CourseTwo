@@ -1,6 +1,14 @@
 # Jupyter notebooks, Git branches and pull requests
 
-Last class you practised the basic Git cycle on your own: clone, change, commit, push and pull. Today you take the step that turns Git from a personal backup tool into a way of **working together**.
+> **Rules for this tutorial and its exercise.**
+>
+> - **No AI tools.** Please do not use ChatGPT, Claude, Gemini, GitHub Copilot, or AI features built into an editor, notebook or browser to write, fix or explain your code or your answers.
+> - **Only the tools this tutorial asks for.** Use the terminal (and, where the tutorial says so, GitHub or Jupyter in your web browser). IDEs and code editors (such as VS Code, PyCharm, Spyder or Cursor) are not allowed.
+> - **Nothing else open.** Keep only this tutorial and the tools it asks you to use open on your computer, and please close all other windows and browser tabs.
+>
+> Working through these problems yourself is how the skills stick, and the instructor and TAs are always glad to help, in class and in office hours.
+
+In the previous tutorial, *The terminal, Git and GitHub: a warm-up* (tu02), you practised the basic Git cycle on your own: clone, change, commit, push and pull. Today you take the step that turns Git from a personal backup tool into a way of **working together**.
 
 This class has three parts. **Part 1** is a quick refresher on Jupyter notebooks, the home base for all our work. In **Part 2** you learn Git **branches** and **pull requests** on your own repository, and the file you add on your branch is the notebook you make in Part 1. In **Part 3** you work in pairs: you propose a change to your partner's repository with a pull request, and your partner reviews and merges it. This is exactly how your group will work on its project.
 
@@ -32,7 +40,7 @@ By the end of this class you will be able to:
 
 - Internet access
 - Anaconda (Python and Jupyter), a Linux/Unix terminal (Terminal on Mac, Git Bash or the Anaconda Prompt on Windows), Git and a GitHub account
-- The [terminal, Git and GitHub warm-up](tu02_re_GitGitHub.md) from the previous class, including being able to `git push` to GitHub from your computer
+- The [terminal, Git and GitHub warm-up](tu02_re_GitGitHub.md) tutorial (tu02), including being able to `git push` to GitHub from your computer
 - Optional, the long version of Part 1: [the full Jupyter notebook review](tu04_re_JupyterNotebooks.ipynb), including how to make PDFs with `nbconvert`
 - Reference sheets: [Git commands](tu02_re_GitCommands.md), [Git glossary](tu02_re_GitGlossary.md), [branch commands](tu03_re_GitBranchCommands.md)
 
@@ -140,7 +148,7 @@ Here is the plan for Part 2, which you will repeat in Part 3 and in your project
 
 ### Make a new repo on GitHub
 
-This is just for the class exercise, so you can name it anything you want. In this example it is called "classBranchTest". (Use a new repo rather than last class's one, so the history stays easy to read.)
+This is just for the class exercise, so you can name it anything you want. In this example it is called "classBranchTest". (Use a new repo rather than the one from the previous tutorial (tu02), so the history stays easy to read.)
 
 Tick the box for adding a README file (you should always have a README file, in our opinion). Notice that near the bottom GitHub says
 
@@ -273,7 +281,7 @@ Remember that the two main purposes of branches are to
 
 A **pull request** (often shortened to **PR**) is a request, made on GitHub, to merge the commits on one branch into another, usually into `main`. It tells everybody in the project (just you, in this case) that you have made changes that you think are good and would like them to be pulled into the main branch. The pull request page shows exactly which lines changed, lets people comment and discuss, and has a button to do the merge once everyone agrees.
 
-Technically, Git lets you push straight to `main` (that is what you did last class), and on your own repo nothing stops you. But on shared projects, teams agree, and often set GitHub rules, that every change reaches `main` only through a reviewed pull request. It is a habit worth building now, even when you are your own reviewer.
+Technically, Git lets you push straight to `main` (that is what you did in the previous tutorial, tu02), and on your own repo nothing stops you. But on shared projects, teams agree, and often set GitHub rules, that every change reaches `main` only through a reviewed pull request. It is a habit worth building now, even when you are your own reviewer.
 
 ### Making our pull request
 
@@ -379,7 +387,7 @@ Resolving conflicts is the one thing we only touched on. GitHub makes it fairly 
 
 ### Coming up next
 
-Next class you will open notebooks again for a **Python review**: objects, types, `if` statements, loops and functions. From then on, every tutorial is a notebook, and branches and pull requests are how your group will share its project work, so keep today's commands handy (the [branch commands](tu03_re_GitBranchCommands.md) sheet has them all).
+In the next tutorial, *Python review: objects, types, ifs, loops and functions* (tu05), you will open notebooks again for a **Python review**: objects, types, `if` statements, loops and functions. From then on, every tutorial is a notebook, and branches and pull requests are how your group will share its project work, so keep today's commands handy (the [branch commands](tu03_re_GitBranchCommands.md) sheet has them all).
 
 ---
 
