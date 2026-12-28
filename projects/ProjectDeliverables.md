@@ -1,4 +1,6 @@
-## Guidelines for FDS II final project deliverables
+## Guidelines for FDS II project deliverables
+
+For each project, hand in: an APA-style **report of at most 10 pages**, the link to your **GitHub repository**, and your **PowerPoint slides**. You also give a **10-minute presentation** in class. Dates are in the syllabus.
 
 ###  General
 
@@ -11,7 +13,7 @@ Anytime you are summarizing something for an audience, or supervisor, or whateve
 
 ### Presentation
 
-Presentations will be given on the penultimate day of class, so we have last day of class if we run short on time. The presentations should be between 10 and 12 minutes long. 
+Presentations are given in class on the presentation day in the syllabus. Each presentation is **10 minutes** long; please keep to time, so that every group gets its full turn.
 
 ##### Do
 
@@ -27,9 +29,9 @@ Presentations will be given on the penultimate day of class, so we have last day
 
 The report is just a version of your presentation with prose in place of the spoken words used in your presentation. The writing should be clear, concise, and direct. No fancy flowery convoluted sentences! 
 
-There is no length requirement. Say what you need to say, and the report will then be as long as it needs to be. As with the presentation, play show and tell with your figures.
+The report follows APA style and is **at most 10 pages**, including figures and references. Say what you need to say, clearly and concisely: shorter is fine. As with the presentation, play show and tell with your figures.
 
-### GitHub link
+### GitHub link and slides
 
-Simply submit the url of the GitHub repo your group used for the project.
+Submit the URL of the GitHub repository your group used for the project, and upload your slides as a PowerPoint file.
 
