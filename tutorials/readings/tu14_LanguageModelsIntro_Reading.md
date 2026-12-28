@@ -69,7 +69,7 @@ if api_key:
     from openai import OpenAI
     client = OpenAI(api_key=api_key)
     response = client.responses.create(
-        model='gpt-4.1-mini',
+        model='gpt-6-luna',
         input='In one sentence, what is a Likert scale?',
     )
     print(response.output_text)
