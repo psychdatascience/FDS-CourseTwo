@@ -131,7 +131,7 @@ Reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git gloss
 | # | tutorial | solutions |
 |---|---|---|
 | 11 | [Simulations](tutorials/tu11_Simulations_PreClass.ipynb) |  |
-| 12 | Inference by resampling: bootstrap confidence intervals and permutation tests (in preparation) |  |
+| 12 | [Inference by resampling: bootstrap confidence intervals and permutation tests](tutorials/tu12_InferenceResampling_PreClass.ipynb) |  |
 | 13 | [Optimization and linear regression](tutorials/tu13_Optimization_PreClass.ipynb) |  |
 | 14 | [Linear regression II](tutorials/tu14_LinearRegressionII_PreClass.ipynb) |  |
 | 15 | [Machine learning: training and test sets, linear predictors, logistic regression, nearest neighbours](tutorials/tu15_MachineLearning_PreClass.ipynb) |  |
