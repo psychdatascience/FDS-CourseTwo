@@ -40,9 +40,9 @@ By the end of this class you will be able to:
 
 - Internet access
 - Anaconda (Python and Jupyter), a Linux/Unix terminal (Terminal on Mac, Git Bash or the Anaconda Prompt on Windows), Git and a GitHub account
-- The [terminal, Git and GitHub warm-up](tu01_re_GitGitHub.md) tutorial (tu01), including being able to `git push` to GitHub from your computer
-- Optional, the long version of Part 1: [the full Jupyter notebook review](tu02_re_JupyterNotebooks.ipynb), including how to make PDFs with `nbconvert`
-- Reference sheets: [Git commands](tu01_re_GitCommands.md), [Git glossary](tu01_re_GitGlossary.md), [branch commands](tu02_re_GitBranchCommands.md)
+- The [terminal, Git and GitHub warm-up](tu01_re_GitGitHub_PreClass.md) tutorial (tu01), including being able to `git push` to GitHub from your computer
+- Optional, the long version of Part 1: [the full Jupyter notebook review](reference/JupyterNotebooks_FullReview.ipynb), including how to make PDFs with `nbconvert`
+- Reference sheets: [Git commands](reference/GitCommands.md), [Git glossary](reference/GitGlossary.md), [branch commands](reference/GitBranchCommands.md)
 
 ---
 
@@ -115,7 +115,7 @@ If letters you type end up doing strange things to your cells, you are in comman
 
 ## Save as PDF
 
-When someone wants a PDF (Canvas assignments sometimes do), the simplest way is your browser's **File → Print… → Save as PDF** while the notebook is open. (The [full review](tu02_re_JupyterNotebooks.ipynb) shows the nicer `nbconvert` route, which needs extra software.)
+When someone wants a PDF (Canvas assignments sometimes do), the simplest way is your browser's **File → Print… → Save as PDF** while the notebook is open. (The [full review](reference/JupyterNotebooks_FullReview.ipynb) shows the nicer `nbconvert` route, which needs extra software.)
 
 Save your notebook (**File → Save**, or `control-s` on Windows and Linux, `command-s` on Mac), and keep it: in Part 2 it becomes the file you add on your branch. Remember which folder you saved it in.
 
@@ -387,7 +387,7 @@ Resolving conflicts is the one thing we only touched on. GitHub makes it fairly 
 
 ### Coming up next
 
-In the next tutorial, *Python review: objects, types, ifs, loops and functions* (tu03), you will open notebooks again for a **Python review**: objects, types, `if` statements, loops and functions. From then on, every tutorial is a notebook, and branches and pull requests are how your group will share its project work, so keep today's commands handy (the [branch commands](tu02_re_GitBranchCommands.md) sheet has them all).
+In the next tutorial, *Python review: objects, types, ifs, loops and functions* (tu03), you will open notebooks again for a **Python review**: objects, types, `if` statements, loops and functions. From then on, every tutorial is a notebook, and branches and pull requests are how your group will share its project work, so keep today's commands handy (the [branch commands](reference/GitBranchCommands.md) sheet has them all).
 
 ---
 

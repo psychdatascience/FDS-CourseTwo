@@ -52,7 +52,7 @@ Work at your own pace. If you get stuck on a step for more than a few minutes, a
   - [Introduction to the Unix/Linux terminal](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu02_terminal.md)
   - [Introduction to Git and GitHub](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu01_IntroductionToGitAndGitHub.md) and [making a repository](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu02_MakeARepo_IntroToMD.md)
   - [Git via the terminal](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu03_GitViaTerminal.md), [advanced Git](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu03_git.md) and [cloning repositories](https://github.com/psychdatascience/FDS-CourseOne/blob/main/tu03_gitClone.md)
-- Keep the [Git commands](tu01_re_GitCommands.md) and [Git glossary](tu01_re_GitGlossary.md) reference sheets open as you work.
+- Keep the [Git commands](reference/GitCommands.md) and [Git glossary](reference/GitGlossary.md) reference sheets open as you work.
 
 ### A few words we will use a lot
 
@@ -304,7 +304,7 @@ Many of the files we deal with as coders and data scientists are **plain text** 
 
 You might think that all plain text files end with a `.txt` extension. Some do, but the `.txt` extension is merely a way to tell both the computer and computer users that "this is *just* a file containing plain text, nothing more".
 
-In reality, many of the files we deal with are plain text files too. This tutorial, `tu01_re_GitGitHub.md`, is a plain text file. It has the `.md` extension to tell you, other people, the operating system and other applications that the text inside is written in **Markdown**, a simple way of marking headings, bold text and lists with symbols like `#` and `**`, and can be treated as such. Same with `.py` files, `.R` files, `.csv` data files, and so on: these are all plain text files, and the extension tells the world that they contain Python code, R code or comma-separated data.
+In reality, many of the files we deal with are plain text files too. This tutorial, `tu01_re_GitGitHub_PreClass.md`, is a plain text file. It has the `.md` extension to tell you, other people, the operating system and other applications that the text inside is written in **Markdown**, a simple way of marking headings, bold text and lists with symbols like `#` and `**`, and can be treated as such. Same with `.py` files, `.R` files, `.csv` data files, and so on: these are all plain text files, and the extension tells the world that they contain Python code, R code or comma-separated data.
 
 The nice thing about plain text files is that you can edit them in ***anything***: from a terminal-based editor like `nano` or `vi`, to bare-bones graphical editors like CotEditor or TextEdit (Mac) or Notepad (Windows), to Microsoft Word or Google Docs. If you use something like the last two, however, make sure you save the file as ***plain text***, not `.docx` or another word-processor format! (TextEdit on a Mac also starts in "rich text" mode; choose **Format → Make Plain Text** first.)
 
