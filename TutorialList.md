@@ -12,8 +12,7 @@
 | 009–010  | Multi-panel figures: subplot, subplots and subplot_mosaic (merged for Spring 2027) |
 | 011–012  | Pandas and Seaborn review: tables, and plotting them (merged for Spring 2027) |
 | 013      | Data wrangling|
-| 014      | Data wrangling II |
-| 015      | Data wrangling III |
+| 014–015  | Data wrangling II: groups, duplicates and transformations (merged for Spring 2027) |
 | 016      | Simulations|
 | 017      | Regression  |
 | 018      | Regression II |
