@@ -48,7 +48,7 @@ Notice that `rng.integers(1, 7)` never returns 7: as with Python's `range()`, th
 - `rng.binomial(n, p, size)` gives the number of "successes" in `n` yes/no trials, each with probability `p`, repeated `size` times;
 - `rng.normal(mean, sd, size)` gives numbers from a bell curve.
 
-You may also see older code that calls `np.random.seed(42)` and then `np.random.normal(...)` directly. That older interface still works and you will meet it in the next tutorial, but NumPy's documentation recommends the generator object for new code.
+You may also see older code that calls `np.random.seed(42)` and then `np.random.normal(...)` directly. That older interface still works and you will meet it in later tutorials, but NumPy's documentation recommends the generator object for new code.
 
 **seaborn**, written by Michael Waskom, is a plotting library built on top of Matplotlib that makes statistical plots, such as histograms, with very little code. The tutorial uses `sns.displot()` to look at the distribution of simulated results.
 
