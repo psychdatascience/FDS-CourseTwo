@@ -6,3 +6,6 @@
 
 # Jupyter automatic backups
 .ipynb_checkpoints/
+
+# Jupyter scratch copies
+.virtual_documents/

@@ -10,7 +10,7 @@ Shows you your branches
 `git branch -a` list all branches, local and remote
 
 ### git checkout
-##### Note: `git checkout` has been largely replace by `git switch`
+##### Note: `git checkout` has been largely replaced by `git switch`
 
 `git checkout -b <branch>` make a new branch
 
