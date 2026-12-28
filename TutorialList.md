@@ -10,8 +10,7 @@
 | 005–006  | Python review: objects, types, ifs, loops and functions (merged for Spring 2027) |
 | 007–008  | NumPy and Matplotlib review: arrays, and plotting them (merged for Spring 2027) |
 | 009–010  | Multi-panel figures: subplot, subplots and subplot_mosaic (merged for Spring 2027) |
-| 011      | Pandas review |
-| 012      | Seaborn review|
+| 011–012  | Pandas and Seaborn review: tables, and plotting them (merged for Spring 2027) |
 | 013      | Data wrangling|
 | 014      | Data wrangling II |
 | 015      | Data wrangling III |

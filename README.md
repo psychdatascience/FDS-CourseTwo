@@ -118,13 +118,12 @@ Reference sheets: [Git commands](tutorials/tu02_re_GitCommands.md), [Git glossar
 | # | tutorial | solutions | run online |
 |---|---|---|---|
 | 9–10 | [Multi-panel figures: subplot, subplots and subplot_mosaic](tutorials/tu09_MultiPanelFigures.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu09_MultiPanelFigures.ipynb) |
-| 12 | [Seaborn](tutorials/tu12_Seaborn.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu12_Seaborn.ipynb) |
 
 ### Working with data
 
 | # | tutorial | solutions | run online |
 |---|---|---|---|
-| 11 | [Pandas](tutorials/tu11_re_Pandas.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu11_re_Pandas.ipynb) |
+| 11–12 | [Pandas and Seaborn review: tables, and plotting them](tutorials/tu11_re_Pandas.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu11_re_Pandas.ipynb) |
 | 13 | [Data wrangling](tutorials/tu13_DataWrangling.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu13_DataWrangling.ipynb) |
 | 14 | [Data wrangling II](tutorials/tu14_DataWranglingII.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu14_DataWranglingII.ipynb) |
 | 15 | [Data wrangling III](tutorials/tu15_DataWranglingIII.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu15_DataWranglingIII.ipynb) |
