@@ -1,5 +1,13 @@
 ## Further SQL Queries
 
+> **Rules for this tutorial and its exercise.**
+>
+> - **No AI tools.** Please do not use ChatGPT, Claude, Gemini, GitHub Copilot, or AI features built into an editor, notebook or browser to write, fix or explain your code or your answers.
+> - **Only the tools this tutorial asks for.** Use the terminal (and, where the tutorial says so, GitHub or Jupyter in your web browser). IDEs and code editors (such as VS Code, PyCharm, Spyder or Cursor) are not allowed.
+> - **Nothing else open.** Keep only this tutorial and the tools it asks you to use open on your computer, and please close all other windows and browser tabs.
+>
+> Working through these problems yourself is how the skills stick, and the instructor and TAs are always glad to help, in class and in office hours.
+
 ### 1. Introduction
 
 In this tutorial, we will expand on the basic `SELECT - FROM - WHERE` SQL statements. Specifically, we will learn to 
@@ -9,7 +17,7 @@ In this tutorial, we will expand on the basic `SELECT - FROM - WHERE` SQL statem
 * Define “Aliases” to make code more descriptive or more concise
 * Use `JOIN` to integrate information across tables
 
-We’ll be using 2 databases today, `rexon_metals.db` and a new database, `weather_stations.db`
+We’ll be using 2 databases in this tutorial, `rexon_metals.db` and a new database, `weather_stations.db`
 
 -  `rexon_metals.db` - 3 tables: CUSTOMER. CUSTOMER_ORDER, PRODUCT
 - weather_stations.db - A single table: STATION_DATA
