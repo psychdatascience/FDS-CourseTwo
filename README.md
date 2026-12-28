@@ -73,8 +73,9 @@ All tutorials are in the [`tutorials/`](tutorials) folder, together with the `da
 
 | file | what it is |
 |---|---|
-| `tuNN_Topic.ipynb` | the tutorial, with exercises for you to complete |
-| `tuNN_Topic_InClass.ipynb` | the **in-class exercise** that goes with the tutorial (finish it after class if you need to) |
+| `tuNN_Topic_PreClass.ipynb` | the **pre-class tutorial**, worked through before class (due 11:59 pm the evening before class) |
+| `tuNN_Topic_InClass.ipynb` | the **in-class exercise** that goes with it, done in class (due at the end of class, 11:59 pm the same day at the latest) |
+| `reference/` | reference sheets used by several tutorials (Git commands, Git glossary, branch commands, the full Jupyter review) |
 | `tuNN_re_...` | a **review** of material from the first course |
 | `.md` / `.pdf` | tutorials done in the terminal or in a database tool rather than in Python |
 
@@ -90,48 +91,48 @@ The complete list, with topic notes, is in [TutorialList.md](TutorialList.md).
 
 | # | tutorial | solutions |
 |---|---|---|
-| 1 | [The terminal, Git and GitHub: a warm-up](tutorials/tu01_re_GitGitHub.md) |  |
-| 2 | [Jupyter notebooks, Git branches and pull requests](tutorials/tu02_re_GitBranches.md) · optional: [the full Jupyter review](tutorials/tu02_re_JupyterNotebooks.ipynb) |  |
+| 1 | [The terminal, Git and GitHub: a warm-up](tutorials/tu01_re_GitGitHub_PreClass.md) |  |
+| 2 | [Jupyter notebooks, Git branches and pull requests](tutorials/tu02_re_GitBranches_PreClass.md) · optional: [the full Jupyter review](tutorials/reference/JupyterNotebooks_FullReview.ipynb) |  |
 
-Reference sheets: [Git commands](tutorials/tu01_re_GitCommands.md), [Git glossary](tutorials/tu01_re_GitGlossary.md), [branch commands](tutorials/tu02_re_GitBranchCommands.md).
+Reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git glossary](tutorials/reference/GitGlossary.md), [branch commands](tutorials/reference/GitBranchCommands.md).
 
 ### Python review
 
 | # | tutorial | solutions |
 |---|---|---|
-| 3 | [Python review: objects, types, ifs, loops and functions](tutorials/tu03_re_PythonVariables.ipynb) |  |
-| 4 | [NumPy and Matplotlib review: arrays, and plotting them](tutorials/tu04_re_Numpy.ipynb) |  |
+| 3 | [Python review: objects, types, ifs, loops and functions](tutorials/tu03_re_PythonVariables_PreClass.ipynb) |  |
+| 4 | [NumPy and Matplotlib review: arrays, and plotting them](tutorials/tu04_re_Numpy_PreClass.ipynb) |  |
 
 ### Visualisation
 
 | # | tutorial | solutions |
 |---|---|---|
-| 5 | [Multi-panel figures: subplot, subplots and subplot_mosaic](tutorials/tu05_MultiPanelFigures.ipynb) |  |
+| 5 | [Multi-panel figures: subplot, subplots and subplot_mosaic](tutorials/tu05_MultiPanelFigures_PreClass.ipynb) |  |
 
 ### Working with data
 
 | # | tutorial | solutions |
 |---|---|---|
-| 6 | [Pandas and Seaborn review: tables, and plotting them](tutorials/tu06_re_Pandas.ipynb) |  |
-| 7 | [Data wrangling](tutorials/tu07_DataWrangling.ipynb) |  |
-| 8 | [Data wrangling II: groups, duplicates and transformations](tutorials/tu08_DataWranglingII.ipynb) |  |
+| 6 | [Pandas and Seaborn review: tables, and plotting them](tutorials/tu06_re_Pandas_PreClass.ipynb) |  |
+| 7 | [Data wrangling](tutorials/tu07_DataWrangling_PreClass.ipynb) |  |
+| 8 | [Data wrangling II: groups, duplicates and transformations](tutorials/tu08_DataWranglingII_PreClass.ipynb) |  |
 
 ### Models, simulation and machine learning
 
 | # | tutorial | solutions |
 |---|---|---|
-| 9 | [Simulations](tutorials/tu09_Simulations.ipynb) |  |
-| 10 | [Optimization and linear regression](tutorials/tu10_Optimization.ipynb) |  |
-| 11 | [Linear regression II](tutorials/tu11_LinearRegressionII.ipynb) |  |
-| 12 | [Machine learning: training and test sets, linear predictors, nearest neighbours](tutorials/tu12_MachineLearning.ipynb) |  |
-| 13 | [Machine learning II: SVMs, PCA, naive Bayes](tutorials/tu13_MachineLearningII.ipynb) |  |
-| 15 | [Time series: dates, times and real data over time](tutorials/tu15_TimeSeries.ipynb) |  |
+| 9 | [Simulations](tutorials/tu09_Simulations_PreClass.ipynb) |  |
+| 10 | [Optimization and linear regression](tutorials/tu10_Optimization_PreClass.ipynb) |  |
+| 11 | [Linear regression II](tutorials/tu11_LinearRegressionII_PreClass.ipynb) |  |
+| 12 | [Machine learning: training and test sets, linear predictors, nearest neighbours](tutorials/tu12_MachineLearning_PreClass.ipynb) |  |
+| 13 | [Machine learning II: SVMs, PCA, naive Bayes](tutorials/tu13_MachineLearningII_PreClass.ipynb) |  |
+| 15 | [Time series: dates, times and real data over time](tutorials/tu15_TimeSeries_PreClass.ipynb) |  |
 
 ### Artificial intelligence
 
 | # | tutorial | solutions |
 |---|---|---|
-| 14 | [AI with Python: language models, prompts and data](tutorials/tu14_LanguageModelsIntro.ipynb) |  |
+| 14 | [AI with Python: language models, prompts and data](tutorials/tu14_LanguageModelsIntro_PreClass.ipynb) |  |
 
 It needs an OpenAI API key; the tutorial explains how to get one.
 
@@ -141,13 +142,13 @@ Seven tutorials that build every major kind of neural network **with nothing but
 
 | # | tutorial | solutions | the idea in one picture |
 |---|---|---|---|
-| 16 | [Multilayer perceptron](tutorials/tu16_NeuralNetworks_PaperSheet.ipynb) |  | each neuron folds a sheet of paper until it hugs the data |
-| 17 | [Convolutional networks](tutorials/tu17_ConvolutionalNeuralNetworks.ipynb) |  | small stencils slide over a picture, like the edge detectors of the visual cortex |
-| 18 | [Autoencoders](tutorials/tu18_Autoencoders.ipynb) |  | describing a drawing over the phone with only two numbers |
-| 19 | [Recurrent networks](tutorials/tu19_RecurrentNeuralNetworks.ipynb) |  | reading with a working memory; finding words in a stream of letters |
-| 20 | [Attention and transformers](tutorials/tu20_Transformers.ipynb) |  | a cocktail party where every word listens to the others |
-| 21 | [Reinforcement learning](tutorials/tu21_ReinforcementLearning.ipynb) |  | learning from rewards, from a rat in a maze to dopamine neurons |
-| 22 | [Diffusion models](tutorials/tu22_DiffusionModels.ipynb) |  | a drop of ink in water, played backwards |
+| 16 | [Multilayer perceptron](tutorials/tu16_NeuralNetworks_PaperSheet_PreClass.ipynb) |  | each neuron folds a sheet of paper until it hugs the data |
+| 17 | [Convolutional networks](tutorials/tu17_ConvolutionalNeuralNetworks_PreClass.ipynb) |  | small stencils slide over a picture, like the edge detectors of the visual cortex |
+| 18 | [Autoencoders](tutorials/tu18_Autoencoders_PreClass.ipynb) |  | describing a drawing over the phone with only two numbers |
+| 19 | [Recurrent networks](tutorials/tu19_RecurrentNeuralNetworks_PreClass.ipynb) |  | reading with a working memory; finding words in a stream of letters |
+| 20 | [Attention and transformers](tutorials/tu20_Transformers_PreClass.ipynb) |  | a cocktail party where every word listens to the others |
+| 21 | [Reinforcement learning](tutorials/tu21_ReinforcementLearning_PreClass.ipynb) |  | learning from rewards, from a rat in a maze to dopamine neurons |
+| 22 | [Diffusion models](tutorials/tu22_DiffusionModels_PreClass.ipynb) |  | a drop of ink in water, played backwards |
 
 ### Databases (optional self-study)
 
@@ -155,9 +156,9 @@ These three tutorials are not covered in class this semester, and nothing in the
 
 | # | tutorial | solutions |
 |---|---|---|
-| 23 | [SQL I: databases and queries](tutorials/tu23_SQL.md) |  |
-| 24 | [SQL II: SQLiteStudio, advanced queries](tutorials/tu24_SQLII_InClass.md) |  |
-| 25 | [SQL III: SQLite from Python](tutorials/tu25_SQLFromPython.ipynb) |  |
+| 23 | [SQL I: databases and queries](tutorials/tu23_SQL_PreClass.md) |  |
+| 24 | [SQL II: SQLiteStudio, advanced queries](tutorials/tu24_SQLII_PreClass.md) |  |
+| 25 | [SQL III: SQLite from Python](tutorials/tu25_SQLFromPython_PreClass.ipynb) |  |
 
 ---
 
