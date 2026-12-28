@@ -44,7 +44,7 @@ and the database engine decides how to find it efficiently. This is why a small 
 
 A **query** never changes the tables. It produces a new, temporary table in memory, the result. If you want to keep a query, you can save it as a **view**: the saved SQL code, which produces an up-to-date result every time it runs. This matters for science: a saved query is not just a dataset, it is a **procedure** for producing the dataset, so you can recreate your analysis table exactly, even after the database has been updated. In practice, the typical workflow is: query the database with SQL, load the result into pandas, then analyse and visualise it in Python.
 
-## SQLite and SQLiteStudio
+## SQLite and Letos (formerly SQLiteStudio)
 
 SQL comes in many dialects (Oracle, PostgreSQL, MySQL, Microsoft SQL Server). They share the same core, so what you learn in one carries over. In this course we use **SQLite**, created by **D. Richard Hipp**. He designed it in 2000 while working on software for the US Navy, and version 1.0 was released in August 2000. SQLite is unusual in three ways:
 
@@ -52,7 +52,7 @@ SQL comes in many dialects (Oracle, PostgreSQL, MySQL, Microsoft SQL Server). Th
 - It is in the **public domain**: free for any use.
 - It is everywhere. Its developers describe it as the most widely deployed database engine: it is built into web browsers, phones and operating systems, and it comes with Python as the `sqlite3` module (Tutorial 25).
 
-**SQLiteStudio**, the program used in the tutorial, is a free, open-source graphical program for browsing and querying SQLite databases, written by **Paweł Salawa** and released under the GPL licence. It runs on Windows, macOS and Linux. The project has since been renamed **Letos** ("formerly known as SQLiteStudio", as its website says), so if you look for it online, you may find it under that name at [letos.org](https://letos.org/).
+**Letos**, the program used in the tutorial, was called **SQLiteStudio** until its recent renaming. It is a free, open-source graphical program for browsing and querying SQLite databases, written by **Paweł Salawa** and released under the GPL licence. It runs on Windows, macOS and Linux. The project has since been renamed **Letos** ("formerly known as SQLiteStudio", as its website says), so if you look for it online, you may find it under that name at [letos.org](https://letos.org/).
 
 ## Beyond relational databases
 
@@ -127,7 +127,7 @@ con.close()
 
 ## Getting ready for the in-class exercise
 
-The exercise is done in SQLiteStudio with the `rexon_metals.db` database. Here are the ideas you need, shown on a different, made-up table of books.
+The exercise is done in Letos with the `rexon_metals.db` database. Here are the ideas you need, shown on a different, made-up table of books.
 
 **Look before you query.** Start by looking at a whole table (`SELECT * FROM ...`) and at the list of its columns in the Databases pane. Column names must be spelled exactly; SQL keywords and names are not case-sensitive, but spelling mistakes cause "no such column" errors.
 
@@ -167,7 +167,7 @@ print(con.execute('SELECT * FROM cheap_books').fetchall())   # the view is up to
 con.close()
 ```
 
-**From SQL to pandas through a CSV file.** SQLiteStudio can export a result as a `.csv` file, which pandas reads with `pd.read_csv`. Here the export is imitated with Python's `csv` module:
+**From SQL to pandas through a CSV file.** Letos can export a result as a `.csv` file, which pandas reads with `pd.read_csv`. Here the export is imitated with Python's `csv` module:
 
 ```python
 import csv
