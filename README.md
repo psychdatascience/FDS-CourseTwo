@@ -117,8 +117,7 @@ Reference sheets: [Git commands](tutorials/tu02_re_GitCommands.md), [Git glossar
 
 | # | tutorial | solutions | run online |
 |---|---|---|---|
-| 9 | [Multi-panel figures](tutorials/tu09_MultiPanelFigures.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu09_MultiPanelFigures.ipynb) |
-| 10 | [Multi-panel figures II](tutorials/tu10_MultiPanelFiguresII.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu10_MultiPanelFiguresII.ipynb) |
+| 9–10 | [Multi-panel figures: subplot, subplots and subplot_mosaic](tutorials/tu09_MultiPanelFigures.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu09_MultiPanelFigures.ipynb) |
 
 ### Working with data
 
