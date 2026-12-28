@@ -1,11 +1,13 @@
-## Introduction to SQL
+## Tutorial 23: SQL I: Introduction to SQL
 
-**Before you start (optional):** the [background reading for this tutorial](readings/tu23_SQL_Reading.md) tells the history of the ideas and tools, adds extra code examples, and helps you prepare for the in-class exercise.
+**Before you start (optional):** the [background reading for this tutorial](readings/tu23_SQL_Reading.md) tells the history of the ideas and tools, adds extra code examples, and helps you prepare for the exercise.
+
+*Optional self-study: this tutorial is not covered in class and nothing is handed in.*
 
 > **Rules for this tutorial and its exercise.**
 >
 > - **No AI tools.** Please do not use ChatGPT, Claude, Gemini, GitHub Copilot, or AI features built into an editor, notebook or browser to write, fix or explain your code or your answers.
-> - **Only the tools this tutorial asks for.** Use the terminal (and, where the tutorial says so, GitHub or Jupyter in your web browser). IDEs and code editors (such as VS Code, PyCharm, Spyder or Cursor) are not allowed.
+> - **Only the tools this tutorial asks for.** Use Letos (and, where the tutorial says so, Jupyter in your web browser). IDEs and code editors (such as VS Code, PyCharm, Spyder or Cursor) are not allowed.
 > - **Nothing else open.** Keep only this tutorial and the tools it asks you to use open on your computer, and please close all other windows and browser tabs.
 >
 > Working through these problems yourself is how the skills stick, and the instructor and TAs are always glad to help, in class and in office hours.
@@ -22,7 +24,7 @@ When working with SQL, the data are always in the form of a relational database.
 
 <img src="images/table.png" alt="simple table of student ID and name" style="zoom:50%;" />
 
-We would generally refer to the rows as either "rows" or "observations". In SQL, they are referred to as "rows" or "tupples". Our "columns" or "variables" become "columns" or "attributes". The entire table is a "table" or a "relation". The terms "tupple", "attribute", and "relation" are rarely used in practice, but we should know them just in case.
+We would generally refer to the rows as either "rows" or "observations". In SQL, they are referred to as "rows" or "tuples". Our "columns" or "variables" become "columns" or "attributes". The entire table is a "table" or a "relation". The terms "tuple", "attribute", and "relation" are rarely used in practice, but we should know them just in case.
 
 The Students table is a "relation" because each row relates a student ID to a Name and vice versa. 
 
@@ -50,7 +52,7 @@ You’ve probably already been thinking “Wait, couldn’t we put this all into
 
 <img src="images/tableCombined.png" alt="single table" style="zoom:50%;" />
 
-This has all the same information as in the previous 3 tables and is all in a single place. In fact, for a small dataset like this, seeing what courses Tania is taking by eye is much easier by glancing at this single data frame that using the relational database method method on the first 3 tables. 
+This has all the same information as in the previous 3 tables and is all in a single place. In fact, for a small dataset like this, seeing what courses Tania is taking by eye is much easier by glancing at this single data frame than using the relational database method on the first 3 tables. 
 
 But now consider the same sort of information for a large high school or small university or a huge school such as Texas, Ohio State, or Michigan! We have many more types of information (columns), and many more items of each type. With a single data frame, anytime *anything* changes, we’d have to add or modify at least one entire row, making sure we got everything right. With the relational database method updating information is simpler. When a professor offers a new course, for example, *only the course table needs to be updated*! When a new student joins or graduates, *only the student table needs to be updated!* And when a student registers for particular classes, *only the table relating student and course IDs needs to be updated*. In short, different kinds of data are compartmentalized into different tables, making the structure of the overall data set more clear, and reducing the chances of errors when things need to be updated. 
 
@@ -58,7 +60,7 @@ But now consider the same sort of information for a large high school or small u
 
 SQL stands for Structured Query Language. It can be pronounced “ess cue ell” or “sequel” – the latter comes from the very first version developed in the early 1970s, which was called SEQUEL, for “Structured English Query Language”. As that name suggests, SQL was designed from the start to be, like Python, very human-readable.
 
-SQL, unlike Python, is not a general purpose programming language. Rather, SQL is a very specialized (“domain-specific”) language; its sole purpose is to allow you to access data stored in a relational database.^1^ Because SQL is meant for such a specific purpose, it is rather small. In fact, a SQL vocabulary of just two words, `SELECT` and `FROM`, will allow you to view data from a table in a database, and adding once more word, `WHERE`, will allow you to view only the rows that meet some criterion! 
+SQL, unlike Python, is not a general purpose programming language. Rather, SQL is a very specialized (“domain-specific”) language; its sole purpose is to allow you to access data stored in a relational database.[^1] Because SQL is meant for such a specific purpose, it is rather small. In fact, a SQL vocabulary of just two words, `SELECT` and `FROM`, will allow you to view data from a table in a database, and adding one more word, `WHERE`, will allow you to view only the rows that meet some criterion! 
 
 As a simple example (we’ll be doing lots of hands-on SQL later), if we wanted to see the students’ names, the SQL statement would be:
 
@@ -99,11 +101,11 @@ would also be acceptable.
 
 ---
 
-##### Queries
+#### Queries
 
 Most of what data scientists do with databases is to request some subset of data from them. These requests, in the form of SQL statements, are called ***queries***. Importantly, *queries never edit the tables in the database itself*. Queries create a new table *in memory* called a ***view***.
 
-#####  Views
+#### Views
 
 A “view” refers to a temporary table created by a query. This table is unnamed and lives in memory only. If we feel that this particular view is useful and that we’d like to have it in the future, there are 2 common things we can do:
 
@@ -120,25 +122,16 @@ As data scientists, getting a view out of SQL is our starting point. It gives us
 
 SQL comes in many flavors or dialects or whatever you want to call them. Many of these are proprietary (e.g. Oracle). They all share the same basic vocabulary and syntax of course so, as long as you know the basics, you’ll be able to adapt to any of the implementations.
 
-In this class, we are going to use [SQLite](https://www.sqlite.org/index.html), which is free, open source, and, chances are, it's already installed on your computer! 
+In these tutorials, we are going to use [SQLite](https://www.sqlite.org/index.html), which is free and in the public domain, and, chances are, it's already on your computer (it comes with Python, for example)!
 
-### SQLiteStudio
+### Letos
 
-We are going to start learning SQL using a wonderful IDE called [SQLiteStudio](https://sqlitestudio.pl/). This will allow us to learn SQL in an environment reminiscent of RStudio or MATLAB. 
-
----
-
-> Before class, install SQLiteStudio on your computer and verify that it launches successfully.
+We are going to start learning SQL with [Letos](https://letos.org/) (formerly called SQLiteStudio), a free graphical program for working with SQLite databases. It runs on Windows, macOS and Linux, and in one window it lets you open a database file, write queries and see their results as a table.
 
 ---
 
-##### Footnote
+> Download Letos from [letos.org](https://letos.org/), install it on your computer and check that it opens. You will use it in the exercise for this tutorial ([tu23_SQL_InClass.md](tu23_SQL_InClass.md)) and in Tutorial 24.
 
-^1^ This isn’t quite true. SQL also allows you to add, delete, and update data and even create databases from scratch. These are more advanced topics and, in fact, many databases are read-only (so you can access the data at will, but you can’t modify the database itself).
+---
 
-
-
-
-
-
-
+[^1]: This isn’t quite true. SQL also allows you to add, delete, and update data and even create databases from scratch. These are more advanced topics and, in fact, many databases are read-only (so you can access the data at will, but you can’t modify the database itself).

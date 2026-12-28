@@ -2,7 +2,7 @@
 
 *Reading for Tutorial 02: Jupyter notebooks, Git branches and pull requests. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
 
-Tutorial 02 brings together two tools that you will use in every class this semester. **Jupyter notebooks** are where you write and run your Python, explain what you are doing and see your results. **Git branches and pull requests** are how a team works on the same project without stepping on each other's toes. This reading tells the story behind both, and ends with tips for the pair work you do in class.
+Tutorial 02 brings together two tools that you will use in every class this semester. **Jupyter notebooks** are where you write and run your Python, explain what you are doing and see your results. **Git branches and pull requests** are how a team works on the same project without stepping on each other's toes. This reading tells the story behind both, and ends with tips for the in-class exercise, including the pair work.
 
 ## Part 1: Jupyter notebooks
 
@@ -120,23 +120,35 @@ n_trials = 120
 
 ## Getting ready for the in-class exercise
 
-In class you put the notebook from Part 1 on a branch of your own repository, open and merge a pull request, and then work in pairs to propose a change to a partner's repository and review theirs. Here is what helps.
+The in-class exercise for Tutorial 02 has two parts. In the first, on your own, you switch on the course environment, update the course material, start Jupyter from the terminal, make a small notebook that checks your libraries, and stop Jupyter again. In the second, with a partner, you propose a change to your partner's repository with a pull request, and review and merge theirs. As in exercise 01, you take a screenshot after each step and hand in one PDF. Here is what helps.
 
-**Before class, make sure the basics work.** Check that `jupyter notebook` (or `jupyter lab`) starts from your terminal, and that you can `git push` to GitHub from your computer (you set this up in Tutorial 01). Most lost time in class comes from these two set-up steps.
+**Before class, make sure the basics work.** Finish Part 2 of the tutorial, so that your repository with `myFirstBranchNotebook.ipynb` is on GitHub, and check that you can `git push` from your computer. Most lost time in class comes from set-up steps.
 
-**Know which branch you are on.** Run `git branch` (the `*` marks your current branch) or read the first line of `git status` before you commit. Create the branch *before* you start editing, so your commits land in the right place.
+**Every new terminal starts outside the environment.** Type `conda activate fds2` first, and look for `(fds2)` at the start of the prompt. If you start Jupyter without it, Jupyter may come from a different Python that does not have the course's libraries, and an `import` fails even though "it worked yesterday".
 
-**Remember the first push of a new branch is special.** GitHub does not know about a branch until you push it with `git push --set-upstream origin <branch-name>`. After that, plain `git push` works.
+**Keep a shared folder up to date with `git pull`.** When someone else changes a repository you cloned (for example, a teammate fixes a script), `git pull` brings their commits into your copy. Run it from inside the repository folder, and run `git status` first: if you have changed files yourself, Git may refuse to pull until you commit them.
 
-**Read the pull request page.** On GitHub, the *base* branch receives the changes and the *compare* branch contains them. Before you merge, open the **Files changed** tab and look at what will change. In Example 1 above you did the same thing by hand with `git log` and `cat`.
+**Jupyter is a server you start and stop.** `jupyter lab` starts a small program, the **Jupyter server**, that keeps running in the terminal and shows its pages in your browser at an address starting with `http://localhost:8888`. Jupyter can only see files inside the folder you started it from (and folders below it), so `cd` to the right place first. To stop it, close the browser tab, then press `control-C` in the terminal (on a Mac too, not `command-C`), and answer `y` if asked. Until you do, that terminal is busy: use a second terminal window for Git, or stop Jupyter first.
 
-**Review kindly and clearly.** When you review your partner's pull request, say thank you, mention something specific you liked, and ask questions rather than give orders ("Could you add a sentence about...?"). Good code review is friendly, specific and about the work, not the person.
+**Checking which versions you have.** Every well-behaved Python library stores its version in `__version__`. A quick check in a notebook cell, here for a library that is not part of the exercise:
 
-**After merging on GitHub, update your computer.** Your local `main` only learns about the merge when you `git switch main` and then `git pull`. Only then can you delete your local branch with `git branch -d`.
+```python
+import sys
+import scipy
 
-**Avoid editing the same cell at the same time.** Because a notebook is one text file, two people changing the same cell is the most likely way to get a merge conflict. Agree with your partner on who edits what. If a conflict does happen, don't panic: GitHub shows both versions side by side, and we will resolve it together.
+print("Python", sys.version.split()[0])
+print("scipy", scipy.__version__)
+```
 
-**Common mistakes to watch for:** committing on `main` by accident, forgetting `--set-upstream` on the first push, cloning your partner's repository inside your own repository folder (check with `pwd`), and forgetting to pull after a merge.
+If a library is missing, the `import` line fails with `ModuleNotFoundError`, which almost always means that the environment is not active, or that the library is not in it.
+
+**Giving someone access to your repository.** Only people you add as **collaborators** (on GitHub, **Settings → Collaborators**) can push branches to your repository. GitHub sends them an invitation, and their pushes fail with `Permission denied` or `403` until they accept it. Inviting a collaborator does not let them change `main` behind your back in a team that uses pull requests: the habit, and on bigger projects a GitHub rule, is that everything goes through a reviewed pull request.
+
+**Working on someone else's repository.** Clone it from a general folder (not inside your own repository: check with `pwd`), make a branch named after you or after the change, and push that branch with `git push --set-upstream origin <branch-name>`. Then the pull request is opened on *their* repository, from your branch into their `main`. Because you are only adding cells, and nobody else is editing the same cells, there is nothing to conflict.
+
+**Review kindly and clearly.** When you review a pull request, open the **Files changed** tab, say thank you, mention something specific you liked, and ask questions rather than give orders ("Could you add a sentence about...?"). Good code review is friendly, specific and about the work, not the person. After you merge on GitHub, your own computer only learns about the merge when you `git switch main` and `git pull`; `git log --oneline -3` then shows the merge at the top.
+
+**Common mistakes to watch for:** starting Jupyter without `conda activate fds2`; trying to type Git commands in the terminal where Jupyter is running; committing on `main` by accident (check the first line of `git status`); forgetting `--set-upstream` on the first push of a branch; pushing before the collaborator invitation is accepted; and forgetting to pull after a merge.
 
 ## Key ideas
 
