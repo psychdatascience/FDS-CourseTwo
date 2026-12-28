@@ -148,7 +148,7 @@ Seven tutorials that build every major kind of neural network **with nothing but
 | 19 | [Recurrent networks](tutorials/tu19_RecurrentNeuralNetworks_PreClass.ipynb) |  | reading with a working memory; finding words in a stream of letters |
 | 20 | [Attention and transformers](tutorials/tu20_Transformers_PreClass.ipynb) |  | a cocktail party where every word listens to the others |
 | 21 | [Reinforcement learning](tutorials/tu21_ReinforcementLearning_PreClass.ipynb) |  | learning from rewards, from a rat in a maze to dopamine neurons |
-| 22 | [Diffusion models](tutorials/tu22_DiffusionModels_PreClass.ipynb) |  | a drop of ink in water, played backwards |
+| 22 | [Diffusion models](tutorials/tu22_DiffusionModels_PreClass.ipynb) (optional self-study, not covered in class) |  | a drop of ink in water, played backwards |
 
 ### Databases (optional self-study)
 
@@ -164,7 +164,7 @@ These three tutorials are not covered in class this semester, and nothing in the
 
 ## Projects
 
-Students work in groups of two or three on a project of their choice: analysing a public dataset or simulating a phenomenon. See the [project guidelines](projects/ProjectGuidelines.md) (groups, project types, finding data) and the [deliverables guidelines](projects/ProjectDeliverables.md) (how to structure the write-up and presentation).
+Students do two group projects, in groups of two or three: analysing a public dataset or simulating a phenomenon. Each starts with an approved proposal written with the [proposal template](projects/ProjectProposalTemplate.docx), and ends with an APA-style report of at most 10 pages, the GitHub repository and the PowerPoint slides of a 10-minute presentation. See the [project guidelines](projects/ProjectGuidelines.md) (groups, project types, finding data) and the [deliverables guidelines](projects/ProjectDeliverables.md) (how to structure the write-up and presentation).
 
 ## Also in this repository
 

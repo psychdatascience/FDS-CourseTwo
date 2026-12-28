@@ -1,4 +1,6 @@
-### FDSII Final Project Guidelines
+### FDS II Project Guidelines
+
+These guidelines apply to both group projects (Project 1 and Project 2). Dates and deadlines are in the syllabus.
 
 Work in groups of 2 or 3. Please self-select these groups ASAP. Once you have your group, create a public GitHub repository for it (one of the team members will take the lead in doing this using their GitHub account). This way you can collaborate on writing the code via GitHub  [pull requests (PR)](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). Having a GitHub repo to which everybody has contributed is a  requirement for the project.
 
@@ -10,7 +12,7 @@ Before you start, your group sends the instructor on Canvas **who is in the grou
 2. **Dataset description:** what the data are, their size, source and key variables, with a working URL to the dataset.
 3. **Research questions or hypotheses:** specific and measurable, and answerable with the variables in the dataset.
 4. **Analytical approach:** the methods you will use (descriptive statistics, visualization, inferential tests, simulations or machine learning), which variables each analysis uses, and why each method fits your questions.
-5. **Tools and deliverables:** what you will hand in.
+5. **Tools and deliverables:** what you will hand in (see Deliverables below).
 
 Your project starts once the instructor has approved the group and the proposal. The approval deadlines for each project are in the syllabus.
 
@@ -33,11 +35,13 @@ Another route to go is to do a simulation project. Earlier in the class (and in 
 
 #### Deliverables
 
+Each project hands in three things: a **written report** in APA style of **at most 10 pages**, the **GitHub repository** with all the code and notebooks, and the **PowerPoint slides** of a **10-minute presentation** given in class.
+
 ##### A Written Report
 
 The written report should should be co-authored by all of the members of the group. This collaborative effort can take several forms. Each person can right a draft of a section or sections, and then you can edit each others sections, or one person can write a rough draft of the whole thing, and the others can edit and polish the final project. 
 
-The format of the written report is somewhat flexible. But all of them should have 
+The report follows APA style and is **at most 10 pages**, including figures and references. It should have
 
 * a title page
 * a general introduction section: this should describe the project or question and motivate the reader to be interested in it.
@@ -56,7 +60,7 @@ The notebook(s), that you used to do your analyses. These don’t need to “sub
 
 ##### A Presentation
 
-The presentation will be a ~10 minute (so 5 to 10 slides) description of your project given to the class during the last week of classes. It should be basically a presentation of the written report, which means that the slides should consist of the figures from the written report and perhaps some sparse bullet-point slides to assist with the narrative. 
+The presentation is a **10-minute** description of your project (about 5 to 10 slides), given to the class on the presentation day in the syllabus. Hand in the slides as a **PowerPoint** file. It should be basically a presentation of the written report, which means that the slides should consist of the figures from the written report and perhaps some sparse bullet-point slides to assist with the narrative. 
 
 The presentation will also be a team effort. You can divide it up however you wish, but everyone on the team should describe some component of the project to the class. For example, one person could give the introduction, another person could describe the findings, and the third person could wrap things up with the conclusions. 
 

@@ -1,6 +1,6 @@
 ### FDS-II (PSY 371F)  Listing of Tutorials
 
-Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, worked through before class, and an `_InClass` file, the in-class exercise done in class (tutorials 24 and 25, optional self-study, have their exercises inside the tutorial). Reference sheets that go with several tutorials are in [tutorials/reference/](tutorials/reference/). Tutorials 23 to 25 (SQL) are optional self-study and are not covered in class.
+Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, worked through before class, and an `_InClass` file, the in-class exercise done in class (tutorials 24 and 25, optional self-study, have their exercises inside the tutorial). Reference sheets that go with several tutorials are in [tutorials/reference/](tutorials/reference/). Tutorial 22 (diffusion models) and tutorials 23 to 25 (SQL) are optional self-study and are not covered in class.
 
 | Tutorial | Topics | Files |
 | -------- | ------ | ----- |
@@ -25,7 +25,7 @@ Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, 
 | 19 | Neural networks IV: recurrent networks (memory, Elman's word discovery, LSTM) | [tu19_RecurrentNeuralNetworks_PreClass.ipynb](tutorials/tu19_RecurrentNeuralNetworks_PreClass.ipynb), [tu19_RecurrentNeuralNetworks_InClass.ipynb](tutorials/tu19_RecurrentNeuralNetworks_InClass.ipynb) |
 | 20 | Neural networks V: attention and transformers (embeddings, self-attention, positions) | [tu20_Transformers_PreClass.ipynb](tutorials/tu20_Transformers_PreClass.ipynb), [tu20_Transformers_InClass.ipynb](tutorials/tu20_Transformers_InClass.ipynb) |
 | 21 | Neural networks VI: reinforcement learning (prediction errors, Q-learning, dopamine, deep RL) | [tu21_ReinforcementLearning_PreClass.ipynb](tutorials/tu21_ReinforcementLearning_PreClass.ipynb), [tu21_ReinforcementLearning_InClass.ipynb](tutorials/tu21_ReinforcementLearning_InClass.ipynb) |
-| 22 | Neural networks VII: diffusion models (creating from noise, steering, image generators) | [tu22_DiffusionModels_PreClass.ipynb](tutorials/tu22_DiffusionModels_PreClass.ipynb), [tu22_DiffusionModels_InClass.ipynb](tutorials/tu22_DiffusionModels_InClass.ipynb) |
+| 22 | Neural networks VII: diffusion models (creating from noise, steering, image generators) (optional self-study) | [tu22_DiffusionModels_PreClass.ipynb](tutorials/tu22_DiffusionModels_PreClass.ipynb), [tu22_DiffusionModels_InClass.ipynb](tutorials/tu22_DiffusionModels_InClass.ipynb) |
 | 23 | SQL I: databases and queries (optional self-study) | [tu23_SQL_PreClass.md](tutorials/tu23_SQL_PreClass.md), [tu23_SQL_InClass.md](tutorials/tu23_SQL_InClass.md) |
 | 24 | SQL II: SQLiteStudio, advanced queries (optional self-study) | [tu24_SQLII_PreClass.md](tutorials/tu24_SQLII_PreClass.md) |
 | 25 | SQL III: SQLite from Python (optional self-study) | [tu25_SQLFromPython_PreClass.ipynb](tutorials/tu25_SQLFromPython_PreClass.ipynb) |
