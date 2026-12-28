@@ -12,7 +12,9 @@
 
 In the previous tutorial, *The terminal, Git and GitHub: a warm-up* (tu01), you practised the basic Git cycle on your own: clone, change, commit, push and pull. Today you take the step that turns Git from a personal backup tool into a way of **working together**.
 
-This class has three parts. **Part 1** is a quick refresher on Jupyter notebooks, the home base for all our work. In **Part 2** you learn Git **branches** and **pull requests** on your own repository, and the file you add on your branch is the notebook you make in Part 1. In **Part 3** you work in pairs: you propose a change to your partner's repository with a pull request, and your partner reviews and merges it. This is exactly how your group will work on its project.
+This tutorial, which you work through on your own before class, has two parts. **Part 1** is a quick refresher on Jupyter notebooks, the home base for all our work. In **Part 2** you learn Git **branches** and **pull requests** on your own repository, and the file you add on your branch is the notebook you make in Part 1. Then, in class, you will work in pairs: you propose a change to your partner's repository with a pull request, and your partner reviews and merges it. This is exactly how your group will work on its project.
+
+Along the way you will find short **Try it** and **Check your understanding** questions. Each takes a minute or two: answer them in your own notes before you read on. They are not handed in, but they are the quickest way to find out whether an idea has really clicked.
 
 ### Why this matters for a psychologist or neuroscientist
 
@@ -22,7 +24,7 @@ Picture a lab of four students analysing the same eye-tracking study. One is fix
 
 ### Learning goals
 
-By the end of this class you will be able to:
+By the end of this tutorial and its in-class exercise you will be able to:
 
 - Create, run and save a Jupyter notebook, and move quickly between markdown and code cells
 - Understand what Git branches are for
@@ -35,13 +37,15 @@ By the end of this class you will be able to:
 |---|---|---|
 | Part 1: Jupyter notebooks in ten minutes | Start a notebook, run code and markdown cells, learn the keyboard shortcuts | 10–15 minutes |
 | Part 2: Branches and pull requests | On your own repo: make a branch, add your notebook, push, open a pull request, merge, clean up | 35 minutes |
-| Part 3: Pull requests in pairs | Propose a change to a partner's repo and review theirs | 25 minutes |
-| What to turn in | Two links, on Canvas | 5 minutes |
+| What to turn in | One link, on Canvas | 5 minutes |
+
+(The pair work, proposing a change to a partner's repo and reviewing theirs, happens in class.)
 
 ### Prerequisites
 
 - Internet access
-- Anaconda (Python and Jupyter), a Linux/Unix terminal (Terminal on Mac, Git Bash or the Anaconda Prompt on Windows), Git and a GitHub account
+- The **`fds2` environment** from [in-class exercise 01](tu01_re_GitGitHub_InClass.md), with conda connected to your terminal as shown there
+- A terminal (Terminal on Mac, **Git Bash** on Windows, any terminal on Linux), Git and a GitHub account
 - The [terminal, Git and GitHub warm-up](tu01_re_GitGitHub_PreClass.md) tutorial (tu01), including being able to `git push` to GitHub from your computer
 - Optional, the long version of Part 1: [the full Jupyter notebook review](reference/JupyterNotebooks_FullReview.ipynb), including how to make PDFs with `nbconvert`
 - Reference sheets: [Git commands](reference/GitCommands.md), [Git glossary](reference/GitGlossary.md), [branch commands](reference/GitBranchCommands.md)
@@ -58,7 +62,14 @@ A notebook mixes short chunks of code (**code cells**) with explanatory text (**
 
 ## Start a notebook
 
-Open a terminal and use `cd` to go to the folder where you want to work (for example `cd ~/Documents`). Then type
+Open a terminal, switch on the course environment, and use `cd` to go to the folder where you want to work:
+
+```bash
+conda activate fds2
+cd ~/Documents
+```
+
+The start of your prompt should now show `(fds2)`: Jupyter and all the course's libraries come from this environment. Then type
 
 `jupyter notebook` (or `jupyter lab`)
 
@@ -66,7 +77,7 @@ Both start Jupyter: `jupyter notebook` gives the classic, simpler interface, and
 
 Jupyter opens in your web browser. Don't be fooled: nothing is happening on the web. The address bar starts with `localhost`, which means your own computer; the browser is just the window Jupyter uses to show you things.
 
-If the terminal says `jupyter: command not found` (or "not recognized" on Windows), the terminal cannot see your Anaconda installation. On Windows, open the **Anaconda Prompt** from the Start menu and try again; on a Mac, close and reopen Terminal, or start Jupyter from the Anaconda Navigator app. If the browser does not open by itself, copy the `http://localhost:8888/...` address from the terminal into your browser.
+If the terminal says `jupyter: command not found`, or `conda activate` says that you should run `conda init`, the terminal cannot see your Anaconda installation yet: do the one-time "connect conda to your terminal" step from [in-class exercise 01](tu01_re_GitGitHub_InClass.md), close and reopen the terminal, and run `conda activate fds2` again. If the browser does not open by itself, copy the `http://localhost:8888/...` address from the terminal into your browser.
 
 Select **New → Python 3** to start a notebook (in newer versions this is **New → Notebook**, after which Jupyter asks you to pick a kernel: choose Python 3). Rename it `myFirstBranchNotebook.ipynb` by clicking on the title "Untitled" at the top of the page (or **File → Rename**). Spell it exactly like this: you will use it in Part 2, and the Git commands there refer to this name.
 
@@ -137,9 +148,11 @@ When you make a branch and start working on it, your commits go onto that branch
 
 In practice, a branch is simply a name that points to a line of commits. Making a branch is instant and costs nothing, so people make them all the time: one per new feature, bug fix or experiment.
 
+**Check your understanding:** think of a research project, for example a thesis analysis. Name one change you would make on a branch instead of committing it straight to `main`, and say what could go wrong if you did not.
+
 [Here is some technical documentation](https://git-scm.com/docs/git-branch) on Git branching, if you'd like to go deeper.
 
-Here is the plan for Part 2, which you will repeat in Part 3 and in your project all semester:
+Here is the plan for Part 2, which you will repeat in class with a partner and in your project all semester:
 
 1. Make a repo on GitHub (it starts with one branch, `main`).
 2. Clone it to your computer.
@@ -224,6 +237,8 @@ Git replies `Switched to a new branch 'tempBranch'`. Let's verify with
 
 You should now see both `main` and your new `tempBranch`, and `tempBranch` should have a `*` in front of it (and may be coloured) to show that it's the branch you are currently working on. At this moment the two branches are identical: `tempBranch` starts as an exact copy of `main`, and only the commits you make from now on will make them differ.
 
+**Check your understanding:** right after `git switch -c tempBranch`, what will the first line of `git status` say? If you now made a commit, which branch would it be on, and would `main` change?
+
 ### Add your notebook to your new branch
 
 Copy (or move) the `myFirstBranchNotebook.ipynb` notebook you made in Part 1 into the repo folder. You can do this in Finder or File Explorer, or open the repo folder in Jupyter. Open the notebook, add a markdown cell at the top that says what the repo is for (for example, "Practice repo for Git branches in FDS II"), and save it.
@@ -244,7 +259,7 @@ And then commit:
 
 Git replies with something like `[tempBranch 1a2b3c4] Add my first branch notebook` and `1 file changed`. Notice the branch name in the brackets: this commit lives on `tempBranch`, not on `main`.
 
-**Check your understanding:** if you ran `git switch main` now, would `myFirstBranchNotebook.ipynb` be in the folder? (No: on `main` the commit that added it doesn't exist yet. Try it with `ls`, then come back with `git switch tempBranch`. Git really does swap the files in your folder when you switch branches.)
+**Check your understanding:** if you ran `git switch main` now, would `myFirstBranchNotebook.ipynb` be in the folder? Predict first, then try it with `ls`, and come back with `git switch tempBranch`.
 
 ### Push your new branch to GitHub
 
@@ -261,6 +276,8 @@ or
 `git push origin`
 
 You only need `--set-upstream` the first time you push a new branch. (`-u` is a common shortcut for `--set-upstream`.)
+
+**Check your understanding:** in the previous tutorial (tu01), a plain `git push` worked on `main` the first time. Why did it need `--set-upstream` here?
 
 ### Check your repo on GitHub
 
@@ -284,6 +301,8 @@ Remember that the two main purposes of branches are to
 A **pull request** (often shortened to **PR**) is a request, made on GitHub, to merge the commits on one branch into another, usually into `main`. It tells everybody in the project (just you, in this case) that you have made changes that you think are good and would like them to be pulled into the main branch. The pull request page shows exactly which lines changed, lets people comment and discuss, and has a button to do the merge once everyone agrees.
 
 Technically, Git lets you push straight to `main` (that is what you did in the previous tutorial, tu01), and on your own repo nothing stops you. But on shared projects, teams agree, and often set GitHub rules, that every change reaches `main` only through a reviewed pull request. It is a habit worth building now, even when you are your own reviewer.
+
+**Check your understanding:** in your own words, why would a team ask for a pull request instead of letting everyone push straight to `main`? What does the pull request give the team the chance to do before the change is merged?
 
 ### Making our pull request
 
@@ -342,32 +361,19 @@ And now you can delete the temporary branch:
 
 If Git refuses with `error: the branch 'tempBranch' is not fully merged`, it is protecting you from losing commits that are not on `main`. Usually it means you skipped the `git pull` step: pull, then try again. (If you are sure the work is safely merged on GitHub, `git branch -D tempBranch`, with a capital `D`, deletes it anyway.)
 
+**Try it:** put these steps of the branch cycle in the right order, without looking back: `git branch -d tempBranch`, `git add`, `git push --set-upstream origin tempBranch`, merge the pull request on GitHub, `git switch -c tempBranch`, `git pull`, `git commit`, `git switch main`.
+
 ---
 
-# Part 3: Pull requests in pairs
+# Coming up in class: pull requests in pairs
 
-So far you have made pull requests to yourself. In a team, pull requests are how you **propose** changes to a shared repository, and how your teammates **review** them before they reach `main`. This part is a small rehearsal of how your group project will run.
-
-Pair up with a classmate. You will each play both roles: the **contributor**, who proposes a change to the partner's repo, and the **reviewer**, who checks and merges the partner's change into their own repo. Steps 2–6 happen on your partner's repo; steps 7–8 happen on your own.
-
-1. **Give access.** On GitHub, open your repo from Part 2, go to **Settings → Collaborators** (it may be listed under **Access** in the left sidebar), click **Add people**, and add your partner by their GitHub username. Your partner accepts the invitation (it arrives by email and on GitHub's notifications page). Until they accept, they won't be able to push to your repo.
-2. **Clone your partner's repo** to your computer: get its address from the green **Code** button on *their* repo page and run `git clone` with it. Do this from your GitHub folder, not from inside your own repo (run `pwd` first if you are not sure where you are), then `cd` into the new folder.
-3. **Make a branch** in your partner's repo named after you, for example `git switch -c add-yourname` (with your own name in place of `yourname`).
-4. **Add something to the notebook.** Open your partner's `myFirstBranchNotebook.ipynb` in Jupyter, add a markdown cell that introduces you and a code cell that prints a fun fact (for example, `print("I have been to 14 countries")`), run them, and save.
-5. **Commit and push** your branch: `git commit -am "Add a cell from yourname"`, then `git push --set-upstream origin add-yourname`. (`-am` is `-a` and `-m` written together: commit all changes to tracked files, with this message. That is enough here because the notebook is already tracked.) If the push says `Permission denied` or `403`, your partner's invitation has not been accepted yet: check step 1.
-6. **Open a pull request** on GitHub, on your partner's repo, from your branch into `main`, with a sentence saying what you changed. Keep the browser address of this pull request: you will hand it in.
-7. **Review your partner's pull request on your own repo.** Open the **Pull requests** tab of *your* repo and click your partner's pull request. Look at the **Files changed** tab to see what they added. Leave a friendly comment (for example, thank them and mention something you liked), then use **Review changes → Approve**, and merge it with **Merge pull request → Confirm merge**. Then click **Delete branch** to delete their branch on GitHub.
-8. **Update your local copy** of your own repo: `cd` into your own repo folder, then `git switch main`, then `git pull`. Open the notebook in Jupyter and check that your partner's cells are there.
-
-If you and your partner edit the same lines, GitHub may report a **conflict**: two changes that Git cannot combine automatically, because both touched the same part of the file. Don't panic: GitHub shows the two versions side by side and lets you choose. Ask us and we will resolve it together.
-
-**Check your understanding:** in step 7, what would have happened to your `main` branch if your partner had pushed a mistake directly to it instead of opening a pull request? What does the pull request give you the chance to do?
+So far you have made pull requests to yourself. In a team, pull requests are how you **propose** changes to a shared repository and how your teammates **review** them before they reach `main`. In class you will do this with a partner, using the repository you made in Part 2, so please keep it (and its local copy) ready.
 
 ---
 
 ## Summary
 
-Today you refreshed Jupyter notebooks and learned how to safely make changes to a project. To do this, you
+In this tutorial you refreshed Jupyter notebooks and learned how to safely make changes to a project. To do this, you
 
 * make a new temporary branch that serves as your "scratch paper" (`git switch -c <name>`)
 * make changes on the temporary branch, commit them, and push the branch (`git push --set-upstream origin <name>`)
@@ -375,7 +381,7 @@ Today you refreshed Jupyter notebooks and learned how to safely make changes to 
 * review and merge the pull request on GitHub, and delete the branch there
 * switch back to the main branch, pull, and delete the local branch (`git switch main`, `git pull`, `git branch -d <name>`)
 
-Working in pairs, you also proposed a change to someone else's repository and reviewed theirs: the everyday workflow of data science teams, and of your group project.
+In class, working in pairs, you will also propose a change to someone else's repository and review theirs: the everyday workflow of data science teams, and of your group project.
 
 Resolving conflicts is the one thing we only touched on. GitHub makes it fairly easy, and we will practise it as it comes up in your projects.
 
@@ -397,5 +403,4 @@ In the next tutorial, *Python review: objects, types, ifs, loops and functions* 
 
 Submit on Canvas:
 
-1. The link to your repository from Part 2, showing `myFirstBranchNotebook.ipynb` on `main`, with your partner's cells merged in.
-2. The link to the pull request you opened on your partner's repository (from Part 3, step 6).
+- The link to your repository from Part 2, showing `myFirstBranchNotebook.ipynb` on `main`.

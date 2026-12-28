@@ -14,7 +14,7 @@ This short exercise checks that your computer is ready for the semester and that
 
 ### What you need
 
-- The terminal: **Terminal** on Mac, **Git Bash** or the **Anaconda Prompt** on Windows, any terminal on Linux.
+- The terminal: **Terminal** on Mac, any terminal on Linux. **Windows: use Git Bash** (installed with Git for Windows). The Anaconda Prompt and PowerShell do not understand several of the commands below (such as `mkdir -p` and `ls *_PreClass*`), so please do every step in Git Bash.
 - Anaconda (or Miniconda), Git and your GitHub account, set up as in the [pre-class tutorial](tu01_re_GitGitHub_PreClass.md). You will create the course's Python environment in this exercise.
 
 ### How to take a screenshot
@@ -37,6 +37,16 @@ ls
 ```
 
 `pwd` prints the folder you are in (your home folder), and `ls` lists what is in it. **Screenshot 1.**
+
+### Before Step 2: connect conda to your terminal (once per computer)
+
+Your terminal needs to know where conda lives before `conda --version` (Step 2) and `conda activate` (Step 5) can work. You do this once per computer, and then never again.
+
+- **Windows:** open the **Anaconda Prompt** from the Start menu, type `conda init bash` and press return. Close the Anaconda Prompt, then **close Git Bash and open it again**, and go back to your course work in Git Bash.
+- **Mac:** the Anaconda installer usually does this for you. If Step 2 says `conda: command not found`, or Step 5 says that you should run `conda init`, type `~/anaconda3/bin/conda init zsh` (if Anaconda or Miniconda is in another folder, such as `/opt/anaconda3` or `~/miniconda3`, use that folder instead), then **close Terminal and open it again**. The Mac terminal uses a shell called zsh, which is why the command ends in `zsh`.
+- **Linux:** if `conda` is not found, run `~/anaconda3/bin/conda init bash` (or `~/miniconda3/bin/conda init bash`), then close and reopen the terminal.
+
+No screenshot for this step. If it does not work, ask the instructor or a TA: it is a two-minute fix together.
 
 ### Step 2: Are Git and conda installed?
 
