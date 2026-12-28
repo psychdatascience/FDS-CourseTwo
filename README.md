@@ -123,7 +123,7 @@ Reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git gloss
 
 | # | tutorial | solutions |
 |---|---|---|
-| 9 | Reshaping and combining data: merge, melt, pivot and groupby (in preparation) |  |
+| 9 | [Reshaping and combining data: merge, melt, pivot and groupby](tutorials/tu09_ReshapingData_PreClass.ipynb) |  |
 | 10 | [Time series: dates, times and real data over time](tutorials/tu10_TimeSeries_PreClass.ipynb) |  |
 
 ### Models, inference and machine learning
