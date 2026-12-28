@@ -12,7 +12,7 @@ Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, 
 | 06 | Pandas and Seaborn review: tables, and plotting them | [tu06_re_Pandas_PreClass.ipynb](tutorials/tu06_re_Pandas_PreClass.ipynb), [tu06_re_Pandas_InClass.ipynb](tutorials/tu06_re_Pandas_InClass.ipynb) |
 | 07 | Data wrangling | [tu07_DataWrangling_PreClass.ipynb](tutorials/tu07_DataWrangling_PreClass.ipynb), [tu07_DataWrangling_InClass.ipynb](tutorials/tu07_DataWrangling_InClass.ipynb) |
 | 08 | Data wrangling II: groups, duplicates and transformations | [tu08_DataWranglingII_PreClass.ipynb](tutorials/tu08_DataWranglingII_PreClass.ipynb), [tu08_DataWranglingII_InClass.ipynb](tutorials/tu08_DataWranglingII_InClass.ipynb) |
-| 09 | Reshaping and combining data: merge, melt, pivot and groupby (in preparation) | |
+| 09 | Reshaping and combining data: merge, melt, pivot and groupby | [tu09_ReshapingData_PreClass.ipynb](tutorials/tu09_ReshapingData_PreClass.ipynb), [tu09_ReshapingData_InClass.ipynb](tutorials/tu09_ReshapingData_InClass.ipynb) |
 | 10 | Time series: dates, times and real data over time | [tu10_TimeSeries_PreClass.ipynb](tutorials/tu10_TimeSeries_PreClass.ipynb), [tu10_TimeSeries_InClass.ipynb](tutorials/tu10_TimeSeries_InClass.ipynb) |
 | 11 | Simulations | [tu11_Simulations_PreClass.ipynb](tutorials/tu11_Simulations_PreClass.ipynb), [tu11_Simulations_InClass.ipynb](tutorials/tu11_Simulations_InClass.ipynb) |
 | 12 | Inference by resampling: bootstrap confidence intervals, permutation tests and effect sizes | [tu12_InferenceResampling_PreClass.ipynb](tutorials/tu12_InferenceResampling_PreClass.ipynb), [tu12_InferenceResampling_InClass.ipynb](tutorials/tu12_InferenceResampling_InClass.ipynb) |
