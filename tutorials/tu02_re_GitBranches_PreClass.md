@@ -1,6 +1,6 @@
 # Jupyter notebooks, Git branches and pull requests
 
-**Before you start:** read the [background reading for this tutorial](readings/tu02_re_GitBranches_Reading.md) (optional, but it will help you understand the material and prepare for the class activities).
+**Before you start (optional):** the [background reading for this tutorial](readings/tu02_re_GitBranches_Reading.md) tells the history of the ideas and tools, adds extra code examples, and helps you prepare for the in-class exercise.
 
 > **Rules for this tutorial and its exercise.**
 >

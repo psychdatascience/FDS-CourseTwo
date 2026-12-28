@@ -1,6 +1,6 @@
 ## Introduction to SQL
 
-**Before you start:** read the [background reading for this tutorial](readings/tu23_SQL_Reading.md) (optional, but helpful).
+**Before you start (optional):** the [background reading for this tutorial](readings/tu23_SQL_Reading.md) tells the history of the ideas and tools, adds extra code examples, and helps you prepare for the in-class exercise.
 
 > **Rules for this tutorial and its exercise.**
 >

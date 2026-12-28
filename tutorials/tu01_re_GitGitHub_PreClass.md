@@ -1,6 +1,11 @@
 # The terminal, Git and GitHub: a warm-up
 
-**Before you start:** read the [background reading for this tutorial](readings/tu01_re_GitGitHub_Reading.md) (optional, but it will help you understand the material and prepare for the class activities).
+**Before you start (optional):** the [background reading for this tutorial](readings/tu01_re_GitGitHub_Reading.md) tells the history of the ideas and tools, adds extra code examples, and helps you prepare for the in-class exercise.
+
+**Videos for this tutorial (optional):**
+
+- On Canvas, in this class's module: *Git and GitHub* (5 min), *The Git and GitHub workflow* (11 min; a shorter FDS I version is 5 min), *The file system* (10 min) and its follow-up (8 min).
+- Short how-tos on YouTube: [sign in to GitHub](https://www.youtube.com/watch?v=KGLG-0VIEDM), [create a repository](https://www.youtube.com/watch?v=2RjRdYPjjD8), [create a new file](https://www.youtube.com/watch?v=hKj0bay-39A) and [edit a Markdown file](https://www.youtube.com/watch?v=p1HxXwKJrp4) on the GitHub website, [clone a repository on a Mac](https://www.youtube.com/watch?v=G931KZx4Rhc), [create a GitHub access token](https://www.youtube.com/watch?v=WmDTEADPahg), and [make a GitHub résumé repository](https://www.youtube.com/watch?v=qijRlJpBm9A).
 
 > **Rules for this tutorial and its exercise.**
 >
