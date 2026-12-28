@@ -27,32 +27,5 @@ Tutorials are numbered in teaching order. Each tutorial has a `_PreClass` file, 
 | 21 | Neural networks VI: reinforcement learning (prediction errors, Q-learning, dopamine, deep RL) | [tu21_ReinforcementLearning_PreClass.ipynb](tutorials/tu21_ReinforcementLearning_PreClass.ipynb), [tu21_ReinforcementLearning_InClass.ipynb](tutorials/tu21_ReinforcementLearning_InClass.ipynb) |
 | 22 | Neural networks VII: diffusion models (creating from noise, steering, image generators) (optional self-study) | [tu22_DiffusionModels_PreClass.ipynb](tutorials/tu22_DiffusionModels_PreClass.ipynb), [tu22_DiffusionModels_InClass.ipynb](tutorials/tu22_DiffusionModels_InClass.ipynb) |
 | 23 | SQL I: databases and queries (optional self-study) | [tu23_SQL_PreClass.md](tutorials/tu23_SQL_PreClass.md), [tu23_SQL_InClass.md](tutorials/tu23_SQL_InClass.md) |
-| 24 | SQL II: SQLiteStudio, advanced queries (optional self-study) | [tu24_SQLII_PreClass.md](tutorials/tu24_SQLII_PreClass.md) |
+| 24 | SQL II: Letos, advanced queries (optional self-study) | [tu24_SQLII_PreClass.md](tutorials/tu24_SQLII_PreClass.md) |
 | 25 | SQL III: SQLite from Python (optional self-study) | [tu25_SQLFromPython_PreClass.ipynb](tutorials/tu25_SQLFromPython_PreClass.ipynb) |
-
-
----
-Topics notes
-- Review FDS-CourseOne
-  - github, terminal
-  - Python programming
-  - Libraries:
-      - Numpy
-      - Matplotlib
-      - Seaborn
-      - Pandas
-- Curve Fitting
-- Simulations
-- Bootstrapping
-- Probability Distributions
-- Machine Learning: Clustering
-- Machine Learning: Support Vector Machines
-- Machine Learning: Regression
-- Machine Learning: Bayesian
-- Advanced Plotting
-    - Multipanel figures
-    - Animations
-
-- Final Projects - maybe? KISS!
-
-- SQL (make part of a separate course)
