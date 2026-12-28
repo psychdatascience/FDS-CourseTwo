@@ -6,7 +6,7 @@
 | Tutorial | Topics            |
 | -------- | ------            |
 | 001–002  | The terminal, Git and GitHub: a warm-up (merged for Spring 2027) |
-| 003–004  | Jupyter notebooks, Git branches and pull requests, in pairs (merged for Spring 2027; tu04 kept as optional reading) |
+| 003–004  | Jupyter notebooks, Git branches and pull requests, in pairs (merged for Spring 2027; tu02 kept as optional reading) |
 | 005–006  | Python review: objects, types, ifs, loops and functions (merged for Spring 2027) |
 | 007–008  | NumPy and Matplotlib review: arrays, and plotting them (merged for Spring 2027) |
 | 009–010  | Multi-panel figures: subplot, subplots and subplot_mosaic (merged for Spring 2027) |
@@ -19,7 +19,7 @@
 | 019      | Machine Learning |
 | 020      | Machine learning II |
 | 021–022  | Time series: dates, times and real data over time (merged for Spring 2027, with a new exercise) |
-| 023 + 027 | AI with Python: language models, prompts and data (both tu23 notebooks and tu27, merged for Spring 2027) |
+| 023 + 027 | AI with Python: language models, prompts and data (both tu14 notebooks and tu14, merged for Spring 2027) |
 | 024      | SQL I : databases and queries (optional self-study) |
 | 025  | SQL II : SQLiteStudio, advanced queries (optional self-study) |
 |  026  | SQL III : SQLite API (optional self-study) |
