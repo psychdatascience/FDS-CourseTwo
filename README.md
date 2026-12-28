@@ -15,7 +15,7 @@ Everything is taught through **Jupyter notebooks**: short explanations, code you
 - make clear single and multi-panel figures with matplotlib and seaborn;
 - simulate a process, fit a regression and judge its fit;
 - train and evaluate machine-learning models, and recognise overfitting;
-- analyse time series and query databases with SQL;
+- analyse time series (and, as optional self-study, query databases with SQL);
 - use large language models from Python;
 - explain, and write from scratch, the neural networks behind modern AI.
 
@@ -30,7 +30,7 @@ flowchart LR
     D --> E
     E --> F[Machine learning<br/>Tutorials 19-20]
     E --> G[Time series<br/>Tutorials 21-22]
-    D --> H[Databases<br/>SQL<br/>Tutorials 24-26]
+    D -.-> H[Databases, optional<br/>SQL self-study<br/>Tutorials 24-26]
     F --> I[AI<br/>language models<br/>Tutorials 23, 27]
     F --> J[Neural networks<br/>from scratch<br/>Tutorials 28-34]
     G --> J
@@ -85,7 +85,7 @@ All tutorials are in the [`tutorials/`](tutorials) folder, together with the `da
 | file | what it is |
 |---|---|
 | `tuNN_Topic.ipynb` | the tutorial, with exercises for you to complete |
-| `tuNN_Topic_HW.ipynb` | the **homework** |
+| `tuNN_Topic_HW.ipynb` | the **in-class exercise** that goes with the tutorial (finish it after class if you need to) |
 | `tuNN_re_...` | a **review** of material from the first course |
 | `.md` / `.pdf` | tutorials done in the terminal or in a database tool rather than in Python |
 
@@ -138,7 +138,9 @@ Reference sheets: [Git commands](tutorials/tu02_re_GitCommands.md), [Git glossar
 | 20 | [Machine learning II: SVMs, PCA, naive Bayes](tutorials/tu20_MachineLearningII.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu20_MachineLearningII.ipynb) |
 | 21–22 | [Time series: dates, times and real data over time](tutorials/tu21_TimeSeries.ipynb) |  | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseTwo/blob/main/tutorials/tu21_TimeSeries.ipynb) |
 
-### Databases
+### Databases (optional self-study)
+
+These three tutorials are not covered in class this semester, and nothing in the course depends on them. They are here for anyone who wants to learn SQL, the language most research databases and many data services use: work through them at your own pace, in order, and ask in class or office hours if you get stuck.
 
 | # | tutorial | solutions | run online |
 |---|---|---|---|

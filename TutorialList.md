@@ -20,9 +20,9 @@
 | 020      | Machine learning II |
 | 021–022  | Time series: dates, times and real data over time (merged for Spring 2027, with a new exercise) |
 | 023 + 027 | AI with Python: language models, prompts and data (both tu23 notebooks and tu27, merged for Spring 2027) |
-| 024      | SQL I : databases and queries |
-| 025  | SQL II : SQLiteStudio, advance queries |
-|  026  | SQL III : SQLite API |
+| 024      | SQL I : databases and queries (optional self-study) |
+| 025  | SQL II : SQLiteStudio, advanced queries (optional self-study) |
+|  026  | SQL III : SQLite API (optional self-study) |
 |  028  | Neural networks I: a multilayer perceptron from scratch (a sheet of paper that hugs the data) |
 |  029  | Neural networks II: convolutional neural networks from scratch (filters, pooling, softmax) |
 |  030  | Neural networks III: autoencoders (compression, code space, anomalies) |
