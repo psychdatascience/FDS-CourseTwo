@@ -12,20 +12,21 @@ This short exercise checks that you can start Jupyter from the terminal, find th
 
 **Due:** at the end of class (11:59 pm the same day at the latest).
 
-You need the `FDS2` folder and the course repository you cloned in [in-class exercise 01](tu01_re_GitGitHub_InClass.md). Screenshots: `command-shift-4` on Mac, `Windows-shift-S` on Windows.
+You need the `FDS2` folder, the course repository and the `fds2` environment from [in-class exercise 01](tu01_re_GitGitHub_InClass.md). Screenshots: `command-shift-4` on Mac, `Windows-shift-S` on Windows.
 
 ---
 
 ### Step 1: Go to your course folder and update it
 
 ```bash
+conda activate fds2
 cd ~/Documents/FDS2/FDS-CourseTwo
 git pull
 cd ..
 ls
 ```
 
-`git pull` brings in any changes made to the course since you cloned it. After `cd ..` you are back in `FDS2`, and `ls` shows the `FDS-CourseTwo` folder. **Screenshot 1.**
+`conda activate fds2` switches on the course environment you created in exercise 01 (your prompt shows `(fds2)`). `git pull` brings in any changes made to the course since you cloned it. After `cd ..` you are back in `FDS2`, and `ls` shows the `FDS-CourseTwo` folder. **Screenshot 1.**
 
 ### Step 2: Start Jupyter from the terminal
 

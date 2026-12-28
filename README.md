@@ -47,12 +47,13 @@ Work in Jupyter (Notebook or JupyterLab) running in your web browser, on a local
    git clone https://github.com/psychdatascience/FDS-CourseTwo.git
    cd FDS-CourseTwo
    ```
-2. **Install Python.** The simplest route is [Anaconda](https://www.anaconda.com/download), which includes Jupyter and most of the libraries used here.
-3. **Install the libraries** if you do not use Anaconda:
+2. **Install conda.** Install [Anaconda](https://www.anaconda.com/download) (or the smaller Miniconda), which provides the `conda` command.
+3. **Create the course environment** from the `FDS-CourseTwo` folder. It installs Python 3.12 and every library the tutorials use, in versions that work together (in-class exercise 01 walks you through it):
    ```bash
-   pip install jupyterlab numpy matplotlib pandas seaborn scikit-learn
+   conda env create -f environment.yml
+   conda activate fds2
    ```
-   A few tutorials need extras: `openai` (Tutorial 14, plus an API key) and `wordcloud` (one example).
+   Type `conda activate fds2` each time before you start Jupyter. A few optional parts of Tutorials 16–22 also use PyTorch, which you can add with `conda install -n fds2 -c conda-forge pytorch`. Tutorial 14 needs an OpenAI API key.
 4. **Open the notebooks:**
    ```bash
    jupyter lab
