@@ -174,7 +174,7 @@ These three tutorials are not covered in class this semester, and nothing in the
 
 ## Projects
 
-Students do two group projects, in groups of two or three: analysing a public dataset or simulating a phenomenon. Each starts with an approved proposal written with the [proposal template](projects/ProjectProposalTemplate.docx), and ends with an APA-style report of at most 10 pages, the GitHub repository and the PowerPoint slides of a 10-minute presentation. See the [project guidelines](projects/ProjectGuidelines.md) (groups, project types, finding data) and the [deliverables guidelines](projects/ProjectDeliverables.md) (how to structure the write-up and presentation).
+Students do two group projects, in groups of two or three: analysing a dataset or simulating a phenomenon. The [example datasets](projects/datasets/README.md) folder has 10 simulated studies for each project, with codebooks and starter questions, and groups may also bring their own public data. Each starts with an approved proposal written with the [proposal template](projects/ProjectProposalTemplate.docx), and ends with an APA-style report of at most 10 pages, the GitHub repository and the PowerPoint slides of a 10-minute presentation. See the [project guidelines](projects/ProjectGuidelines.md) (groups, project types, finding data) and the [deliverables guidelines](projects/ProjectDeliverables.md) (how to structure the write-up and presentation).
 
 ## Also in this repository
 
