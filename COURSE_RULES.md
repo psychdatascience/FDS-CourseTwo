@@ -39,7 +39,7 @@ Welcome, and thank you for helping with Foundations of Psychological Data Scienc
 
 ## Deadlines and projects
 
-- Tutorials are due **11:59 pm Monday and Wednesday**, the evening before class. In-class exercises are due **at the end of class**, or 11:59 pm the same day at the latest.
+- Tutorials are due **11:59 pm Monday and Wednesday**, the evening before class. In-class exercises are due **at the end of class**. Late work loses **30%** if it comes in within a short window (exercises: by 11:59 pm the same day; tutorials: before class starts; project deliverables: within 24 hours) and gets **0** after that.
 - Two group projects (groups of 2–3). Each starts with the group and a **proposal** (at most two pages, using `projects/ProjectProposalTemplate.docx`) approved by the instructor. Each ends with an **APA-style report of at most 10 pages**, the **GitHub repository** and the **PowerPoint slides** of a **10-minute presentation**. Groups also work together outside class.
 - All class dates live in one file, `tools/schedule.json`, in the syllabus repository. From it, `tools/build_all.sh` builds the syllabus (Word, web page and student PDF), and `tools/build_canvas.py` builds the Canvas course package with every module and due date. After a change, rebuild both, and the syllabus and Canvas will always agree.
 
