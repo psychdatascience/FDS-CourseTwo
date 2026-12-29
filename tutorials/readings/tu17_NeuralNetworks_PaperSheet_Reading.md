@@ -1,6 +1,6 @@
-*Reading for Tutorial 17: Neural networks I, a multilayer perceptron from scratch. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 17: Neural networks: a multilayer perceptron from scratch. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
 
-# Neural Networks I: From Model Neurons to the Multilayer Perceptron
+# Neural Networks: From Model Neurons to the Multilayer Perceptron
 
 In [Tutorial 17](../tu17_NeuralNetworks_PaperSheet_PreClass.ipynb) you build a small neural network with nothing but NumPy and watch it learn to separate yellow points from blue points, like a sheet of paper folding itself around the data. This reading tells the story behind that network: where the idea of an artificial neuron came from, why psychologists played such a large part in it, and how the learning really works, one small piece of arithmetic at a time. It ends with tips for the in-class exercise.
 

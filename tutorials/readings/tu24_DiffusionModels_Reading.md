@@ -1,6 +1,6 @@
-*Reading for Tutorial 24: Neural networks VII, diffusion models (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
+*Reading for Tutorial 24: Neural networks: diffusion models (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
 
-# Neural Networks VII: Diffusion Models, Creating from Noise
+# Neural Networks: Diffusion Models, Creating from Noise
 
 The networks of the previous tutorials **recognise**: is this a cat, which word comes next, how good is this move? Image generators such as DALL·E, Midjourney and Stable Diffusion **create** pictures that never existed. Most of them are **diffusion models**. In [Tutorial 24](../tu24_DiffusionModels_PreClass.ipynb), an optional self-study tutorial, you build one in NumPy on points that form a spiral: you dissolve the data into noise, train a network to predict the noise, and then run the process backwards to create new points from pure noise.
 

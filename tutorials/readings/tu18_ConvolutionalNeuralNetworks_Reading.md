@@ -1,6 +1,6 @@
-*Reading for Tutorial 18: Neural networks II, convolutional neural networks from scratch. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 18: Neural networks: convolutional neural networks from scratch. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
 
-# Neural Networks II: How Brains and Machines Learned to See
+# Neural Networks: How Brains and Machines Learned to See
 
 In [Tutorial 18](../tu18_ConvolutionalNeuralNetworks_PreClass.ipynb) you build a **convolutional neural network (CNN)** that tells cats, dogs and birds apart in small pictures. Every piece of it, the sliding filters, the pooling and the softmax, has a history that starts in a neuroscience laboratory. This reading tells that story, explains the arithmetic of each piece slowly, with many small examples you can run, and prepares you for the in-class exercise.
 

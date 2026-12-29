@@ -1,6 +1,6 @@
-*Reading for Tutorial 21: Neural networks VI, reinforcement learning. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 21: Neural networks: reinforcement learning. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
 
-# Neural Networks VI: Reinforcement Learning, from Puzzle Boxes to Dopamine
+# Neural Networks: Reinforcement Learning, from Puzzle Boxes to Dopamine
 
 There is a third way to learn, besides learning with a teacher (supervised) and finding structure without one (unsupervised): learning from **rewards**. Nobody tells the learner the right answer; it tries things and finds out what works. In [Tutorial 21](../tu21_ReinforcementLearning_PreClass.ipynb) you build agents that learn this way (a gambler choosing between two slot machines, a rat finding food in a maze, and a model of the dopamine neurons in your own brain) and then turn the gambler's learning rule around, fitting it to choices to measure how a (simulated) participant learns.
 
