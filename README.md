@@ -76,7 +76,7 @@ All tutorials are in the [`tutorials/`](tutorials) folder, together with the `da
 | file | what it is |
 |---|---|
 | `tuNN_Topic_PreClass.ipynb` | the **pre-class tutorial**, worked through before class (due 11:59 pm the evening before class) |
-| `tuNN_Topic_InClass.ipynb` | the **in-class exercise** that goes with it, done in class (due at the end of class, 11:59 pm the same day at the latest) |
+| `tuNN_Topic_InClass.ipynb` | the **in-class exercise** that goes with it, done in class (due at the end of class; late until 11:59 pm that day for 30% off) |
 | `reference/` | reference sheets used by several tutorials (Git commands, Git glossary, branch commands, the full Jupyter review) |
 | `tuNN_re_...` | a **review** of material from the first course |
 | `.md` / `.pdf` | tutorials done in the terminal or in a database tool rather than in Python |
