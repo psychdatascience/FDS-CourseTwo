@@ -1,10 +1,10 @@
-*Reading for Tutorial 24: Neural networks VII, diffusion models. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 24: Neural networks VII, diffusion models (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
 
 # Neural Networks VII: Diffusion Models, Creating from Noise
 
 The networks of the previous tutorials **recognise**: is this a cat, which word comes next, how good is this move? Image generators such as DALL·E, Midjourney and Stable Diffusion **create** pictures that never existed. Most of them are **diffusion models**. In [Tutorial 24](../tu24_DiffusionModels_PreClass.ipynb), an optional self-study tutorial, you build one in NumPy on points that form a spiral: you dissolve the data into noise, train a network to predict the noise, and then run the process backwards to create new points from pure noise.
 
-This reading is the long version of the story. It tells where the idea came from, explains the forward and reverse processes a little more slowly than the tutorial can, shows how generation is steered by labels and text, and connects diffusion models to psychology: perception as inference, filling in missing information, imagery, and how people judge generated faces. It ends with the ethical questions that generated images raise. Every code example was run, and its printed output is shown under it. The last section, *Getting ready for the in-class exercise*, is the most practical. The reading takes about 20 minutes.
+This reading is the long version of the story. It tells where the idea came from, explains the forward and reverse processes a little more slowly than the tutorial can, shows how generation is steered by labels and text, and connects diffusion models to psychology: perception as inference, filling in missing information, imagery, and how people judge generated faces. It ends with the ethical questions that generated images raise. Every code example was run, and its printed output is shown under it. The last section, *Getting ready for the practice exercise*, is the most practical. The reading takes about 20 minutes.
 
 ## 1. Diffusion in physics
 
@@ -193,7 +193,7 @@ Half the points end up in each bump, and the spread inside a bump (0.5) matches 
 
 $$x_{t-1} = \frac{1}{\sqrt{\alpha_t}}\left(x_t - \frac{\beta_t}{\sqrt{1 - \bar\alpha_t}}\, \hat\varepsilon_\theta(x_t, t)\right) + \sqrt{\beta_t}\, z, \qquad z \sim \mathcal{N}(0, 1),$$
 
-where the fresh noise $z$ is left out at the very last step. The first part removes a little of the predicted noise; the second part adds a little new randomness, like the noise term in Langevin dynamics. Why the reverse process needs that fresh randomness is one of the questions of the in-class exercise.
+where the fresh noise $z$ is left out at the very last step. The first part removes a little of the predicted noise; the second part adds a little new randomness, like the noise term in Langevin dynamics. Why the reverse process needs that fresh randomness is one of the questions of the practice exercise.
 
 ## 5. Steering: labels, guidance and text
 
@@ -290,7 +290,7 @@ fresh : median distance to the nearest training point 0.0255, share closer than 
 
 The copier's points sit almost exactly on training points (median distance 0.001, all closer than 0.005); new points are typically 20 times further away. Real checks on images use better measures of similarity than the distance between pixels, but the logic is the same.
 
-## 8. Getting ready for the in-class exercise
+## 8. Getting ready for the practice exercise
 
 The exercise changes one ingredient of the diffusion model at a time and asks you to add and remove noise by hand. Here are the techniques it uses, shown on **different** examples. None of these are the exercise's answers.
 
