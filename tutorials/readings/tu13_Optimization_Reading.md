@@ -4,7 +4,7 @@
 
 ## Why read this?
 
-In the previous tutorial you started from a model and *generated* data. In this one you go the other way: you start from data and search for the model that describes it best. That search is called **optimization**, and fitting a straight line to data by optimization is called **linear regression**. Almost every number a psychologist or neuroscientist reports from a model, such as how much reaction time slows with each extra item held in memory, or how strongly a brain area responds to a stimulus, comes from these two steps: define how wrong a model is, then search for the parameters that make it least wrong. This reading gives you the history behind these ideas, the intuition behind the key terms, and practice with the NumPy tools you will use.
+In Tutorial 11, *Computer Simulations*, you started from a model and *generated* data. In this one you go the other way: you start from data and search for the model that describes it best. That search is called **optimization**, and fitting a straight line to data by optimization is called **linear regression**. Almost every number a psychologist or neuroscientist reports from a model, such as how much reaction time slows with each extra item held in memory, or how strongly a brain area responds to a stimulus, comes from these two steps: define how wrong a model is, then search for the parameters that make it least wrong. This reading gives you the history behind these ideas, the intuition behind the key terms, and practice with the NumPy tools you will use.
 
 ## What optimization means
 
