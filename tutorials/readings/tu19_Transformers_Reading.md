@@ -69,7 +69,7 @@ milk  - water: cosine similarity 0.50
 
 ## 3. Attention arrives in AI
 
-Before transformers, machine translation used recurrent networks (Tutorial 23). In the **sequence-to-sequence** models of **Ilya Sutskever, Oriol Vinyals and Quoc Le** (2014) and of **Kyunghyun Cho** and colleagues (2014), one network read the source sentence word by word into a hidden state, and a second network produced the translation from that state. The whole sentence had to be squeezed into one vector of numbers, and long sentences suffered.
+Before transformers, machine translation used recurrent networks (the optional self-study Tutorial 23). In the **sequence-to-sequence** models of **Ilya Sutskever, Oriol Vinyals and Quoc Le** (2014) and of **Kyunghyun Cho** and colleagues (2014), one network read the source sentence word by word into a hidden state, and a second network produced the translation from that state. The whole sentence had to be squeezed into one vector of numbers, and long sentences suffered.
 
 In 2014 **Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio** let the translating network **look back** at the hidden states of all the input words and decide, for each output word, how much to weight each of them. Their attention maps, showing which English words each French word attended to, became a standard way to look inside these models. The weighting was learned from the translation task alone; nobody told the network which words correspond.
 
@@ -243,7 +243,7 @@ outputs after reversing the words:
 same outputs, just reordered? True
 ```
 
-The outputs are the same three rows in a different order. The psychologist **Karl Lashley** (1951) called this *the problem of serial order in behavior*, and recurrent networks solve it by reading the words one at a time (Tutorial 23). Transformers instead **add a positional encoding** to each word's embedding before the first layer, so the same word at two positions becomes two different vectors.
+The outputs are the same three rows in a different order. The psychologist **Karl Lashley** (1951) called this *the problem of serial order in behavior*, and recurrent networks solve it by reading the words one at a time (optional Tutorial 23). Transformers instead **add a positional encoding** to each word's embedding before the first layer, so the same word at two positions becomes two different vectors.
 
 The original transformer used sine and cosine waves of different wavelengths. Dimension pairs $2i$ and $2i+1$ at position $p$ are
 
@@ -284,7 +284,7 @@ Every position vector has the same length (here $\sqrt{8} \approx 2.83$, because
 
 A transformer layer, or **block**, has two parts. First, multi-head self-attention lets every word gather information from the others. Second, a small two-layer **feed-forward network** (an MLP like those of Tutorial 17, with 2048 hidden units in the original model) is applied to each word separately. Two more ingredients make deep stacks of blocks trainable:
 
-- A **residual connection** adds each part's output to its input, $x + \text{Attention}(x)$, so information and gradients can flow straight through many layers. Residual connections were introduced for image networks by Kaiming He and colleagues (2015); notice how similar this is to the LSTM's trick of carrying memory forward by *adding* (Tutorial 23).
+- A **residual connection** adds each part's output to its input, $x + \text{Attention}(x)$, so information and gradients can flow straight through many layers. Residual connections were introduced for image networks by Kaiming He and colleagues (2015); notice how similar this is to the LSTM's trick of carrying memory forward by *adding* (optional Tutorial 23).
 - **Layer normalisation** (Jimmy Ba, Jamie Kiros and Geoffrey Hinton, 2016) rescales each word's vector to mean 0 and standard deviation 1 (followed by a learned scale and shift), which keeps the numbers in a good range.
 
 ```python
@@ -398,7 +398,7 @@ knowing the previous character : 1.32 bits per character
 
 Each extra piece of context removes uncertainty. A transformer uses up to thousands of previous tokens of context, which is why its predictions can be so good.
 
-Psychology uses the same idea. The **surprisal** of a word, $-\log p(\text{word} \mid \text{context})$, is the surprise of Tutorial 23 applied to words. **John Hale** (2001) and **Roger Levy** (2008) proposed that the difficulty of reading a word reflects its surprisal, and **Nathaniel Smith and Roger Levy** (2013) found that reading times grow with surprisal across a large range of words. In the brain, **Marta Kutas and Steven Hillyard** (1980) discovered the **N400**, a negative EEG wave about 400 ms after a word that is larger for unexpected words (*He spread the warm bread with socks*). Language models are now routinely used to estimate surprisal for psycholinguistic experiments, and several studies, such as that of **Martin Schrimpf** and colleagues (2021, *PNAS*), have found that models that predict the next word better also predict brain activity during language comprehension better.
+Psychology uses the same idea. The **surprisal** of a word, $-\log p(\text{word} \mid \text{context})$, is the surprise measured by the cross-entropy (Tutorials 17 and 18), applied to words. **John Hale** (2001) and **Roger Levy** (2008) proposed that the difficulty of reading a word reflects its surprisal, and **Nathaniel Smith and Roger Levy** (2013) found that reading times grow with surprisal across a large range of words. In the brain, **Marta Kutas and Steven Hillyard** (1980) discovered the **N400**, a negative EEG wave about 400 ms after a word that is larger for unexpected words (*He spread the warm bread with socks*). Language models are now routinely used to estimate surprisal for psycholinguistic experiments, and several studies, such as that of **Martin Schrimpf** and colleagues (2021, *PNAS*), have found that models that predict the next word better also predict brain activity during language comprehension better.
 
 ## 10. Is it really attention?
 
@@ -406,7 +406,7 @@ The word *attention* in "transformer attention" is a metaphor, and it helps to b
 
 - **What is shared.** Both are a form of **selective weighting**: some information is turned up and some turned down, depending on what is currently relevant. Treisman's attenuation and the softmax weights are close cousins. The query also plays the role of a "top-down" goal, as in biased competition.
 - **What is different.** Psychological attention is **limited**: we attend because we cannot process everything, and attending to one thing costs us others. In a transformer, every word attends to every other word in parallel, in every head and every layer; there is no shortage. The only budget is that each word's weights add up to 1. Psychological attention is also tied to **awareness** and to **voluntary control**; nothing in a transformer corresponds to either.
-- **A closer relative: memory.** A query that retrieves a mixture of stored values whose keys match it is very like the content-addressable memory of Hopfield networks (Tutorial 23). In fact, **Hubert Ramsauer** and colleagues (2020) showed that the attention update is mathematically the update rule of a modern version of the Hopfield network.
+- **A closer relative: memory.** A query that retrieves a mixture of stored values whose keys match it is very like the content-addressable memory of Hopfield networks (optional Tutorial 23). In fact, **Hubert Ramsauer** and colleagues (2020) showed that the attention update is mathematically the update rule of a modern version of the Hopfield network.
 
 The computational neuroscientist **Grace Lindsay** (2020) wrote a helpful review of these connections, *Attention in psychology, neuroscience, and machine learning*. A related caution comes from AI itself: attention weights are tempting to read as explanations ("the model decided because it looked at this word"), but **Sarthak Jain and Byron Wallace** (2019) showed that very different attention patterns can lead to the same prediction, and the question of how far attention weights explain a model's decisions is still debated.
 
@@ -435,11 +435,11 @@ Output:
 
 ## 12. The tools
 
-In NumPy, self-attention takes about five lines: queries, keys and values (matrix products), scores (`Q @ K.T / np.sqrt(d)`), the softmax, and the weighted mix (`A @ V`). For a batch of sentences, `np.einsum` or `@` on three-dimensional arrays does the same for every sentence at once. In section 9 of the tutorial, PyTorch offers the same at several levels: `F.scaled_dot_product_attention` (added in PyTorch 2.0) computes those lines in one call, `nn.MultiheadAttention` adds the learned projections and several heads, and `nn.TransformerEncoderLayer` is a full block with the feed-forward network, residual connections and layer normalisation.
+In NumPy, self-attention takes about five lines: queries, keys and values (matrix products), scores (`Q @ K.T / np.sqrt(d)`), the softmax, and the weighted mix (`A @ V`). For a batch of sentences, `np.einsum` or `@` on three-dimensional arrays does the same for every sentence at once. In the optional section 10 of the tutorial, PyTorch offers the same at several levels: `F.scaled_dot_product_attention` (added in PyTorch 2.0) computes those lines in one call, `nn.MultiheadAttention` adds the learned projections and several heads, and `nn.TransformerEncoderLayer` is a full block with the feed-forward network, residual connections and layer normalisation.
 
 ## 13. Getting ready for the in-class exercise
 
-The exercise changes one thing at a time about attention and asks you to compute it by hand and count what a transformer learns. Here are the techniques it uses, shown on **different** examples. None of these are the exercise's answers.
+The exercise changes one thing at a time about attention, asks you to compute it by hand and count what a transformer learns, and (optionally) asks what a text classifier's word weights tell you. Here are the techniques it uses, shown on **different** examples. None of these are the exercise's answers.
 
 **Adding words to a dictionary of embeddings.** Embeddings are often stored in a dictionary from word to vector. To add a word, give it a vector whose numbers match its meaning on each dimension. Every word in a sentence must be in the dictionary, or Python raises a `KeyError`. Stacking the vectors of a sentence gives one row per word:
 
@@ -575,6 +575,60 @@ vocab 20, d 8: by hand 178, by .size 178
 ```
 
 Then ask three questions of any count. Does any shape include the **sentence length**? Is every array **learned**, or are some computed by a formula (like the sine-wave positions above)? And which shapes include the **vocabulary size**, so that they would grow if the vocabulary grew? Printing each array's size separately answers the last question.
+
+**Reading the weight of one word in a bag-of-words model.** scikit-learn's `CountVectorizer` turns texts into word counts, and a logistic regression fitted to the counts has one weight per word. A `pd.Series` with the words as its index makes any word's weight easy to read. Here it is on made-up one-line film reviews, in which some reviews mention rain, a word that has nothing to do with the film; the simulation makes rain more common in the reviews of people who did not like the film:
+
+```python
+import numpy as np
+import pandas as pd
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.linear_model import LogisticRegression
+
+
+def make_reviews(n, p_rain_liked=0.2, p_rain_disliked=0.6, seed=0):
+    '''Made-up one-line film reviews, liked (1) or not (0). Some mention rain, which has nothing to do with the film.'''
+    rng = np.random.default_rng(seed)
+    rows = []
+    for i in range(n):
+        liked = int(rng.random() < 0.5)
+        opinion = rng.choice(['loved the', 'enjoyed the', 'saw the'] if liked else ['hated the', 'dull', 'saw the'])
+        rain = rng.random() < (p_rain_liked if liked else p_rain_disliked)
+        rows.append({'review': f"{opinion} film" + (' in the rain' if rain else ''), 'liked': liked})
+    return pd.DataFrame(rows)
+
+
+reviews = make_reviews(400)
+print(reviews.head(4))
+vectorizer = CountVectorizer(token_pattern=r'\S+')        # a word = anything between spaces
+counts = vectorizer.fit_transform(reviews['review'])      # one row per review, one column per word
+model = LogisticRegression().fit(counts, reviews['liked'])
+weights = pd.Series(model.coef_[0], index=vectorizer.get_feature_names_out())
+print(weights.sort_values().round(2))
+print('weight of rain:', round(weights['rain'], 2))
+```
+
+Output:
+
+```text
+review  liked
+0  dull film in the rain      0
+1         loved the film      1
+2              dull film      0
+3              dull film      0
+hated     -3.12
+dull      -2.29
+in        -1.16
+rain      -1.16
+saw       -0.37
+film       0.00
+the        1.13
+loved      2.77
+enjoyed    3.01
+dtype: float64
+weight of rain: -1.16
+```
+
+The model gives *rain* a clearly negative weight: in this sample, reviews that mention rain are more often negative. (*in* gets exactly the same weight, because it always appears together with *rain*.) Changing the probabilities in `make_reviews` and fitting again is a direct way to see how much of a weight comes from the way the data were collected.
 
 **Explaining in your own words.** Say how each word is represented, how one word collects information from the others, and why the network also needs to know where each word sits in the sentence. A friend should be able to follow it without any formula.
 

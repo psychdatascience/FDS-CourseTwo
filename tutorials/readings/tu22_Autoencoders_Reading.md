@@ -1,8 +1,8 @@
-*Reading for Tutorial 22: Neural networks III, autoencoders. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 22: Neural networks III, autoencoders (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
 
 # Neural Networks III: Autoencoders, Compression and Hidden Variables
 
-In [Tutorial 22](../tu22_Autoencoders_PreClass.ipynb) you train a network whose only job is to **copy** its input: a damaged drawing goes in, and the same drawing should come out. The catch is that the information must squeeze through a narrow middle, a **bottleneck** of just two numbers. To copy well through such a small opening, the network has to discover what really matters about the pictures. This reading explains where that idea came from, how it connects to ideas psychologists have used for over a century, how it relates to principal component analysis, and how to prepare for the in-class exercise.
+In [Tutorial 22](../tu22_Autoencoders_PreClass.ipynb) you train a network whose only job is to **copy** its input: a damaged drawing goes in, and the same drawing should come out. The catch is that the information must squeeze through a narrow middle, a **bottleneck** of just two numbers. To copy well through such a small opening, the network has to discover what really matters about the pictures. This reading explains where that idea came from, how it connects to ideas psychologists have used for over a century, how it relates to principal component analysis, and how to prepare for the practice exercise.
 
 **How to use this reading.** It takes about 25 minutes to read, a bit longer if you run the examples. Every code example uses only NumPy and was run before it was printed here, so the output you see is the output you will get. Many examples use small made-up questionnaire data, because the ideas of this tutorial (hidden variables, compression, unusual responses) are ones psychologists meet every day. Nothing here is graded.
 
@@ -290,7 +290,7 @@ The angle code's error is about the size of the noise; PCA's is hundreds of time
 
 ## 7. Training faster: the Adam optimiser
 
-The tutorial trains its autoencoder with **Adam** (Kingma & Ba, 2015) rather than plain gradient descent. Adam makes two changes. **Momentum**, an idea going back to Boris Polyak in 1964, keeps a running average of recent gradients, so steps that keep pointing the same way build up speed and zig-zags cancel out. And Adam gives **every weight its own step size**, scaled by a running average of the size of that weight's recent gradients, so weights with tiny gradients still move. Adam is now the default optimiser of deep learning.
+The tutorial trains its autoencoder with **Adam** (Kingma & Ba, 2015), the optimiser introduced in Tutorial 17, rather than plain gradient descent. As a reminder, Adam makes two changes. **Momentum**, an idea going back to Boris Polyak in 1964, keeps a running average of recent gradients, so steps that keep pointing the same way build up speed and zig-zags cancel out. And Adam gives **every weight its own step size**, scaled by a running average of the size of that weight's recent gradients, so weights with tiny gradients still move. Adam is now the default optimiser of deep learning.
 
 **Example 8: a long, narrow valley.** The loss $L = 0.5\,(w_1^2 + 100\, w_2^2)$ is a valley 100 times more sharply curved in one direction than in the other, a common situation in real networks. Plain gradient descent must use a small step to avoid bouncing across the steep direction, and then crawls along the gentle one. Adam's per-weight step sizes fix this.
 
@@ -506,9 +506,9 @@ Most careless respondents are flagged (18 of 20), and only about 1% of ordinary 
 
 ## 14. The tools
 
-You build the encoder and decoder from NumPy matrix products, ReLUs and a sigmoid, and train them with backpropagation and Adam. In PyTorch (section 10 of the tutorial) the same hourglass is a small `nn.Module`, the loss is `nn.MSELoss`, and `torch.optim.Adam` replaces the hand-written Adam update. PCA, which the tutorial compares with the autoencoder, is available in scikit-learn (Tutorial 16) and can also be computed with NumPy's singular value decomposition, `np.linalg.svd`, as in the examples above.
+You build the encoder and decoder from NumPy matrix products, ReLUs and a sigmoid, and train them with backpropagation and Adam. In PyTorch (the optional section 10 of the tutorial) the same hourglass is a small `nn.Module`, the loss is `nn.BCEWithLogitsLoss` (the target is the input itself), and `torch.optim.Adam` replaces the hand-written Adam update. PCA, which the tutorial compares with the autoencoder, is available in scikit-learn (Tutorial 16) and can also be computed with NumPy's singular value decomposition, `np.linalg.svd`, as in the examples above.
 
-## Getting ready for the in-class exercise
+## Getting ready for the practice exercise
 
 **Adding noise and clipping.** To damage data on purpose, add random numbers from `rng.normal(0, spread, shape)`. Pixel values must stay between 0 and 1, and `np.clip(A, low, high)` sets everything below `low` to `low` and everything above `high` to `high`:
 
