@@ -1,0 +1,301 @@
+participant_id,age,smoker,income_bracket,education
+P001,36,0,25-50k,bachelor's
+P002,24,Yes,<25k,graduate
+P003,73,no,75-100k,some college
+P004,77,no,50-75k,graduate
+P005,71,no,>100k,bachelor's
+P006,36,no,25-50k,some college
+P007,49,N,50-75k,bachelor's
+P008,25,No,25-50k,bachelor's
+P009,57,N,75-100k,graduate
+P010,34,No,25-50k,bachelor's
+P011,36,No,25-50k,bachelor's
+P012,78,no,>100k,graduate
+P013,38,0,75-100k,bachelor's
+P014,46,Yes,75-100k,bachelor's
+P015,30,No,<25k,high school
+P016,49,no,50-75k,bachelor's
+P017,33,1,25-50k,bachelor's
+P018,65,No,50-75k,bachelor's
+P019,65,No,>100k,graduate
+P020,38,No,25-50k,graduate
+P021,25,N,25-50k,some college
+P022,52,no,75-100k,bachelor's
+P023,29,yes,25-50k,some college
+P024,37,0,25-50k,high school
+P025,19,No,<25k,graduate
+P026,32,no,25-50k,bachelor's
+P027,31,No,25-50k,high school
+P028,23,yes,25-50k,bachelor's
+P029,25,no,50-75k,graduate
+P030,51,Y,50-75k,bachelor's
+P031,61,No,75-100k,bachelor's
+P032,45,N,50-75k,graduate
+P033,41,1,25-50k,some college
+P034,30,0,<25k,bachelor's
+P035,47,N,50-75k,some college
+P036,42,yes,25-50k,bachelor's
+P037,78,no,75-100k,bachelor's
+P038,61,0,75-100k,some college
+P039,57,No,>100k,bachelor's
+P040,72,0,>100k,bachelor's
+P041,46,No,50-75k,some college
+P042,77,Y,>100k,graduate
+P043,45,no,75-100k,graduate
+P044,33,No,25-50k,bachelor's
+P045,77,no,75-100k,bachelor's
+P046,66,No,75-100k,bachelor's
+P047,20,Yes,25-50k,some college
+P048,24,yes,25-50k,bachelor's
+P049,46,yes,25-50k,graduate
+P050,72,No,>100k,some college
+P051,20,no,25-50k,some college
+P052,27,N,<25k,bachelor's
+P053,21,No,25-50k,bachelor's
+P054,70,N,>100k,graduate
+P055,55,yes,50-75k,bachelor's
+P056,42,1,<25k,bachelor's
+P057,54,no,50-75k,graduate
+P058,19,Yes,<25k,graduate
+P059,23,No,<25k,high school
+P060,33,0,50-75k,bachelor's
+P061,41,0,50-75k,bachelor's
+P062,62,no,75-100k,bachelor's
+P063,62,No,75-100k,some college
+P064,27,Y,50-75k,bachelor's
+P065,76,no,75-100k,high school
+P066,61,No,50-75k,bachelor's
+P067,27,0,<25k,graduate
+P068,73,no,50-75k,graduate
+P069,40,Y,75-100k,bachelor's
+P070,32,No,50-75k,graduate
+P071,32,no,50-75k,bachelor's
+P072,22,N,<25k,some college
+P073,42,Y,75-100k,graduate
+P074,22,0,25-50k,bachelor's
+P075,36,no,<25k,some college
+P076,68,no,75-100k,graduate
+P077,NA,N,75-100k,graduate
+P078,30,no,<25k,bachelor's
+P079,39,No,50-75k,graduate
+P080,60,Yes,75-100k,graduate
+P081,40,0,50-75k,some college
+P082,43,N,25-50k,graduate
+P083,54,no,75-100k,graduate
+P084,23,No,<25k,graduate
+P085,76,No,>100k,some college
+P086,60,No,50-75k,bachelor's
+P087,23,0,50-75k,some college
+P088,28,no,<25k,graduate
+P089,62,no,75-100k,bachelor's
+P090,27,no,<25k,some college
+P091,49,No,50-75k,bachelor's
+P092,41,No,<25k,some college
+P093,65,No,75-100k,some college
+P094,75,no,75-100k,some college
+P095,44,No,50-75k,bachelor's
+P096,32,Yes,25-50k,bachelor's
+P097,24,yes,<25k,some college
+P098,45,0,<25k,high school
+P099,49,0,25-50k,some college
+P100,37,Y,50-75k,graduate
+P101,58,N,50-75k,some college
+P102,63,1,75-100k,graduate
+P103,78,no,>100k,some college
+P104,72,no,50-75k,some college
+P105,38,Y,75-100k,graduate
+P106,55,Yes,50-75k,graduate
+P107,24,N,25-50k,bachelor's
+P108,35,no,25-50k,high school
+P109,21,no,50-75k,bachelor's
+P110,25,no,25-50k,bachelor's
+P111,26,N,<25k,bachelor's
+P112,77,no,>100k,bachelor's
+P113,64,N,75-100k,bachelor's
+P114,42,No,50-75k,some college
+P115,62,No,75-100k,graduate
+P116,43,No,75-100k,graduate
+P117,62,N,50-75k,bachelor's
+P118,60,Y,75-100k,graduate
+P119,79,no,>100k,bachelor's
+P120,34,No,75-100k,bachelor's
+P121,63,N,50-75k,bachelor's
+P122,51,Y,<25k,high school
+P123,70,Yes,75-100k,bachelor's
+P124,18,no,75-100k,bachelor's
+P125,27,0,<25k,some college
+P126,57,No,25-50k,bachelor's
+P127,47,No,50-75k,graduate
+P128,72,0,50-75k,graduate
+P129,59,no,50-75k,high school
+P130,39,N,50-75k,graduate
+P131,56,yes,50-75k,bachelor's
+P132,50,No,50-75k,bachelor's
+P133,53,N,50-75k,bachelor's
+P134,50,no,25-50k,bachelor's
+P135,26,N,<25k,bachelor's
+P136,40,Yes,50-75k,bachelor's
+P137,50,No,75-100k,some college
+P138,46,No,75-100k,graduate
+P139,52,no,75-100k,bachelor's
+P140,49,No,25-50k,some college
+P141,24,no,<25k,high school
+P142,20,No,<25k,bachelor's
+P143,54,1,>100k,graduate
+P144,65,no,25-50k,bachelor's
+P145,22,0,25-50k,some college
+P146,63,Yes,>100k,bachelor's
+P147,38,Yes,25-50k,bachelor's
+P148,53,No,50-75k,some college
+P149,74,No,>100k,bachelor's
+P150,78,Yes,50-75k,bachelor's
+P151,38,No,50-75k,graduate
+P152,39,N,25-50k,some college
+P153,40,no,25-50k,bachelor's
+P154,43,Yes,25-50k,some college
+P155,38,yes,25-50k,graduate
+P156,27,No,<25k,some college
+P157,57,No,50-75k,bachelor's
+P158,57,0,25-50k,graduate
+P159,62,no,50-75k,graduate
+P160,30,no,<25k,some college
+P161,18,No,<25k,bachelor's
+P162,34,Y,25-50k,bachelor's
+P163,39,N,50-75k,graduate
+P164,18,no,<25k,bachelor's
+P165,61,No,25-50k,bachelor's
+P166,65,Yes,75-100k,bachelor's
+P167,35,No,<25k,some college
+P168,65,0,50-75k,bachelor's
+P169,80,no,75-100k,some college
+P170,68,N,50-75k,bachelor's
+P171,21,no,<25k,some college
+P172,80,Yes,>100k,graduate
+P173,62,no,75-100k,graduate
+P174,45,Yes,50-75k,bachelor's
+P175,39,No,50-75k,graduate
+P176,29,no,25-50k,bachelor's
+P177,60,N,25-50k,bachelor's
+P178,19,No,25-50k,graduate
+P179,75,0,75-100k,graduate
+P180,58,No,25-50k,bachelor's
+P181,32,No,50-75k,graduate
+P182,62,no,75-100k,graduate
+P183,65,Yes,50-75k,bachelor's
+P184,69,0,50-75k,bachelor's
+P185,59,no,50-75k,some college
+P186,35,0,25-50k,high school
+P187,77,no,>100k,bachelor's
+P188,38,no,75-100k,graduate
+P189,54,yes,25-50k,some college
+P190,80,N,>100k,bachelor's
+P191,58,Y,50-75k,graduate
+P192,72,No,50-75k,high school
+P193,34,no,25-50k,high school
+P194,21,no,25-50k,bachelor's
+P195,64,N,25-50k,graduate
+P196,78,No,75-100k,bachelor's
+P197,66,N,>100k,bachelor's
+P198,51,No,50-75k,some college
+P199,33,No,50-75k,some college
+P200,20,0,<25k,some college
+P201,63,no,25-50k,graduate
+P202,26,Yes,25-50k,bachelor's
+P203,66,N,50-75k,bachelor's
+P204,28,No,25-50k,bachelor's
+P205,50,no,25-50k,bachelor's
+P206,24,No,<25k,graduate
+P207,,no,25-50k,graduate
+P208,69,No,>100k,graduate
+P209,37,Y,25-50k,bachelor's
+P210,58,N,75-100k,graduate
+P211,67,1,75-100k,graduate
+P212,40,no,75-100k,bachelor's
+P213,44,Y,<25k,some college
+P214,71,no,75-100k,some college
+P215,40,No,25-50k,high school
+P216,24,yes,<25k,bachelor's
+P217,44,Yes,50-75k,bachelor's
+P218,38,No,25-50k,bachelor's
+P219,45,No,25-50k,some college
+P220,48,N,75-100k,some college
+P221,79,Yes,>100k,graduate
+P222,60,no,75-100k,graduate
+P223,48,N,50-75k,some college
+P224,63,0,75-100k,bachelor's
+P225,22,no,25-50k,bachelor's
+P226,21,0,25-50k,some college
+P227,37,N,25-50k,some college
+P228,49,No,50-75k,graduate
+P229,55,Y,>100k,bachelor's
+P230,32,N,<25k,graduate
+P231,79,No,>100k,bachelor's
+P232,24,yes,<25k,some college
+P233,75,0,75-100k,graduate
+P234,52,0,<25k,high school
+P235,45,N,25-50k,bachelor's
+P236,45,Yes,50-75k,bachelor's
+P237,65,yes,50-75k,some college
+P238,33,N,25-50k,bachelor's
+P239,43,yes,50-75k,graduate
+P240,57,1,75-100k,graduate
+P241,55,N,<25k,graduate
+P242,51,No,75-100k,some college
+P243,62,Yes,75-100k,graduate
+P244,26,N,<25k,some college
+P245,19,no,<25k,some college
+P246,61,0,75-100k,some college
+P247,59,0,50-75k,graduate
+P248,34,no,25-50k,high school
+P249,220,0,25-50k,bachelor's
+P250,77,0,>100k,graduate
+P251,25,No,25-50k,graduate
+P252,20,No,<25k,some college
+P253,,0,50-75k,graduate
+P254,80,No,50-75k,bachelor's
+P255,21,no,25-50k,bachelor's
+P256,21,no,25-50k,bachelor's
+P257,48,no,>100k,graduate
+P258,30,no,<25k,some college
+P259,63,no,75-100k,bachelor's
+P260,55,Y,75-100k,bachelor's
+P261,43,N,75-100k,graduate
+P262,68,yes,75-100k,graduate
+P263,60,Yes,>100k,graduate
+P264,51,no,25-50k,some college
+P265,60,No,>100k,graduate
+P266,57,0,75-100k,some college
+P267,70,0,>100k,graduate
+P268,45,0,50-75k,graduate
+P269,32,No,<25k,high school
+P270,54,N,75-100k,bachelor's
+P271,47,N,50-75k,graduate
+P272,68,0,>100k,graduate
+P273,58,No,50-75k,high school
+P274,44,0,25-50k,bachelor's
+P275,49,no,50-75k,bachelor's
+P276,61,no,75-100k,some college
+P277,41,No,50-75k,some college
+P278,79,1,75-100k,graduate
+P279,19,No,25-50k,high school
+P280,42,no,25-50k,some college
+P281,35,no,25-50k,some college
+P282,43,0,25-50k,some college
+P283,27,no,<25k,some college
+P284,41,no,25-50k,bachelor's
+P285,27,yes,25-50k,bachelor's
+P286,27,no,25-50k,high school
+P287,23,yes,25-50k,some college
+P288,37,No,75-100k,bachelor's
+P289,56,no,75-100k,graduate
+P290,55,no,75-100k,high school
+P291,24,no,50-75k,bachelor's
+P292,49,N,75-100k,bachelor's
+P293,52,No,25-50k,bachelor's
+P294,80,0,>100k,graduate
+P295,66,No,50-75k,graduate
+P296,59,N,>100k,graduate
+P297,45,No,25-50k,some college
+P298,79,No,25-50k,bachelor's
+P299,69,no,>100k,graduate
+P300,63,no,>100k,bachelor's

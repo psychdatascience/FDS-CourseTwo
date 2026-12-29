@@ -1,0 +1,251 @@
+student_id,age,living,introversion
+P001,19,apartment,28
+P002,18,dorm,26
+P003,19,dorm,18
+P004,19,with family,32
+P005,17,dorm,28
+P006,19,dorm,32
+P007,19,with family,20
+P008,18,dorm,33
+P009,18,with family,35
+P010,18,apartment,30
+P011,18,dorm,25
+P012,19,apartment,41
+P013,18,dorm,34
+P014,18,dorm,36
+P015,20,dorm,30
+P016,19,dorm,36
+P017,18,dorm,21
+P018,19,with family,24
+P019,20,apartment,27
+P020,20,dorm,22
+P021,18,dorm,34
+P022,18,apartment,29
+P023,19,dorm,38
+P024,18,apartment,30
+P025,18,apartment,32
+P026,18,with family,29
+P027,18,apartment,30
+P028,18,dorm,35
+P029,19,dorm,29
+P030,18,with family,21
+P031,19,apartment,39
+P032,18,dorm,26
+P033,18,with family,18
+P034,19,dorm,39
+P035,18,dorm,27
+P036,18,with family,32
+P037,18,apartment,28
+P038,19,with family,23
+P039,18,dorm,31
+P040,18,with family,25
+P041,19,dorm,41
+P042,18,with family,36
+P043,19,dorm,37
+P044,18,dorm,29
+P045,19,dorm,40
+P046,18,dorm,22
+P047,19,with family,36
+P048,19,dorm,30
+P049,18,dorm,24
+P050,20,dorm,26
+P051,19,apartment,21
+P052,19,dorm,30
+P053,19,with family,22
+P054,19,dorm,25
+P055,19,apartment,35
+P056,19,apartment,30
+P057,19,dorm,38
+P058,18,dorm,26
+P059,19,apartment,29
+P060,18,with family,40
+P061,19,dorm,29
+P062,21,with family,28
+P063,18,apartment,21
+P064,20,dorm,34
+P065,19,dorm,25
+P066,19,dorm,14
+P067,21,dorm,38
+P068,18,with family,31
+P069,18,apartment,19
+P070,18,with family,33
+P071,18,with family,38
+P072,20,dorm,34
+P073,18,dorm,40
+P074,18,dorm,41
+P075,19,dorm,35
+P076,18,with family,36
+P077,19,dorm,33
+P078,18,dorm,37
+P079,18,with family,37
+P080,18,with family,27
+P081,18,dorm,32
+P082,20,dorm,28
+P083,19,dorm,38
+P084,18,with family,38
+P085,18,dorm,27
+P086,18,apartment,31
+P087,19,dorm,25
+P088,18,dorm,27
+P089,18,dorm,36
+P090,18,dorm,26
+P091,18,dorm,40
+P092,19,dorm,36
+P093,18,dorm,35
+P094,18,dorm,24
+P095,18,dorm,42
+P096,19,dorm,21
+P097,18,with family,13
+P098,18,dorm,26
+P099,19,apartment,32
+P100,19,dorm,37
+P101,20,dorm,34
+P102,18,dorm,23
+P103,19,with family,27
+P104,19,apartment,23
+P105,18,dorm,15
+P106,18,dorm,34
+P107,17,apartment,30
+P108,18,dorm,41
+P109,18,dorm,28
+P110,18,with family,34
+P111,19,dorm,27
+P112,18,dorm,31
+P113,19,with family,25
+P114,18,dorm,32
+P115,18,apartment,25
+P116,18,apartment,43
+P117,18,dorm,36
+P118,18,dorm,20
+P119,19,dorm,46
+P120,18,apartment,29
+P121,18,apartment,22
+P122,19,with family,26
+P123,19,dorm,28
+P124,18,with family,35
+P125,19,with family,15
+P126,20,apartment,33
+P127,18,apartment,21
+P128,18,apartment,20
+P129,19,dorm,31
+P130,18,dorm,21
+P131,18,dorm,27
+P132,20,dorm,39
+P133,19,dorm,32
+P134,19,with family,29
+P135,19,with family,36
+P136,19,dorm,34
+P137,18,with family,31
+P138,18,apartment,35
+P139,18,dorm,27
+P140,18,dorm,43
+P141,18,dorm,35
+P142,21,dorm,38
+P143,18,with family,21
+P144,20,dorm,22
+P145,20,dorm,21
+P146,19,with family,43
+P147,18,apartment,42
+P148,21,dorm,38
+P149,19,dorm,32
+P150,18,with family,32
+P151,18,dorm,37
+P152,19,apartment,26
+P153,18,with family,36
+P154,18,dorm,37
+P155,18,dorm,41
+P156,18,with family,34
+P157,18,dorm,31
+P158,19,dorm,36
+P159,18,dorm,25
+P160,19,dorm,26
+P161,20,dorm,40
+P162,19,dorm,36
+P163,19,apartment,38
+P164,17,dorm,32
+P165,21,apartment,32
+P166,18,dorm,38
+P167,18,dorm,32
+P168,18,dorm,36
+P169,19,dorm,24
+P170,18,dorm,32
+P171,19,with family,45
+P172,18,dorm,31
+P173,18,with family,31
+P174,19,dorm,23
+P175,18,with family,31
+P176,18,apartment,22
+P177,20,with family,35
+P178,21,dorm,33
+P179,18,dorm,39
+P180,18,dorm,23
+P181,18,dorm,38
+P182,18,apartment,29
+P183,19,dorm,32
+P184,18,dorm,38
+P185,18,dorm,24
+P186,20,dorm,28
+P187,18,apartment,26
+P188,21,with family,24
+P189,19,apartment,27
+P190,18,dorm,22
+P191,20,dorm,27
+P192,18,apartment,25
+P193,18,dorm,37
+P194,19,dorm,27
+P195,19,apartment,32
+P196,18,with family,28
+P197,18,with family,34
+P198,20,dorm,29
+P199,18,apartment,36
+P200,19,with family,34
+P201,19,dorm,24
+P202,20,dorm,32
+P203,19,dorm,30
+P204,19,apartment,27
+P205,18,apartment,26
+P206,18,dorm,30
+P207,19,apartment,35
+P208,18,dorm,32
+P209,18,apartment,29
+P210,19,dorm,26
+P211,18,dorm,23
+P212,21,dorm,31
+P213,18,with family,31
+P214,19,apartment,31
+P215,18,dorm,32
+P216,20,apartment,35
+P217,19,dorm,28
+P218,19,apartment,40
+P219,19,apartment,29
+P220,18,dorm,32
+P221,18,apartment,24
+P222,19,dorm,34
+P223,19,apartment,36
+P224,19,apartment,30
+P225,18,dorm,32
+P226,18,dorm,42
+P227,18,with family,36
+P228,19,apartment,23
+P229,18,dorm,30
+P230,18,dorm,25
+P231,18,apartment,27
+P232,18,dorm,29
+P233,19,apartment,32
+P234,17,apartment,29
+P235,18,dorm,28
+P236,17,apartment,31
+P237,18,dorm,30
+P238,18,dorm,37
+P239,18,with family,16
+P240,18,with family,34
+P241,18,dorm,27
+P242,20,with family,10
+P243,19,dorm,27
+P244,18,dorm,20
+P245,18,dorm,36
+P246,18,dorm,36
+P247,18,apartment,27
+P248,18,dorm,23
+P249,19,dorm,29
+P250,17,dorm,33
