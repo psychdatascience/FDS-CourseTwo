@@ -2,7 +2,7 @@
 
 # Neural Networks VI: Reinforcement Learning, from Puzzle Boxes to Dopamine
 
-There is a third way to learn, besides learning with a teacher (supervised) and finding structure without one (unsupervised): learning from **rewards**. Nobody tells the learner the right answer; it tries things and finds out what works. In [Tutorial 21](../tu21_ReinforcementLearning_PreClass.ipynb) you build agents that learn this way: a gambler choosing between two slot machines, a rat finding food in a maze, and a model of the dopamine neurons in your own brain.
+There is a third way to learn, besides learning with a teacher (supervised) and finding structure without one (unsupervised): learning from **rewards**. Nobody tells the learner the right answer; it tries things and finds out what works. In [Tutorial 21](../tu21_ReinforcementLearning_PreClass.ipynb) you build agents that learn this way (a gambler choosing between two slot machines, a rat finding food in a maze, and a model of the dopamine neurons in your own brain) and then turn the gambler's learning rule around, fitting it to choices to measure how a (simulated) participant learns.
 
 Reinforcement learning is the clearest example of an idea that psychology gave to AI and that AI then gave back to psychology and neuroscience. This reading tells that story in more detail than the tutorial can, explains the main quantities (states, actions, rewards, values, discounting and the prediction error) slowly, and connects them to conditioning, dopamine, decision making and the difference between habits and goals. It also gives many small NumPy examples; every one was run, and its printed output is shown under it. The last section, *Getting ready for the in-class exercise*, is the most practical. The reading takes about 25 minutes, and its sections can be read separately.
 
@@ -45,7 +45,7 @@ trial 10: error 0.134, expectation now 0.893
 trial 15: error 0.044, expectation now 0.965
 ```
 
-The expectation rises quickly at first and then more and more slowly, because each step is proportional to the remaining error. This **negatively accelerated** learning curve is what conditioning experiments typically show. After $n$ trials the remaining error is $(1 - \alpha)^n$, here $0.8^{15} \approx 0.035$, which is the same exponential fading you met in the leaky memory of Tutorial 23.
+The expectation rises quickly at first and then more and more slowly, because each step is proportional to the remaining error. This **negatively accelerated** learning curve is what conditioning experiments typically show. After $n$ trials the remaining error is $(1 - \alpha)^n$, here $0.8^{15} \approx 0.035$, the same exponential fading that reappears in the leaky memory of recurrent networks (the optional Tutorial 23).
 
 The key insight of Rescorla and Wagner is that learning is driven by **surprise**, not by mere pairing. When several cues are present, they **share** one prediction error: their predictions add up, and all of them are corrected by the same error. A striking consequence is **blocking**, discovered by **Leon Kamin** (1969). If a light already predicts food perfectly, then adding a tone alongside the light teaches the animal almost nothing about the tone, even though the tone is paired with food many times:
 
@@ -270,7 +270,7 @@ The tutorial's bandit agent explores in a different way, with a **softmax** whos
 
 In the late 1980s and 1990s **Wolfram Schultz** and colleagues in Switzerland recorded **dopamine neurons** in the midbrain of monkeys. Early in training the neurons fired a burst when juice arrived unexpectedly. After the monkeys learned that a light predicted the juice, the neurons fired at the **light** and no longer at the juice. When the expected juice was withheld, their activity **dipped** below baseline at the moment the juice should have come.
 
-This is exactly the pattern of a TD prediction error: positive for an unexpected reward, transferred backwards to the earliest reliable predictor, and negative when a predicted reward fails to appear. **Read Montague, Peter Dayan and Terrence Sejnowski** (1996) proposed a TD model of the dopamine system, and in 1997 Schultz, Dayan and Montague set out the connection in *Science*, in *A neural substrate of prediction and reward*. It is one of the most celebrated meetings of AI, psychology and neuroscience, and section 4 of the tutorial reproduces it.
+This is exactly the pattern of a TD prediction error: positive for an unexpected reward, transferred backwards to the earliest reliable predictor, and negative when a predicted reward fails to appear. **Read Montague, Peter Dayan and Terrence Sejnowski** (1996) proposed a TD model of the dopamine system, and in 1997 Schultz, Dayan and Montague set out the connection in *Science*, in *A neural substrate of prediction and reward*. It is one of the most celebrated meetings of AI, psychology and neuroscience, and section 5 of the tutorial reproduces it.
 
 The match goes beyond those three observations. **Christopher Fiorillo, Philippe Tobler and Wolfram Schultz** (2003) trained monkeys with cues that predicted juice with different probabilities. A prediction-error model makes clear predictions: after learning, a cue's value is the probability $p$ of juice, so the response to the cue should grow with $p$, the response to juice when it comes should be $1 - p$, and the dip when it does not come should be $-p$:
 
@@ -347,6 +347,30 @@ best-fitting alpha: 0.3
 
 The best-fitting learning rate is 0.3, the value used to simulate the choices. With real participants the fit is noisier, and researchers must check that their parameters can be recovered like this before interpreting them, but this is how statements such as "patients learned more from losses than from gains" are made.
 
+A grid works for one parameter, but the temperature is usually unknown too, and a grid over several parameters quickly becomes enormous. In practice an optimizer searches for the best values. Continuing the example above, `scipy.optimize.minimize` fits the learning rate and the inverse temperature $\beta = 1/\text{temperature}$ together, by minimising the **negative** log-likelihood:
+
+```python
+from scipy.optimize import minimize
+
+def neg_log_likelihood(params, choices, rewards):
+    alpha, beta = params                       # beta = 1 / temperature
+    return -log_likelihood(alpha, choices, rewards, temperature=1 / beta)
+
+res = minimize(neg_log_likelihood, x0=(0.5, 2.0), args=(choices, rewards),
+               method='L-BFGS-B', bounds=[(0.01, 1.0), (0.1, 30.0)])
+print(f'fitted alpha = {res.x[0]:.3f}, beta = {res.x[1]:.2f}  (true: 0.3 and 5)')
+print(f'negative log-likelihood {res.fun:.2f}, coin flipping {len(choices) * np.log(2):.2f}')
+```
+
+Output:
+
+```text
+fitted alpha = 0.299, beta = 4.77  (true: 0.3 and 5)
+negative log-likelihood 99.59, coin flipping 207.94
+```
+
+Both parameters land close to the values used in the simulation, and the fitted model makes the 300 choices far more probable than coin flipping would. Section 3 of the tutorial runs this whole workflow, including parameter recovery and a comparison of two groups of simulated participants.
+
 ## 7. Habits and goals
 
 Suppose a rat has learned to press a lever for food. Then, away from the lever, the food is made unpleasant (for example by pairing it with mild nausea). Will the rat still press? **Christopher Adams and Anthony Dickinson** (1981) used this **outcome devaluation** procedure and found that rats pressed less: their pressing was **goal-directed**, guided by the current value of the outcome. Later work by Adams (1982) and by Dickinson showed that this depends on training: after extensive training, rats kept pressing for the devalued food. The action had become a **habit**, triggered by the situation regardless of the outcome's current value.
@@ -389,7 +413,7 @@ A Q-table needs one entry for each state and action, which is impossible for a g
 - **TD-Gammon.** In the early 1990s **Gerald Tesauro** at IBM trained a neural network with TD learning to play backgammon by playing against itself. It reached the level of the best human players and even changed how experts played some opening moves.
 - **DQN.** In 2015 a team at DeepMind led by **Volodymyr Mnih** published a **deep Q-network** that learned to play 49 Atari video games from the screen pixels and the score alone, reaching human-level play on many of them, with one network design and one set of settings for all games. Two tricks made it stable: **experience replay** (storing past steps and learning from random samples of them, loosely compared with the replay of experiences in the hippocampus during rest) and a slowly updated copy of the network for computing targets.
 - **AlphaGo.** In March 2016 **AlphaGo** (David Silver and colleagues) defeated **Lee Sedol**, one of the world's strongest Go players, by four games to one. It combined networks trained on human games and then by self-play with a search through possible future moves. Its successor, AlphaGo Zero (2017), learned from self-play alone, without human games.
-- **Language models.** **Reinforcement learning from human feedback** is one of the steps used to turn a next-word predictor (Tutorial 19) into a helpful assistant: people rate the model's answers, a network learns to predict their ratings, and the language model is trained to produce answers with high predicted ratings.
+- **Language models.** **Reinforcement learning from human feedback** is one of the steps used to turn a next-word predictor (Tutorial 19) into the kind of assistant you call through an API in Tutorial 20: people rate the model's answers, a network learns to predict their ratings, and the language model is trained to produce answers with high predicted ratings.
 
 Sutton and Barto wrote the textbook that defined the field, *Reinforcement Learning: An Introduction*, and received the 2024 ACM Turing Award, often called the Nobel Prize of computing, for their foundational work on reinforcement learning.
 
@@ -402,133 +426,150 @@ Sutton and Barto wrote the textbook that defined the field, *Reinforcement Learn
 
 ## 10. The tools
 
-The tutorial's agents are written in NumPy: a few lines for the bandit, a Q-table of shape `(rows, columns, moves)` for the maze, and a TD rule for the dopamine model. `rng.choice(2, p=probs)` picks an option with given probabilities, and `rng.random() < p` is a win with probability `p`. In section 7 of the tutorial you replace the Q-table with a small **PyTorch** network, the same idea as a deep Q-network, and let autograd compute the gradients of the squared TD error.
+The tutorial's agents are written in NumPy: a few lines for the bandit, a Q-table of shape `(rows, columns, moves)` for the maze, and a TD rule for the dopamine model. `rng.choice(2, p=probs)` picks an option with given probabilities, and `rng.random() < p` is a win with probability `p`. To fit a model to choices, the tutorial writes the negative log-likelihood as a Python function and hands it to `scipy.optimize.minimize`, which searches for the parameters that make it smallest; pandas `groupby` then fits every participant of a data set in turn. In the optional section 8 of the tutorial you replace the Q-table with a small **PyTorch** network, the same idea as a deep Q-network, and let autograd compute the gradients of the squared TD error.
 
 ## 11. Getting ready for the in-class exercise
 
-The exercise changes one thing at a time about an agent or its world and asks you to follow its learning by hand. Here are the techniques it uses, shown on **different** examples. None of these are the exercise's answers.
+The exercise runs the model-fitting workflow of the tutorial on new data: scoring choices by hand, fitting a participant, checking parameter recovery, and summarising choices without a model. Here are the techniques it uses, shown on **different** examples (other numbers, and often a simpler model: a biased coin). None of these are the exercise's answers.
 
-**The update rule by hand.** For each trial, compute the prediction error $\delta = r - V$ of the option that was **chosen**, then $V \leftarrow V + \alpha\,\delta$. Options that were not chosen are not updated on that trial. Here is a single option, with $\alpha = 0.25$ and a value starting at 0:
-
-```python
-alpha, V = 0.25, 0.0
-for r in [1, 1, 0]:
-    delta = r - V
-    V = V + alpha * delta
-    print(f'reward {r}: error {delta:+.3f}, new value {V:.3f}')
-```
-
-Output:
-
-```text
-reward 1: error +1.000, new value 0.250
-reward 1: error +0.750, new value 0.438
-reward 0: error -0.438, new value 0.328
-```
-
-Writing the error and the new value on separate lines, as here, makes each step easy to check with a calculator. Keep track of **both** options' values after every trial, even the one that did not change.
-
-**From values to choice probabilities.** With two options, the softmax reduces to the logistic function of the **difference** in values, divided by the temperature: $P(A) = 1 / (1 + e^{-(V_A - V_B)/T})$. Here with values 0.6 and 0.4, computed both ways:
+**Scoring choices by hand.** For each trial, use the values **before** the choice to compute the probability of the option that was actually chosen, $1/(1 + e^{-\beta (Q_{\text{chosen}} - Q_{\text{other}})})$; then update only the chosen value with the reward. The negative log-likelihood is minus the sum of the logs of these probabilities. Here with two trials, $\alpha = 0.25$ and $\beta = 2$:
 
 ```python
 import numpy as np
 
-def softmax(V, temperature):
-    e = np.exp((V - V.max()) / temperature)
-    return e / e.sum()
-
-VA, VB = 0.6, 0.4
-for T in [0.05, 0.2, 1.0, 5.0]:
-    by_formula = 1 / (1 + np.exp(-(VA - VB) / T))
-    by_softmax = softmax(np.array([VA, VB]), T)[0]
-    print(f'temperature {T:4}: P(A) = {by_formula:.3f} (formula), {by_softmax:.3f} (softmax)')
+alpha, beta = 0.25, 2
+Q = np.array([0.5, 0.5])                     # values of options 0 and 1
+probs = []
+for c, r in [(0, 0), (1, 1)]:                # (choice, reward) on two trials
+    p = 1 / (1 + np.exp(-beta * (Q[c] - Q[1 - c])))
+    probs.append(p)
+    print(f'values before {Q}, chose option {c}: probability {p:.4f}')
+    Q[c] += alpha * (r - Q[c])
+print('negative log-likelihood:', round(-np.sum(np.log(probs)), 4))
 ```
 
 Output:
 
 ```text
-temperature 0.05: P(A) = 0.982 (formula), 0.982 (softmax)
-temperature  0.2: P(A) = 0.731 (formula), 0.731 (softmax)
-temperature  1.0: P(A) = 0.550 (formula), 0.550 (softmax)
-temperature  5.0: P(A) = 0.510 (formula), 0.510 (softmax)
+values before [0.5 0.5], chose option 0: probability 0.5000
+values before [0.375 0.5  ], chose option 1: probability 0.5622
+negative log-likelihood: 1.2691
 ```
 
-A low temperature makes choices nearly deterministic, a high one nearly random. Use the values the agent had **before** the choice, because the probability is computed before the outcome is known.
+On the first trial both values are equal, so the probability is exactly 0.5. Writing the values before each trial next to the probability makes each step easy to check with a calculator, and a function that loops over trials should give the same total.
 
-**Epsilon-greedy.** With probability $\varepsilon$ the agent picks a random action from **all** actions, which can include the best one by chance; otherwise it picks the best action. A quick simulation, here with three actions and $\varepsilon = 0.3$, shows how often it ends up on its best action. Before running it, try to predict the number by reasoning about both ways the best action can be chosen:
+**Maximum likelihood with `minimize`.** The same recipe works for any model that gives a probability to each observation. For a biased coin with probability $p$ of heads, the probability of a flip is $p$ for heads and $1 - p$ for tails. `minimize` needs a function whose **first argument holds the parameters**, a starting guess, the data in `args`, and, with `method='L-BFGS-B'`, the allowed range of each parameter in `bounds`. Starting from more than one guess and keeping the best result protects against a search that stops early:
+
+```python
+import numpy as np
+from scipy.optimize import minimize
+
+rng = np.random.default_rng(5)
+flips = (rng.random(80) < 0.65).astype(int)        # 80 flips of a coin that lands heads (1) 65% of the time
+
+def coin_nll(params, flips):
+    p = params[0]
+    return -np.sum(flips * np.log(p) + (1 - flips) * np.log(1 - p))
+
+best = None
+for x0 in [(0.2,), (0.8,)]:                         # two starting guesses; keep the better result
+    res = minimize(coin_nll, x0, args=(flips,), method='L-BFGS-B', bounds=[(0.01, 0.99)])
+    print(f'start {x0[0]}: p = {res.x[0]:.3f}, NLL = {res.fun:.3f}, success: {res.success}')
+    if best is None or res.fun < best.fun:
+        best = res
+print('proportion of heads:', flips.mean())
+```
+
+Output:
+
+```text
+start 0.2: p = 0.588, NLL = 54.220, success: True
+start 0.8: p = 0.587, NLL = 54.220, success: True
+proportion of heads: 0.5875
+```
+
+Both starts reach the same answer, and for a coin the maximum-likelihood estimate is simply the proportion of heads, a useful check that the machinery works. For a learning model there is no such shortcut, which is why the optimizer is needed. Before fitting, it also helps to compute a reference NLL, such as that of pure guessing.
+
+**Parameter recovery, and how much data it needs.** To learn whether a fit can be trusted, simulate data with **known** parameters, fit them, and compare fitted with true values, for example with a correlation and the median absolute error. Here with the coin, for 15 coins of known bias and two amounts of data:
 
 ```python
 import numpy as np
 
-rng = np.random.default_rng(0)
-epsilon, n_actions, best = 0.3, 3, 0
-explore = rng.random(100_000) < epsilon                     # True when the agent explores
-random_action = rng.integers(n_actions, size=100_000)
-choices = np.where(explore, random_action, best)
-print('fraction of best-action choices:', np.mean(choices == best).round(3))
+rng = np.random.default_rng(7)
+true_p = rng.uniform(0.2, 0.8, 15)                 # 15 coins with known biases
+for n in [5, 500]:
+    estimated = np.array([(np.random.default_rng(100 + k).random(n) < true_p[k]).mean() for k in range(15)])
+    r = np.corrcoef(true_p, estimated)[0, 1]
+    print(f'{n:3d} flips per coin: r = {r:.2f}, median |error| = {np.median(np.abs(estimated - true_p)):.3f}')
 ```
 
 Output:
 
 ```text
-fraction of best-action choices: 0.8
+  5 flips per coin: r = 0.50, median |error| = 0.175
+500 flips per coin: r = 0.99, median |error| = 0.012
 ```
 
-To compare epsilon-greedy with a softmax, compare the chance of **not** choosing the best option under each.
+The more observations, the closer the estimates come to the truth. Before you run such a study, predict how much the amount of data should matter, and which parameter of a model is likely to need more of it. When you plot fitted against true values, add the diagonal ($y = x$) as a dashed line: points on it are perfectly recovered.
 
-**Averaging over runs.** One learner's choices are noisy, because rewards are random. To see the typical behaviour, run the same learner with many seeds, collect the results in a list, turn it into an array of shape `(runs, trials)` and average down the runs with `.mean(axis=0)`:
+**The previous trial, per person, with `groupby` and `shift`.** Many summaries of behaviour compare each trial with the one before. `df.groupby('person')['column'].shift()` moves a column down by one row **within each person**, so a person's first row gets `NaN` and nothing leaks from one person to the next. Here with a made-up log of which key two people pressed and whether it was correct:
+
+```python
+import pandas as pd
+
+log = pd.DataFrame({'person':   ['p1', 'p1', 'p1', 'p1', 'p2', 'p2', 'p2', 'p2'],
+                    'key':      ['left', 'left', 'right', 'right', 'right', 'left', 'left', 'right'],
+                    'correct':  [1, 0, 1, 1, 0, 1, 1, 0]})
+log['previous_key'] = log.groupby('person')['key'].shift()
+log['previous_correct'] = log.groupby('person')['correct'].shift()
+log['repeat'] = log['key'] == log['previous_key']
+print(log)
+first_dropped = log.dropna(subset=['previous_key'])
+print(first_dropped.groupby(['person', 'previous_correct'])['repeat'].mean().unstack())
+```
+
+Output:
+
+```text
+  person    key  correct previous_key  previous_correct  repeat
+0     p1   left        1          NaN               NaN   False
+1     p1   left        0         left               1.0    True
+2     p1  right        1         left               0.0   False
+3     p1  right        1        right               1.0    True
+4     p2  right        0          NaN               NaN   False
+5     p2   left        1        right               0.0   False
+6     p2   left        1         left               1.0    True
+7     p2  right        0         left               1.0   False
+previous_correct  0.0  1.0
+person                    
+p1                0.0  1.0
+p2                0.0  0.5
+```
+
+`dropna` removes each person's first trial, and `groupby` on two columns followed by `.unstack()` turns the second grouping column into columns of a table: here the proportion of repeated keys after an incorrect (0.0) and after a correct (1.0) response. To attach each person's group to such a table, `df.groupby('person')['group'].first()` gives one value per person, aligned on the same index.
+
+**Comparing models with AIC.** A model with an extra parameter always fits at least as well, so comparing raw NLLs always favours the bigger model. The **Akaike information criterion**, $\text{AIC} = 2k + 2\,\text{NLL}$ with $k$ free parameters, adds a penalty. The model with the lower AIC is preferred. A fair coin (no free parameter) against a fitted coin (one parameter), on the flips above:
 
 ```python
 import numpy as np
 
-runs = []
-for seed in range(50):
-    rng = np.random.default_rng(seed)
-    runs.append(np.cumsum(rng.random(10) < 0.7))     # wins so far, on each of 10 trials
-runs = np.array(runs)
-print(runs.shape)
-print('one run       :', runs[0])
-print('average of 50 :', runs.mean(axis=0).round(2))
+rng = np.random.default_rng(5)
+flips = (rng.random(80) < 0.65).astype(int)
+p_hat = flips.mean()
+nll_fair = -np.sum(flips * np.log(0.5) + (1 - flips) * np.log(0.5))          # no free parameter: k = 0
+nll_fitted = -np.sum(flips * np.log(p_hat) + (1 - flips) * np.log(1 - p_hat))  # one free parameter: k = 1
+print(f'fair coin:   NLL {nll_fair:.2f}, AIC {2 * 0 + 2 * nll_fair:.2f}')
+print(f'fitted coin: NLL {nll_fitted:.2f}, AIC {2 * 1 + 2 * nll_fitted:.2f}')
 ```
 
 Output:
 
 ```text
-(50, 10)
-one run       : [1 2 3 4 4 4 5 5 6 6]
-average of 50 : [0.68 1.42 2.1  2.88 3.64 4.24 4.84 5.5  6.2  6.9 ]
+fair coin:   NLL 55.45, AIC 110.90
+fitted coin: NLL 54.22, AIC 110.44
 ```
 
-The single run jumps around; the average is a smooth curve. When you compare learners with different settings, compare their averages, and ask two separate questions: how **fast** each one adapts when the world changes, and how much each one is pushed around by **bad luck** when the world stays the same.
-
-**Changing the world by redefining a function.** In a notebook, if you define a function again with the same name, the new definition replaces the old one, and any function that calls it **by name** will use the new version from then on. Save the original under another name first if you want to compare, change only what you need, and keep everything else the same:
-
-```python
-def reward(x):
-    return 1.0 if x == 3 else 0.0
-
-def total(xs):
-    return sum(reward(x) for x in xs)          # looks up reward() by name, every time
-
-print(total([1, 2, 3]))
-original_reward = reward                       # keep the old version under another name
-
-def reward(x):                                 # a new rule: 2 is now dangerous
-    if x == 2:
-        return -1.0
-    return 1.0 if x == 3 else 0.0
-
-print(total([1, 2, 3]))                        # total() now uses the new reward
-print(original_reward(2), reward(2))
-```
-
-Output:
-
-```text
-1.0
-0.0
-0.0 -1.0
-```
+Here the fitted coin wins only narrowly: its better fit is just larger than the penalty for its extra parameter.
 
 **Following a schedule.** To present some trials with a reward and some without, pass a list of `True`/`False` values and loop over it with `enumerate`, giving the reward only when the entry is `True`. Store the errors of every trial in a list, turn it into an array, and pick out the trials you want with slicing such as `errors[-3:]`. Here is a single-cue learner on a mixed schedule:
 
@@ -562,7 +603,7 @@ errors on the last 3 trials: [ 0.625 -0.688  0.656]
 
 In a TD model there is one error per **time step** of every trial, so the stored errors form a table with one row per trial and one column per time step. Then, for example, `errors[-3:, 2]` would be column 2 of the last three rows. Before you run such an experiment, predict what should happen to the **value** the agent has learned, and then to the errors that depend on it.
 
-**Explaining in your own words.** Say what the agent keeps track of, how a surprise changes its expectations, and why it should sometimes try the option it believes is worse. A friend should be able to follow it without any formula.
+**Explaining in your own words.** Say what the model predicts on each trial, how the best parameters are found, and why you would test the method on simulated people first. A friend should be able to follow it without any formula.
 
 ## Key ideas
 
@@ -571,7 +612,8 @@ In a TD model there is one error per **time step** of every trial, so the stored
 - Agents choose **actions** in **states** to maximise the discounted sum of future **rewards**; values $V(s)$ and action values $Q(s, a)$ estimate that sum, and the Bellman equation links each value to the next.
 - TD learning (Sutton, 1988) corrects each prediction with the next one, so value spreads backwards from rewards; Q-learning (Watkins, 1989) learns action values the same way.
 - Exploration versus exploitation is the bandit dilemma; epsilon-greedy and softmax temperature are two ways to explore.
-- Dopamine neurons signal a TD-like prediction error (Schultz, Dayan & Montague, 1997); fitting such models to choices is a standard method in computational psychiatry.
+- Dopamine neurons signal a TD-like prediction error (Schultz, Dayan & Montague, 1997).
+- Fitting learning models to choices by maximum likelihood, after checking parameter recovery on simulated data, is a standard method in cognitive neuroscience and computational psychiatry.
 - Habits behave like cached, model-free values and goal-directed actions like model-based planning (Adams & Dickinson, 1981; Adams, 1982; Daw, Niv & Dayan, 2005).
 - Replacing the Q-table with a neural network gives deep reinforcement learning (TD-Gammon, DQN on Atari in 2015, AlphaGo in 2016).
 

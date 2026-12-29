@@ -1,10 +1,10 @@
-*Reading for Tutorial 23: Neural networks IV, recurrent networks. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 23: Neural networks IV, recurrent networks (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
 
 # Neural Networks IV: Networks with a Memory
 
 Much of what psychologists study unfolds in time: speech, reading, a melody, a sequence of choices, a series of reaction times, the rise and fall of an EEG signal. To understand the fifth word of a sentence you need to remember the first four. In [Tutorial 23](../tu23_RecurrentNeuralNetworks_PreClass.ipynb) you build a **recurrent neural network (RNN)**, a network that reads a sequence one step at a time and carries a memory, its **hidden state**, from one step to the next. You repeat a famous experiment by Jeffrey Elman, watch the memory fade, and meet the **LSTM**, the gated memory that fixed the problem.
 
-This reading is the long version of the story. It tells where recurrent networks came from (much of it is psychology), explains the mathematics a little more slowly than the tutorial can, connects the ideas to working memory and language learning, and gives many small code examples that you can paste into a notebook and run. Every example below was run, and its printed output is shown under it. You do not need to read it all at once: the sections are fairly independent, and the last one, *Getting ready for the in-class exercise*, is the most practical. It takes about 25 minutes.
+This reading is the long version of the story. It tells where recurrent networks came from (much of it is psychology), explains the mathematics a little more slowly than the tutorial can, connects the ideas to working memory and language learning, and gives many small code examples that you can paste into a notebook and run. Every example below was run, and its printed output is shown under it. You do not need to read it all at once: the sections are fairly independent, and the last one, *Getting ready for the practice exercise*, is the most practical. It takes about 25 minutes.
 
 ## 1. Why sequences are special
 
@@ -214,7 +214,7 @@ pqp  counts = [2. 1.]  final state = [0.65 0.02]
 qpp  counts = [2. 1.]  final state = [ 0.868 -0.443]
 ```
 
-*pq* and *qp* contain the same two symbols, but end in quite different states; so do *ppq*, *pqp* and *qpp*. A "bag of symbols" (the counts) cannot tell these sequences apart, but the recurrent network can. You will see in Tutorial 19 that attention, on its own, has the opposite property: it treats a sentence as a bag of words until positions are added.
+*pq* and *qp* contain the same two symbols, but end in quite different states; so do *ppq*, *pqp* and *qpp*. A "bag of symbols" (the counts) cannot tell these sequences apart, but the recurrent network can. As you saw in Tutorial 19, attention on its own has the opposite property: it treats a sentence as a bag of words until positions are added.
 
 ## 6. Training through time
 
@@ -478,9 +478,9 @@ The story is not over. Recurrent networks remain central to modelling time serie
 
 ## 12. The tools
 
-You build the RNN in NumPy with a `for` loop over time steps: at each step, `h = np.tanh(x_t @ Wx + h @ Wh + b)`. In section 9 of the tutorial, PyTorch's `nn.RNN` and `nn.LSTM` run that loop for you, and autograd performs backpropagation through time. One detail catches many people: PyTorch's recurrent layers expect the time axis **first**, with shape (steps, sequences, features), unless you pass `batch_first=True`. In NumPy we store a batch of sequences with shape `(sequences, steps, symbols)`, so that `X[:, t]` is step $t$ of every sequence.
+You build the RNN in NumPy with a `for` loop over time steps: at each step, `h = np.tanh(x_t @ Wx + h @ Wh + b)`. In the optional section 9 of the tutorial, PyTorch's `nn.RNN` and `nn.LSTM` run that loop for you, and autograd performs backpropagation through time. One detail catches many people: PyTorch's recurrent layers expect the time axis **first**, with shape (steps, sequences, features), unless you pass `batch_first=True`. In NumPy we store a batch of sequences with shape `(sequences, steps, symbols)`, so that `X[:, t]` is step $t$ of every sequence.
 
-## 13. Getting ready for the in-class exercise
+## 13. Getting ready for the practice exercise
 
 The exercise changes the tutorial's experiments one thing at a time and asks you to follow the memory by hand. Here are the techniques it uses, shown on **different** examples. None of these are the exercise's answers.
 
