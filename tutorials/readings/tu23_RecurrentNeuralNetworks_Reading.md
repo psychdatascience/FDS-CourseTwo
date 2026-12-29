@@ -1,6 +1,6 @@
-*Reading for Tutorial 23: Neural networks IV, recurrent networks (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
+*Reading for Tutorial 23: Neural networks: recurrent networks (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
 
-# Neural Networks IV: Networks with a Memory
+# Neural Networks: Networks with a Memory
 
 Much of what psychologists study unfolds in time: speech, reading, a melody, a sequence of choices, a series of reaction times, the rise and fall of an EEG signal. To understand the fifth word of a sentence you need to remember the first four. In [Tutorial 23](../tu23_RecurrentNeuralNetworks_PreClass.ipynb) you build a **recurrent neural network (RNN)**, a network that reads a sequence one step at a time and carries a memory, its **hidden state**, from one step to the next. You repeat a famous experiment by Jeffrey Elman, watch the memory fade, and meet the **LSTM**, the gated memory that fixed the problem.
 

@@ -1,6 +1,6 @@
-*Reading for Tutorial 19: Neural networks V, attention and transformers. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 19: Neural networks: attention and transformers. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
 
-# Neural Networks V: Attention, from the Cocktail Party to the Transformer
+# Neural Networks: Attention, from the Cocktail Party to the Transformer
 
 Large language models such as the GPT family are **transformers**, networks built around a single mechanism called **attention**. In [Tutorial 19](../tu19_Transformers_PreClass.ipynb) you build attention by hand in NumPy, watch the ambiguous word *bank* take on the meaning of its neighbours, and see why a transformer needs to be told the order of the words.
 

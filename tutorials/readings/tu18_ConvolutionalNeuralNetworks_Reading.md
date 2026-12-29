@@ -1,6 +1,6 @@
-*Reading for Tutorial 18: Neural networks II, convolutional neural networks from scratch. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 18: Neural networks: convolutional neural networks from scratch. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
 
-# Neural Networks II: How Brains and Machines Learned to See
+# Neural Networks: How Brains and Machines Learned to See
 
 In [Tutorial 18](../tu18_ConvolutionalNeuralNetworks_PreClass.ipynb) you build a **convolutional neural network (CNN)** that tells cats, dogs and birds apart in small pictures. Every piece of it, the sliding filters, the pooling and the softmax, has a history that starts in a neuroscience laboratory. This reading tells that story, explains the arithmetic of each piece slowly, with many small examples you can run, and prepares you for the in-class exercise.
 
@@ -584,7 +584,81 @@ The influence has flowed in both directions.
 
 ## 14. The tools
 
-You build the CNN in **NumPy**: a convolution is a pair of loops over positions, with an element-by-element product and a sum at each position, and `sliding_window_view` lets you do all positions at once. In section 8 of the tutorial you rebuild it in **PyTorch**, whose `nn.Conv2d` and `nn.MaxPool2d` layers do the same arithmetic, much faster, and whose autograd computes the gradients. PyTorch stores a batch of pictures as an array with four axes, (pictures, channels, height, width), which is why the tutorial adds a channel axis of size 1 to its black-and-white drawings.
+You build the CNN in **NumPy**: a convolution is a pair of loops over positions, with an element-by-element product and a sum at each position, and `sliding_window_view` lets you do all positions at once. In section 9 of the tutorial you use the same NumPy code, and `np.convolve`, for data analysis. In the optional section 8 you rebuild the CNN in **PyTorch**, whose `nn.Conv2d` and `nn.MaxPool2d` layers do the same arithmetic, much faster, and whose autograd computes the gradients. PyTorch stores a batch of pictures as an array with four axes, (pictures, channels, height, width), which is why the tutorial adds a channel axis of size 1 to its black-and-white drawings.
+
+## 15. Convolution as a data-analysis tool
+
+Long before neural networks, convolution was a standard tool for cleaning and exploring measurements. Any series of numbers, a time series, an EEG trace, the reaction times of an experiment, can be convolved with a small kernel: slide the kernel along, multiply and add. Section 9 of the tutorial does this with `np.convolve`. Three things are worth knowing about it.
+
+**Example 15: the three modes of `np.convolve`.** A kernel of three weights of 1/3 is a three-point **moving average**. The `mode` decides what happens at the ends of the series:
+
+```python
+import numpy as np
+
+signal = np.array([2., 4., 3., 8., 9., 7., 3., 2., 4.])
+kernel = np.ones(3) / 3                        # a 3-point moving average
+for mode in ['valid', 'same', 'full']:
+    out = np.convolve(signal, kernel, mode=mode)
+    print(f'{mode:5s} length {len(out):2d}:', out.round(2))
+```
+
+Output:
+
+```text
+valid length  7: [3.   5.   6.67 8.   6.33 4.   3.  ]
+same  length  9: [2.   3.   5.   6.67 8.   6.33 4.   3.   2.  ]
+full  length 11: [0.67 2.   3.   5.   6.67 8.   6.33 4.   3.   2.   1.33]
+```
+
+`'valid'` keeps only the positions where the whole kernel fits (the length shrinks by `len(kernel) - 1`, like the tutorial's `convolve`); `'same'` keeps the length of the series by letting the kernel hang over the ends, where the missing values count as zeros, so the first and last values are pulled toward 0; `'full'` keeps every position where the kernel touches the series at all. For analysis, `'valid'` is the honest choice, because it never invents values beyond the data.
+
+**Example 16: `np.convolve` flips the kernel.** A true convolution reverses the kernel before sliding it (section 3). For a symmetric kernel, like the moving average, this changes nothing. For an asymmetric one it reverses the sign of the answer. `np.correlate` slides without flipping, like the tutorial's `convolve` and like deep-learning libraries:
+
+```python
+import numpy as np
+
+steps = np.array([0., 0., 0., 1., 1., 1.])     # a step up
+kernel = np.array([-1., 1.])                   # meant as: -1 x this value + 1 x the next value
+print('np.convolve :', np.convolve(steps, kernel, mode='valid'))
+print('np.correlate:', np.correlate(steps, kernel, mode='valid'))
+print('np.convolve with the kernel flipped by hand:', np.convolve(steps, kernel[::-1], mode='valid'))
+```
+
+Output:
+
+```text
+np.convolve : [ 0.  0. -1.  0.  0.]
+np.correlate: [0. 0. 1. 0. 0.]
+np.convolve with the kernel flipped by hand: [0. 0. 1. 0. 0.]
+```
+
+So if you design a kernel as *"-1 times this value plus 1 times the next"*, use `np.correlate`, or flip the kernel with `[::-1]` before giving it to `np.convolve`.
+
+**Example 17: finding a change point.** A kernel with a positive half and a negative half compares the mean of the next few values with the mean of the last few, the 1-D version of an edge detector. Here it finds the trial at which simulated reaction times suddenly slow down:
+
+```python
+import numpy as np
+
+rng = np.random.default_rng(1)
+rt = np.concatenate([rng.normal(450, 40, 60),     # 60 trials at about 450 ms
+                     rng.normal(540, 40, 60)])    # then 60 trials at about 540 ms (tired?)
+w = 10
+step = np.concatenate([np.ones(w), -np.ones(w)]) / w   # after np.convolve's flip: next 10 minus last 10
+change = np.convolve(rt, step, mode='valid')
+first_trial_after = np.arange(len(change)) + w          # the first trial of the "next 10" window
+k = np.argmax(change)
+print(f'largest rise: {change[k]:.0f} ms, starting at trial {first_trial_after[k]}')
+print('true change point: trial 60')
+```
+
+Output:
+
+```text
+largest rise: 85 ms, starting at trial 60
+true change point: trial 60
+```
+
+The width of the windows is a trade-off: wider windows average out more noise, so small, lasting changes stand out, but they blur the exact moment of the change and miss short events. The kernel does not explain the change; it tells you where to look.
 
 ## Getting ready for the in-class exercise
 
@@ -703,7 +777,34 @@ filters: 85  dense: 362
 
 A function can return two numbers at once (`return a, b`), and you unpack them with `x, y = f(...)`.
 
-**Explaining in your own words.** Follow one picture through the network in order: pixels, filters, feature maps, pooling, the final scores and the softmax, and say in one plain sentence what each step adds.
+**Choosing some filters, and reading a confusion matrix.** A dictionary with only some of the entries of another can be written out by hand, `{'name': other['name'], ...}`. To find which category a classifier confuses with which, compute the confusion matrix (rows: true category, columns: prediction), set its diagonal, the correct answers, to 0 on a copy, and look for its largest number. `np.unravel_index` turns the position of the largest number in the flattened table into a (row, column) pair. Here with made-up mood labels for twelve people:
+
+```python
+import numpy as np
+from sklearn.metrics import confusion_matrix
+
+true = np.array([0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2])     # made-up moods: 0 calm, 1 happy, 2 sad
+said = np.array([0, 0, 2, 1, 1, 0, 1, 2, 0, 0, 2, 2])     # a model's guesses
+cm = confusion_matrix(true, said)
+print(cm)
+mistakes = cm.copy()
+np.fill_diagonal(mistakes, 0)                             # keep only the mistakes
+row, col = np.unravel_index(mistakes.argmax(), mistakes.shape)
+print('most common mistake: true', int(row), 'taken for', int(col), '-', mistakes.max(), 'times')
+```
+
+Output:
+
+```text
+[[2 0 1]
+ [1 3 0]
+ [2 0 3]]
+most common mistake: true 2 taken for 0 - 2 times
+```
+
+`ConfusionMatrixDisplay(cm).plot(ax=ax, colorbar=False)` draws such a table as a coloured grid on an axis you made with `plt.subplots()`. When you compare feature sets, write down how many features each one has next to its test accuracy: fewer features that do almost as well can be worth it.
+
+**Explaining in your own words (optional question).** Follow one picture through the network in order: pixels, filters, feature maps, pooling, the final scores and the softmax, and say in one plain sentence what each step adds.
 
 ## Key ideas
 
@@ -714,6 +815,7 @@ A function can return two numbers at once (`return a, b`), and you unpack them w
 - Shared filters need far fewer weights than fully connected layers, and they can be learned by gradient descent.
 - Fukushima's Neocognitron (1980), LeCun's networks (1989, 1998), and ImageNet with GPUs (AlexNet, 2012) mark the road to modern CNNs, which are now also models of the visual cortex.
 - CNNs need much data, can take shortcuts, and may solve a task differently from people.
+- Convolution is also a general data-analysis tool: hand-made filters give compact features for a simple classifier, a kernel of equal weights is a moving average, and a kernel with a positive and a negative half detects changes; `np.convolve` flips the kernel, `np.correlate` does not.
 
 ## Further reading
 
@@ -725,4 +827,5 @@ A function can return two numbers at once (`return a, b`), and you unpack them w
 - Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classification with deep convolutional neural networks. *Advances in Neural Information Processing Systems* 25.
 - Yamins, D. L. K., et al. (2014). Performance-optimized hierarchical models predict neural responses in higher visual cortex. *PNAS*, 111, 8619–8624. https://doi.org/10.1073/pnas.1403112111
 - Luce, R. D. (1959). *Individual Choice Behavior: A Theoretical Analysis*. Wiley.
+- NumPy documentation for `np.convolve`: https://numpy.org/doc/stable/reference/generated/numpy.convolve.html
 - PyTorch documentation for `nn.Conv2d`: https://pytorch.org/docs/stable/generated/torch.nn.Conv2d.html

@@ -1,6 +1,6 @@
-*Reading for Tutorial 22: Neural networks III, autoencoders (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
+*Reading for Tutorial 22: Neural networks: autoencoders (optional self-study: this tutorial is not covered in class). Optional: this reading is not required, but it will help you understand the material and prepare for the practice exercise.*
 
-# Neural Networks III: Autoencoders, Compression and Hidden Variables
+# Neural Networks: Autoencoders, Compression and Hidden Variables
 
 In [Tutorial 22](../tu22_Autoencoders_PreClass.ipynb) you train a network whose only job is to **copy** its input: a damaged drawing goes in, and the same drawing should come out. The catch is that the information must squeeze through a narrow middle, a **bottleneck** of just two numbers. To copy well through such a small opening, the network has to discover what really matters about the pictures. This reading explains where that idea came from, how it connects to ideas psychologists have used for over a century, how it relates to principal component analysis, and how to prepare for the practice exercise.
 

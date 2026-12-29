@@ -1,6 +1,6 @@
-*Reading for Tutorial 17: Neural networks I, a multilayer perceptron from scratch. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
+*Reading for Tutorial 17: Neural networks: a multilayer perceptron from scratch. Optional: this reading is not required, but it will help you understand the material and prepare for the in-class exercise.*
 
-# Neural Networks I: From Model Neurons to the Multilayer Perceptron
+# Neural Networks: From Model Neurons to the Multilayer Perceptron
 
 In [Tutorial 17](../tu17_NeuralNetworks_PaperSheet_PreClass.ipynb) you build a small neural network with nothing but NumPy and watch it learn to separate yellow points from blue points, like a sheet of paper folding itself around the data. This reading tells the story behind that network: where the idea of an artificial neuron came from, why psychologists played such a large part in it, and how the learning really works, one small piece of arithmetic at a time. It ends with tips for the in-class exercise.
 
@@ -502,15 +502,84 @@ A perfect training score on labels that are pure noise: this is why a high train
 
 **Bias.** A network learns whatever patterns are in its training data, including unfair ones. If one group of people is rare in the training data, the network may work worse for them. A network trained on past decisions will reproduce the biases in those decisions.
 
-## 14. The tools: NumPy and PyTorch
+## 14. The tools: NumPy, scikit-learn and PyTorch
 
 **NumPy** is the library you use to build the network from scratch. It grew out of an earlier library called Numeric and was unified by **Travis Oliphant** in 2006; its design is described in Harris et al. (2020), *Array programming with NumPy*, in *Nature*. Everything in the tutorial, from `X @ W + b` (a matrix product plus a bias) to `np.maximum(0, H)` (the ReLU), works on whole arrays at once, so a network with hundreds of neurons still takes only a few lines.
 
-**PyTorch**, which you meet in section 8 of the tutorial, was released in 2016 by a team at Facebook AI Research (now Meta AI), building on an older library called Torch. Its key feature is **autograd**: you write the forward computation, and PyTorch works out all the gradients for you using the same reverse-mode differentiation as backpropagation. In other words, it does for you what Examples 5 to 7 did by hand. Building the network by hand first means that when PyTorch does it for you, you know exactly what it is doing.
+**scikit-learn**, which you use in section 9 of the tutorial, offers the same network ready-made as `MLPClassifier` (for categories) and `MLPRegressor` (for numbers), with the create, `fit`, `predict` interface of Tutorial 15. By default it trains with **Adam**, the optimizer of section 5 of the tutorial, introduced by Diederik Kingma and Jimmy Ba in 2015: gradient descent with momentum and a step size adapted to every weight.
+
+**PyTorch**, which you can meet in the optional section 8 of the tutorial, was released in 2016 by a team at Facebook AI Research (now Meta AI), building on an older library called Torch. Its key feature is **autograd**: you write the forward computation, and PyTorch works out all the gradients for you using the same reverse-mode differentiation as backpropagation. In other words, it does for you what Examples 5 to 7 did by hand. Building the network by hand first means that when PyTorch does it for you, you know exactly what it is doing.
+
+## 15. A network on real data: is it worth it?
+
+In research, the useful question is rarely *"can a neural network do this?"* but *"does it do better than a simpler model, on data it has not seen?"*. Two habits answer it. First, always fit a simple **baseline**, such as logistic regression, on the same training data and score both on the same test data. Second, put the features on a common scale first: a network starts from small random weights and takes steps of similar size for every weight, so a feature measured in hundreds swamps one measured in fractions. scikit-learn's `make_pipeline(StandardScaler(), model)` rescales with the means and standard deviations of the training data only, then applies the same rescaling to the test data.
+
+**Example 12: a curved boundary.** scikit-learn's `make_moons` makes two interleaved half-moons of points, a standard test for curved boundaries.
+
+```python
+import numpy as np
+from sklearn.datasets import make_moons
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from sklearn.neural_network import MLPClassifier
+
+X, y = make_moons(n_samples=400, noise=0.1, random_state=0)   # two interleaved half-moons
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=0)
+for name, model in [('logistic regression', LogisticRegression()),
+                    ('MLP, 16 neurons', MLPClassifier(hidden_layer_sizes=(16,), max_iter=3000, random_state=0))]:
+    pipe = make_pipeline(StandardScaler(), model).fit(X_train, y_train)
+    print(f'{name:20s} test accuracy {pipe.score(X_test, y_test):.3f}')
+```
+
+Output:
+
+```text
+logistic regression  test accuracy 0.917
+MLP, 16 neurons      test accuracy 0.975
+```
+
+A straight line already separates most of the two moons; the network is better because it can also bend around their tips. How much a network gains depends on how curved the real boundary is.
+
+**Example 13: a straight boundary, and why scaling matters.** The wine data that come with scikit-learn hold 13 chemical measurements of 178 Italian wines from three grape varieties. Their scales differ enormously: one measurement averages about 0.36, another (proline) about 747.
+
+```python
+from sklearn.datasets import load_wine
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from sklearn.neural_network import MLPClassifier
+
+wine = load_wine()                       # 178 wines, 13 chemical measurements, 3 grape varieties
+X_train, X_test, y_train, y_test = train_test_split(wine.data, wine.target, test_size=0.3,
+                                                    random_state=0, stratify=wine.target)
+models = {
+    'logistic regression': make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000)),
+    'MLP, scaled': make_pipeline(StandardScaler(), MLPClassifier(hidden_layer_sizes=(16,), max_iter=3000, random_state=0)),
+    'MLP, not scaled': MLPClassifier(hidden_layer_sizes=(16,), max_iter=3000, random_state=0),
+}
+for name, model in models.items():
+    model.fit(X_train, y_train)
+    print(f'{name:20s} test accuracy {model.score(X_test, y_test):.3f}')
+print('smallest and largest feature means:', wine.data.mean(axis=0).min().round(2), wine.data.mean(axis=0).max().round(0))
+```
+
+Output:
+
+```text
+logistic regression  test accuracy 1.000
+MLP, scaled          test accuracy 0.981
+MLP, not scaled      test accuracy 0.278
+smallest and largest feature means: 0.36 747.0
+```
+
+Logistic regression classifies every test wine correctly, and the network is no better: the three varieties can be separated almost perfectly by flat boundaries in the 13 measurements, so a hidden layer has nothing to add. Without scaling, the same network fails completely (0.278, below the one-in-three of guessing): the large proline numbers dominate its weighted sums and its steps. When a simple model does as well as a network, prefer the simple one: it is faster, gives the same answer every time, and its weights can be read and explained.
 
 ## Getting ready for the in-class exercise
 
-The exercise asks you to experiment with the network of the tutorial. Here are the ideas and techniques you will need, each shown on different data.
+The exercise asks you to experiment with the network of the tutorial, and ends with a comparison of an MLP and logistic regression on real data. Here are the ideas and techniques you will need, each shown on different data.
 
 **The learning rate.** Gradient descent moves the weights a step of size `lr` times the gradient. Too small and learning crawls; too large and each step overshoots, so the loss can jump around or even grow. You can see all three behaviours on the simplest possible "loss", a parabola with its lowest point at 3:
 
@@ -560,6 +629,30 @@ base rate (always guess 0): 0.714
 ```
 
 **Training and test sets.** A flexible network can bend around every training point, including unlucky ones, so accuracy on the training points is too optimistic (Example 11 above). The honest check uses **new points from the same source** that the network never saw. A simple way to get them is to call the same data-making function with a different random seed. Compare the two accuracies: a big gap between training and test accuracy is the signature of **overfitting**.
+
+**Noisy labels.** Real labels are never perfect: a few participants end up in the wrong group, a few answers are typed wrongly. You can simulate this by flipping a random part of the labels. `rng.random(n) < 0.2` is `True` for about 20% of the positions, and `np.where(condition, a, b)` takes `a` where the condition is true and `b` elsewhere:
+
+```python
+import numpy as np
+
+rng = np.random.default_rng(0)
+labels = rng.integers(0, 2, size=20)           # 20 made-up yes/no labels
+flip = rng.random(20) < 0.2                    # pick about 20% of them
+noisy = np.where(flip, 1 - labels, labels)     # flip those: 0 -> 1, 1 -> 0
+print('labels:', labels)
+print('noisy :', noisy)
+print('flipped:', flip.sum(), 'of', len(labels))
+```
+
+Output:
+
+```text
+labels: [1 1 1 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1]
+noisy : [1 0 1 1 0 1 0 0 0 1 0 0 1 1 1 1 1 1 1 1]
+flipped: 5 of 20
+```
+
+A flexible network trained on few points with flipped labels can bend around the wrong ones too; a test set with clean labels shows whether that helped or hurt.
 
 **Making a dataset with a shape.** Labels can be any rule you can write about the coordinates. Here, as an example different from the exercise, points are labelled 1 inside a diagonal stripe. Conditions combine with `&` (both true) or `|` (either true), each in its own parentheses:
 
@@ -662,7 +755,11 @@ Output:
 
 When a model has more numbers to adjust than there are data points, remember Example 11.
 
-**Explaining in your own words.** The last question asks for a plain-language explanation. A good recipe: say what the network does with one point, how it finds out it was wrong, and what it changes. Write it for someone who has never seen code.
+**Keeping complete rows.** Real data have missing values. `df.dropna(subset=[...])` drops only the rows that are missing one of the columns you name, and keeps the others, so you lose as few rows as possible. A scatter plot made with seaborn can show two groupings at once: `hue=` sets the colour and `style=` the marker shape, which helps you see whether a boundary between two groups is the same in every subgroup.
+
+**Comparing a network with logistic regression.** Follow Examples 12 and 13: one split with a fixed `random_state`, two pipelines that start with `StandardScaler()`, and `model.score(X_test, y_test)` for each. When you explain the result, look at a plot of the data: is there one straight line that separates the groups?
+
+**Explaining in your own words (optional question).** One question asks for a plain-language explanation. A good recipe: say what the network does with one point, how it finds out it was wrong, and what it changes. Write it for someone who has never seen code.
 
 ## Key ideas
 
@@ -673,6 +770,7 @@ When a model has more numbers to adjust than there are data points, remember Exa
 - With enough folds a network can approximate almost any function; the ReLU avoids the vanishing gradients of sigmoids in deep networks.
 - A one-neuron network is logistic regression.
 - Overfitting, data needs, interpretability and bias are the main limitations; always test on data the network has never seen.
+- On real data, compare a network with a simple baseline such as logistic regression, with scaled features and the same test set; the network wins only when the boundary is curved, and otherwise the simpler model is easier to trust and explain.
 
 ## Further reading
 
@@ -686,4 +784,6 @@ When a model has more numbers to adjust than there are data points, remember Exa
 - Rumelhart, D. E., McClelland, J. L., & the PDP Research Group (1986). *Parallel Distributed Processing: Explorations in the Microstructure of Cognition* (2 volumes). MIT Press.
 - Harris, C. R., et al. (2020). Array programming with NumPy. *Nature*, 585, 357–362. https://doi.org/10.1038/s41586-020-2649-2
 - NumPy documentation: https://numpy.org/doc/stable/
+- scikit-learn user guide, *Neural network models (supervised)*: https://scikit-learn.org/stable/modules/neural_networks_supervised.html
+- Kingma, D. P., & Ba, J. (2015). Adam: a method for stochastic optimization. *International Conference on Learning Representations*. https://arxiv.org/abs/1412.6980
 - PyTorch documentation: https://pytorch.org/docs/stable/
