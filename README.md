@@ -1,6 +1,6 @@
 # Foundations of Psychological Data Science II
 
-The second course in data science for psychology students (**FDS-II, PSY 371F**). It starts by reviewing the tools of the first course, then covers data wrangling, simulation, regression, machine learning, time series, databases and AI, and ends with a seven-part series that builds every major kind of neural network from scratch.
+The second course in data science for psychology students (**FDS-II, PSY 371F**). It starts by reviewing the tools of the first course, then covers data wrangling, reshaping, time series, simulation, inference by resampling, regression and machine learning, and ends with neural networks, AI and learning models, each used on real data. Three more kinds of neural network and an introduction to SQL are available as optional self-study.
 
 Everything is taught through **Jupyter notebooks**: short explanations, code you run and change yourself, and exercises with solutions.
 
@@ -31,8 +31,9 @@ flowchart LR
     D --> E
     G --> E
     E --> F[Machine learning<br/>Tutorials 15-16]
-    F --> J[Neural networks<br/>for data analysis<br/>Tutorials 17-19, 21]
-    F --> I[AI<br/>language models<br/>Tutorial 20]
+    F --> J[Neural networks<br/>for data analysis<br/>Tutorials 17-19]
+    J --> I[AI<br/>language models<br/>Tutorial 20]
+    I --> L[Reinforcement learning<br/>fitting learning models to choices<br/>Tutorial 21]
     J -.-> K[Neural networks, optional<br/>autoencoders, recurrent, diffusion<br/>Tutorials 22-24]
     D -.-> H[Databases, optional<br/>SQL self-study<br/>Tutorials 25-27]
 ```
@@ -116,7 +117,7 @@ Reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git gloss
 | # | tutorial | solutions |
 |---|---|---|
 | 6 | [Pandas and Seaborn review: tables, and plotting them](tutorials/tu06_re_Pandas_PreClass.ipynb) |  |
-| 7 | [Data wrangling](tutorials/tu07_DataWrangling_PreClass.ipynb) |  |
+| 7 | [Data wrangling I: cleaning a real data set](tutorials/tu07_DataWrangling_PreClass.ipynb) |  |
 | 8 | [Data wrangling II: groups, duplicates and transformations](tutorials/tu08_DataWranglingII_PreClass.ipynb) |  |
 
 ### Reshaping data and time series
@@ -131,30 +132,23 @@ Reference sheets: [Git commands](tutorials/reference/GitCommands.md), [Git gloss
 | # | tutorial | solutions |
 |---|---|---|
 | 11 | [Simulations](tutorials/tu11_Simulations_PreClass.ipynb) |  |
-| 12 | [Inference by resampling: bootstrap confidence intervals and permutation tests](tutorials/tu12_InferenceResampling_PreClass.ipynb) |  |
+| 12 | [Inference by resampling: bootstrap confidence intervals, permutation tests and effect sizes](tutorials/tu12_InferenceResampling_PreClass.ipynb) |  |
 | 13 | [Optimization and linear regression](tutorials/tu13_Optimization_PreClass.ipynb) |  |
 | 14 | [Linear regression II](tutorials/tu14_LinearRegressionII_PreClass.ipynb) |  |
 | 15 | [Machine learning: training and test sets, linear predictors, logistic regression, nearest neighbours](tutorials/tu15_MachineLearning_PreClass.ipynb) |  |
-| 16 | [Machine learning II: SVMs, PCA, naive Bayes](tutorials/tu16_MachineLearningII_PreClass.ipynb) |  |
+| 16 | [Machine learning II: support vector machines, PCA and naive Bayes](tutorials/tu16_MachineLearningII_PreClass.ipynb) |  |
 
-### Neural networks for data analysis
+### Neural networks, AI and learning models
 
-Four tutorials build the main kinds of neural network **with nothing but NumPy**, so that no step is hidden, and then use them on real data. Every section opens with an introduction, an analogy and a note on its history (much of which comes from psychology). They are meant to be done in order: each reuses ideas from the ones before. Tutorial 20, on language models, sits between them because it builds on the transformers of Tutorial 19.
+Tutorials 17–19 build the main kinds of neural network **with nothing but NumPy**, so that no step is hidden, and then use them on real data. Tutorial 20 uses a language model from Python, building on the transformers of Tutorial 19, and Tutorial 21 fits a learning model to people's choices. Every section opens with an introduction, an analogy and a note on its history (much of which comes from psychology). They are meant to be done in order: each reuses ideas from the ones before. Tutorial 20 needs an OpenAI API key; the tutorial explains how to get one.
 
 | # | tutorial | solutions | the idea in one picture |
 |---|---|---|---|
 | 17 | [Multilayer perceptron](tutorials/tu17_NeuralNetworks_PaperSheet_PreClass.ipynb) |  | each neuron folds a sheet of paper until it hugs the data |
 | 18 | [Convolutional networks](tutorials/tu18_ConvolutionalNeuralNetworks_PreClass.ipynb) |  | small stencils slide over a picture, like the edge detectors of the visual cortex |
 | 19 | [Attention and transformers](tutorials/tu19_Transformers_PreClass.ipynb) |  | a cocktail party where every word listens to the others |
-| 21 | [Reinforcement learning](tutorials/tu21_ReinforcementLearning_PreClass.ipynb) |  | learning from rewards, from a rat in a maze to dopamine neurons |
-
-### Artificial intelligence
-
-| # | tutorial | solutions |
-|---|---|---|
-| 20 | [AI with Python: language models, prompts and data](tutorials/tu20_LanguageModelsIntro_PreClass.ipynb) |  |
-
-It needs an OpenAI API key; the tutorial explains how to get one.
+| 20 | [AI with Python: language models, prompts and data](tutorials/tu20_LanguageModelsIntro_PreClass.ipynb) |  | a very well-read autocomplete, called from your own code |
+| 21 | [Reinforcement learning: fitting learning models to choices](tutorials/tu21_ReinforcementLearning_PreClass.ipynb) |  | learning from rewards, from a rat in a maze to dopamine neurons |
 
 ### Neural networks (optional self-study)
 
@@ -173,7 +167,7 @@ These three tutorials are not covered in class this semester, and nothing in the
 | # | tutorial | solutions |
 |---|---|---|
 | 25 | [SQL I: databases and queries](tutorials/tu25_SQL_PreClass.md) |  |
-| 26 | [SQL II: Letos, advanced queries](tutorials/tu26_SQLII_PreClass.md) |  |
+| 26 | [SQL II: further SQL queries](tutorials/tu26_SQLII_PreClass.md) |  |
 | 27 | [SQL III: SQLite from Python](tutorials/tu27_SQLFromPython_PreClass.ipynb) |  |
 
 ---
