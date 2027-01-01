@@ -30,6 +30,7 @@ These are the rules for any AI agent (Claude Code or another tool) working on Fo
 | `psychdatascience/FDS-CourseTwo-media` | private | `VIDEOS.md` (list of course videos) and the Canvas data zip; video files are kept on the instructor's computer in `videos/`, which Git ignores | `main` only |
 | `psychdatascience/FDS-autograder` | private | the local autograder (`fdsgrade`), its design and grading guide | `main` only |
 | `psychdatascience/FDS-CourseOne` | public | FDS I (PSY 371E), tutorials `tu01`–`tu22` | `main` |
+| `psychdatascience/psychdatascience.github.io` | public | the course website, https://psychdatascience.github.io (a landing page on teaching data science to behavioral, psychology and neuroscience students, and an FDS II page); generated, do not edit by hand | `main` |
 
 ## 4. Git and GitHub
 
@@ -70,6 +71,7 @@ These are the rules for any AI agent (Claude Code or another tool) working on Fo
 - **One source for dates:** `tools/schedule.json` (in the syllabus repository) holds every class date, the tutorial list and the project deadlines. Change dates there only.
 - **Syllabus:** `tools/build_all.sh` builds the Word file, a web page and the student PDF (printed by Chrome or Chromium) from `tools/build_syllabus.js` and `schedule.json` (needs Node.js with the `docx` npm package on `NODE_PATH`; install it in a temporary folder, not in the repository). Placeholders in `[[double brackets]]` are for the instructor to fill in. Do not edit historical planning documents.
 - **Canvas:** `tools/build_canvas.py --out <file>.imscc` builds the importable Canvas course, the students' only source of material: the syllabus page, one module per week, every assignment with its due date and points (10 per tutorial and exercise, 100 per project; groups weighted 30/25/25/20), readings as pages, and the tutorials, data, template and videos as files (needs the `markdown` Python package). Videos that the instructor has not checked stay hidden. Rebuild it after any change to the material or the schedule; do not edit a Canvas course by hand where the package can do it.
+- **Website:** `tools/build_site.py --out <clone of psychdatascience.github.io>` builds the public site from `schedule.json`, then commit and push it there. It describes the courses only: no notebooks, no solutions, no student information, no instructor email, and no link to `FDS-CourseTwo` (the builder refuses to write one). Rebuild it when the schedule changes.
 - The week-1 background survey (`canvas/background_survey/`) is imported into Canvas; its answers stay on Canvas.
 
 ## 8. Autograder
