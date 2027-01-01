@@ -6,7 +6,7 @@
 A team of researchers wanted to know how university students' sleep changes over a term, and whether sleep is linked to how students feel and how they do on exams. 120 undergraduates kept a short diary every day for 8 weeks (56 days, in the made-up year 2032). Each evening they logged when they went to bed, when they woke up the next morning, how many hours they slept, how many caffeinated drinks they had that day, their mood that day (1–7) and how many hours they studied. Week 4 was the midterm exam week and week 8 was the final exam week; everyone sat both exams. At the start, each student also gave their age and year in school and filled in a chronotype questionnaire (a "morning person vs evening person" scale). The design is within-subjects over time (repeated daily measures for each student) plus between-subjects comparisons of students (for example, students who sleep more vs less on average).
 
 ## Files
-All files are in the course repository folder `projects/datasets/p1_sleep_study_diary/`.
+On Canvas, this dataset is in the Project 1 datasets zip (`project1_datasets.zip`), in the folder `p1_sleep_study_diary/`.
 
 | File | One row is | Rows |
 |---|---|---|

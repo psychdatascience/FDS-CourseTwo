@@ -53,4 +53,4 @@ These questions are only a starting point. **We encourage every group to ask the
 - **Time on task.** Does anything change across the 40 epochs of the session, either in the EEG or in how often people report mind-wandering?
 - **Real data.** Open EEG datasets with thought probes or attention labels exist. If your group can find one, test whether the patterns and the decoding approach carry over.
 
-Refer to this dataset by its folder in the course repository: `projects/datasets/p2_eeg_attention_decoding/`.
+On Canvas, this dataset is in the Project 2 datasets zip (`project2_datasets.zip`), in the folder `p2_eeg_attention_decoding/`.

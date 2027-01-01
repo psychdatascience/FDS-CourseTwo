@@ -1,5 +1,5 @@
 # The Python environment for FDS II (PSY 371F).
-# Create it once from the FDS-CourseTwo folder:   conda env create -f environment.yml
+# Create it once from the folder where you saved this file:   conda env create -f environment.yml
 # Use it every time before starting Jupyter:       conda activate fds2
 # Update it when this file changes:                conda env update -f environment.yml --prune
 name: fds2

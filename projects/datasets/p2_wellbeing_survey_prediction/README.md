@@ -48,7 +48,7 @@ An imaginary public-health team wanted to know whether a short lifestyle survey 
 | `at_risk` | integer | **Outcome:** 1 if `wellbeing_score` is below 40, otherwise 0 |
 
 ## Before you analyze
-The file is mostly clean, but a few respondents skipped some items, so expect a small number of empty cells; decide how to handle them (inside your pipeline, so the test folds stay honest). Both outcome columns were measured at follow-up: `at_risk` is computed from `wellbeing_score`, so never use one to predict the other. The dataset lives in the course repository in the folder `projects/datasets/p2_wellbeing_survey_prediction/`; cite that folder as the dataset URL in your proposal.
+The file is mostly clean, but a few respondents skipped some items, so expect a small number of empty cells; decide how to handle them (inside your pipeline, so the test folds stay honest). Both outcome columns were measured at follow-up: `at_risk` is computed from `wellbeing_score`, so never use one to predict the other. On Canvas, it is in the Project 2 datasets zip (`project2_datasets.zip`), in the folder `p2_wellbeing_survey_prediction/`; in your proposal, name it by its Canvas page title.
 
 ## Questions you could ask
 1. **Do flexible models predict risk better than logistic regression?** Compare logistic regression, a random forest and a small neural network (MLP) with the same cross-validation folds, and ask whether any difference is bigger than the fold-to-fold spread. *Skills: tutorials 15, 16, 17.*

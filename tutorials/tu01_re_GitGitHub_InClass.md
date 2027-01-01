@@ -14,8 +14,9 @@ This short exercise checks that your computer is ready for the semester and that
 
 ### What you need
 
-- The terminal: **Terminal** on Mac, any terminal on Linux. **Windows: use Git Bash** (installed with Git for Windows). The Anaconda Prompt and PowerShell do not understand several of the commands below (such as `mkdir -p` and `ls *_PreClass*`), so please do every step in Git Bash.
-- Anaconda (or Miniconda), Git and your GitHub account, set up as in the [pre-class tutorial](tu01_re_GitGitHub_PreClass.md). You will create the course's Python environment in this exercise.
+- The terminal: **Terminal** on Mac, any terminal on Linux. **Windows: use Git Bash** (installed with Git for Windows). The Anaconda Prompt and PowerShell do not understand several of the commands below (such as `mkdir -p` and `ls *.csv`), so please do every step in Git Bash.
+- Anaconda (or Miniconda), Git and your GitHub account, set up as in the [pre-class tutorial](tu01_re_GitGitHub_PreClass.md), and the repository you made there. You will create the course's Python environment in this exercise.
+- Two files from the **Start here** module on Canvas: `environment.yml` and the datasets zip (`data_2027.zip`).
 
 ### How to take a screenshot
 
@@ -68,17 +69,18 @@ pwd
 
 You now have a folder `FDS2` inside `Documents`, and `pwd` shows that you are in it. **Screenshot 3.**
 
-### Step 4: Get the course material
+### Step 4: Get the course files from Canvas
 
-Clone the course repository and move into it:
+Everything for this course comes from Canvas. In the **Start here** module, download `environment.yml` and the datasets zip, `data_2027.zip`, and move both into your new `FDS2` folder (they usually land in `Downloads`; drag them into `Documents/FDS2`). Then unzip the datasets there:
 
 ```bash
-git clone https://github.com/psychdatascience/FDS-CourseTwo.git
-cd FDS-CourseTwo
+unzip data_2027.zip
 ls
 ```
 
-`ls` shows the course folders (`tutorials`, `projects`, ...) and the file `environment.yml`. **Screenshot 4.**
+(If `unzip` is not found, double-click the zip in your file browser instead, and make sure the `data` folder ends up inside `FDS2`.) `ls` shows the folder `data`, the file `environment.yml` and the zip. **Screenshot 4.**
+
+From now on, save every notebook you download from Canvas into this `FDS2` folder: the notebooks read their datasets from the `data` folder next to them.
 
 ### Step 5: Create the course's Python environment
 
@@ -98,23 +100,26 @@ From now on, **every time** you open a terminal to work on this course, type `co
 ### Step 6: Look around
 
 ```bash
-cd tutorials
 ls
-ls *_PreClass*
-ls data
+cd data
+ls
+ls *.csv
 cd ..
+pwd
 ```
 
-The first `ls` shows every tutorial file. `ls *_PreClass*` lists only the pre-class tutorials (the `*` matches anything), and `ls data` lists the datasets we will use. `cd ..` moves you up one folder, back to `FDS-CourseTwo`. **Screenshot 6.**
+The first `ls` shows what is in `FDS2`. `cd data` moves into the datasets folder, where `ls` lists every dataset and `ls *.csv` only the `.csv` files (the `*` matches anything). `cd ..` moves you up one folder, back to `FDS2`, as `pwd` shows. **Screenshot 6.**
 
 ### Step 7: Check Git
+
+Go to the repository you made in the pre-class tutorial (use your own folder and repository name, for example `cd ~/Documents/GitHub/inClassRep`), then:
 
 ```bash
 git status
 git log --oneline -3
 ```
 
-`git status` should say that you are on this semester's branch (`2027/spring`) and that there is nothing to commit, and `git log` shows the three most recent changes to the course. **Screenshot 7.**
+`git status` should say that you are on branch `main` and that your branch is up to date with `origin/main`, and `git log` shows your three most recent commits. **Screenshot 7.**
 
 ---
 

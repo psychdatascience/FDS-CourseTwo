@@ -34,7 +34,7 @@ An imaginary team of affect researchers asked whether the way people describe th
 | `n_entries` | integer | Number of entries the participant wrote (7–10) |
 
 ## Before you analyze
-The texts are as people typed them, so expect some all-lowercase entries, informal endings ("lol", "tbh", "...") and varied punctuation; decide whether to normalize them. Join `participants.csv` to the entries by `participant_id` when you need person-level variables. You will need to choose how to turn the 1–10 mood rating into "high" and "low" mood (for example 7 or more vs the rest) and say why. The dataset lives in the course repository in the folder `projects/datasets/p2_diary_text_mood/`; cite that folder as the dataset URL in your proposal.
+The texts are as people typed them, so expect some all-lowercase entries, informal endings ("lol", "tbh", "...") and varied punctuation; decide whether to normalize them. Join `participants.csv` to the entries by `participant_id` when you need person-level variables. You will need to choose how to turn the 1–10 mood rating into "high" and "low" mood (for example 7 or more vs the rest) and say why. On Canvas, it is in the Project 2 datasets zip (`project2_datasets.zip`), in the folder `p2_diary_text_mood/`; in your proposal, name it by its Canvas page title.
 
 ## Questions you could ask
 1. **Can a bag-of-words model tell high-mood days from low-mood days?** Turn each entry into word counts (`CountVectorizer`) and fit a logistic regression with cross-validation; compare accuracy and ROC AUC with the majority-class baseline. *Skills: tutorials 15, 16, 19.*

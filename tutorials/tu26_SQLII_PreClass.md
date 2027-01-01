@@ -21,7 +21,7 @@ In this tutorial, we will expand on the basic `SELECT - FROM - WHERE` SQL statem
 * define “aliases” to make code more descriptive or more concise
 * use `JOIN` to integrate information across tables
 
-We’ll be using 2 databases in this tutorial, `rexon_metals.db` and a new database, `weather_stations.db`. Both are in the course repository, in `tutorials/data/`. As in Tutorial 25, copy them to a folder of your own and add the copies to Letos, so the originals stay unchanged.
+We’ll be using 2 databases in this tutorial, `rexon_metals.db` and a new database, `weather_stations.db`. Both are in the `data` folder of the datasets zip on Canvas (*Start here* module). As in Tutorial 25, copy them to a folder of your own and add the copies to Letos, so the originals stay unchanged.
 
 - `rexon_metals.db` - 3 tables: CUSTOMER, CUSTOMER_ORDER, PRODUCT
 - `weather_stations.db` - a single table: STATION_DATA

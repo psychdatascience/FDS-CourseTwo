@@ -5,7 +5,7 @@
 ## The study
 The makers of an imaginary free language-learning app wanted to understand why most people who start a course never finish it, and whether they could spot learners at risk early enough to help them. They followed 2,000 people (`L0001` to `L2000`) who signed up for an 8-week beginner course during February 2031. Each learner joined on their own day, so "week 1" means the first seven days after *that learner's* signup. At signup, learners told the app their age group and why they wanted to learn (travel, work, school, or just for fun). The app then logged everything they did: starting and finishing lessons, taking quizzes, asking for hints, opening reminder notifications, and using "streak freezes". At the end, each learner either passed the final exam and completed the course, or did not. This is an observational design: nobody was assigned to anything, so think carefully about what can and cannot be concluded about causes.
 
-You will find this dataset as `projects/datasets/p2_learning_app_completion/` in the course repository.
+On Canvas, this dataset is in the Project 2 datasets zip (`project2_datasets.zip`), in the folder `p2_learning_app_completion/`.
 
 ## Files
 | File | One row is | Rows |

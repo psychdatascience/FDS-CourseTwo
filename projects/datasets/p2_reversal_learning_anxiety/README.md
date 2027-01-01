@@ -32,7 +32,7 @@ An imaginary computational-psychiatry lab asked whether people with higher trait
 | `depression_score` | integer | Depressive symptoms questionnaire, 0–63 (higher = more symptoms) |
 
 ## Before you analyze
-The data are tidy, but about 1% of trials have an empty `choice` and `reward` because the participant missed the response window. Decide how your summaries and your model treat them (a common choice is to skip them: no choice is scored and nothing is learned on that trial). Join `participants.csv` to the trial-level results by `participant_id`. The dataset lives in the course repository in the folder `projects/datasets/p2_reversal_learning_anxiety/`; cite that folder as the dataset URL in your proposal.
+The data are tidy, but about 1% of trials have an empty `choice` and `reward` because the participant missed the response window. Decide how your summaries and your model treat them (a common choice is to skip them: no choice is scored and nothing is learned on that trial). Join `participants.csv` to the trial-level results by `participant_id`. On Canvas, it is in the Project 2 datasets zip (`project2_datasets.zip`), in the folder `p2_reversal_learning_anxiety/`; in your proposal, name it by its Canvas page title.
 
 ## Questions you could ask
 1. **How do people respond to wins and losses, without any model?** For each participant, compute win-stay (repeating a choice after a reward) and lose-shift (switching after no reward), and ask whether either relates to anxiety. *Skills: tutorials 08, 12, 21.*
