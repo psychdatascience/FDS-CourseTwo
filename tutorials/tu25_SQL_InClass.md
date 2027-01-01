@@ -36,7 +36,7 @@ At the bottom of everything is the Status pane. It shows how long your query too
 
 In order to access the data in a database, we need to “add” the database and then “connect” to it. We’ll use this idea of connecting to a database again in Tutorial 27, when we use SQL from Python. For this exercise, we’re going to use the ***rexon_metals.db*** database, which is in the `data` folder of the datasets zip on Canvas (*Start here* module). As we’ll soon see for ourselves, it contains customer, order, and product information for the fictional Rexon Metals company.
 
-> **Work on a copy.** Letos can change a database (for example when you save a view). Copy `rexon_metals.db` to a folder of your own and add that copy, so the original in the course folder stays unchanged.
+> **Work on a copy.** SQL commands can change a database (for example when you save a view). Copy `rexon_metals.db` to a folder of your own and add that copy, so the original in your `FDS2` folder stays unchanged.
 
 ##### Add a database
 

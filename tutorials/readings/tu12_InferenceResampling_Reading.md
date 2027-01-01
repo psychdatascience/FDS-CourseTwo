@@ -4,7 +4,7 @@
 
 In [Tutorial 12](../tu12_InferenceResampling_PreClass.ipynb) you answer the three big questions of statistical inference (how precise is my estimate, could it be chance, and how big is the effect?) by letting the computer reshuffle and resample your data thousands of times. This reading tells the story behind those methods: a cup of tea in an English research station, a statistician who found that the computer could replace pages of formulas, and a crisis that made psychologists rethink how they report results. It also adds examples you can run yourself, and it ends with a section that prepares you for the in-class exercise.
 
-**How to use this reading.** It takes about 25 minutes to read, a bit longer if you run the examples. Every code example below is small, uses NumPy (a few also use SciPy, pandas or Matplotlib) and was run before it was printed here, so the output you see is the output you will get. To run an example that reads a data file, start it from the `tutorials` folder, as you do with the tutorials. Nothing here is graded.
+**How to use this reading.** It takes about 25 minutes to read, a bit longer if you run the examples. Every code example below is small, uses NumPy (a few also use SciPy, pandas or Matplotlib) and was run before it was printed here, so the output you see is the output you will get. To run an example that reads a data file, start it from your `FDS2` folder, as you do with the tutorials. Nothing here is graded.
 
 ## 1. A lady, some tea, and the idea of a permutation test
 

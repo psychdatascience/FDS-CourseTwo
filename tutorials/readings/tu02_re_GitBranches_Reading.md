@@ -120,7 +120,7 @@ n_trials = 120
 
 ## Getting ready for the in-class exercise
 
-The in-class exercise for Tutorial 02 has two parts. In the first, on your own, you switch on the course environment, update the course material, start Jupyter from the terminal, make a small notebook that checks your libraries, and stop Jupyter again. In the second, with a partner, you propose a change to your partner's repository with a pull request, and review and merge theirs. As in exercise 01, you take a screenshot after each step and hand in one PDF. Here is what helps.
+The in-class exercise for Tutorial 02 has two parts. In the first, on your own, you switch on the course environment, go to your `FDS2` folder, start Jupyter from the terminal, make a small notebook that checks your libraries, and stop Jupyter again. In the second, with a partner, you propose a change to your partner's repository with a pull request, and review and merge theirs. As in exercise 01, you take a screenshot after each step and hand in one PDF. Here is what helps.
 
 **Before class, make sure the basics work.** Finish Part 2 of the tutorial, so that your repository with `myFirstBranchNotebook.ipynb` is on GitHub, and check that you can `git push` from your computer. Most lost time in class comes from set-up steps.
 
