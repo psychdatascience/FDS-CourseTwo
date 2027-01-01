@@ -46,4 +46,4 @@ These questions are only a starting point. **We encourage every group to ask the
 - **Classification instead of regression.** Predict an age group (for example, younger or older than 60) and look at the confusion matrix and the errors near the boundary.
 - **Real data.** Large open MRI datasets with age and brain measures exist. If your group can obtain derived measures (thickness, volumes, FA) from one of them, test whether the patterns you found here hold up.
 
-Refer to this dataset by its folder in the course repository: `projects/datasets/p2_brain_age_mri/`.
+On Canvas, this dataset is in the Project 2 datasets zip (`project2_datasets.zip`), in the folder `p2_brain_age_mri/`.

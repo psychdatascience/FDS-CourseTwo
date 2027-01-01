@@ -5,7 +5,7 @@
 ## The study
 Imaginary researchers wanted to know what makes finding an object among clutter fast or slow, and whether people who play a lot of action video games search more efficiently. Ninety adults (ages 18–64) took part. On each trial they saw a display of 4, 8, 16 or 32 colored shapes and pressed one key if a target was **present** and another if it was **absent**. In **feature** search the target differed from all distractors by a single feature (a red item among green ones), so it tends to "pop out"; in **conjunction** search the target was defined by a combination of features (a red vertical bar among red horizontal and green vertical bars). All three factors (set size, search type, target present/absent) varied **within subjects**, with trials in random order. Everyone did two sessions of 192 trials (384 trials in total), and filled in a short questionnaire about age, gender and weekly video-game hours.
 
-The folder for this dataset in the course repository is `projects/datasets/p1_visual_search_setsize/`.
+On Canvas, this dataset is in the Project 1 datasets zip (`project1_datasets.zip`), in the folder `p1_visual_search_setsize/`.
 
 ## Files
 | File | One row is | Rows |

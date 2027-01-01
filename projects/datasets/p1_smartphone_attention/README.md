@@ -6,7 +6,7 @@
 Researchers wanted to know whether the way adults use their smartphones is related to how well they can keep their attention on a boring task. 200 adults installed a logging app that recorded, for 14 days in a row (in the made-up year 2031), how many minutes per day they spent in four kinds of apps: social media, video, games and productivity. At the end of the two weeks, each person did one session of a sustained-attention **go/no-go task**: letters flashed on the screen one at a time, and they had to press a key as fast as possible for every letter except the letter X (the "no-go" letter), where they had to hold back. The session had 300 trials in 5 blocks of 60, about 13 minutes in all, with 20% no-go trials in each block. Screen time is a between-person measure (heavy vs light users) that is also repeated over days, and the task is repeated over blocks within each person.
 
 ## Files
-All files are in the course repository folder `projects/datasets/p1_smartphone_attention/`.
+On Canvas, this dataset is in the Project 1 datasets zip (`project1_datasets.zip`), in the folder `p1_smartphone_attention/`.
 
 | File | One row is | Rows |
 |---|---|---|

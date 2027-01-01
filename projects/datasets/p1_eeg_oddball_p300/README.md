@@ -7,7 +7,7 @@ Imaginary researchers wanted to know how the brain's response to rare, task-rele
 
 To keep the files small, the EEG was **downsampled to 50 Hz** (one sample every 20 ms) and rounded to 0.1 µV. The epochs have **not** been baseline-corrected or cleaned.
 
-The folder for this dataset in the course repository is `projects/datasets/p1_eeg_oddball_p300/`.
+On Canvas, this dataset is in the Project 1 datasets zip (`project1_datasets.zip`), in the folder `p1_eeg_oddball_p300/`.
 
 ## Files
 | File | One row is | Rows |

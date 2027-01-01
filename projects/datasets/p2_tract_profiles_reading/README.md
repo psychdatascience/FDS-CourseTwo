@@ -64,4 +64,4 @@ These questions are only a starting point. **We encourage every group to ask the
 - **Motion quality control.** Decide on a motion cut-off, exclude high-motion children, and see whether your conclusions change. What do you lose and what do you gain?
 - **Real data.** Open diffusion-MRI datasets of children with tract profiles and reading scores exist. If your group can obtain derived tract profiles from one of them, test whether the patterns you found here hold up.
 
-Refer to this dataset by its folder in the course repository: `projects/datasets/p2_tract_profiles_reading/`.
+On Canvas, this dataset is in the Project 2 datasets zip (`project2_datasets.zip`), in the folder `p2_tract_profiles_reading/`.

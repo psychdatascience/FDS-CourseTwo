@@ -1,5 +1,7 @@
 # Foundations of Psychological Data Science II
 
+> **This repository is private.** It is the source of the Canvas course, for the teaching team. Students get every file (tutorials, in-class exercises, datasets and the environment file) from Canvas, where each one opens at its set time. The Canvas package is built from this repository by `tools/build_canvas.py` in `FDS-CourseTwo-syllabus`. Please don't share links to this repository with students.
+
 The second course in data science for psychology students (**FDS-II, PSY 371F**). It starts by reviewing the tools of the first course, then covers data wrangling, reshaping, time series, simulation, inference by resampling, regression and machine learning, and ends with neural networks, AI and learning models, each used on real data. Three more kinds of neural network and an introduction to SQL are available as optional self-study.
 
 Everything is taught through **Jupyter notebooks**: short explanations, code you run and change yourself, and exercises with solutions.
@@ -44,13 +46,9 @@ flowchart LR
 
 Work in Jupyter (Notebook or JupyterLab) running in your web browser, on a local copy of the files saved on your computer. IDEs and code editors (such as VS Code, PyCharm, Spyder or Cursor) and online notebook services (such as Google Colab) are not allowed.
 
-1. **Get the material.** Clone the repository (Tutorials 1 and 2 show how), or use **Code → Download ZIP** on GitHub:
-   ```bash
-   git clone https://github.com/psychdatascience/FDS-CourseTwo.git
-   cd FDS-CourseTwo
-   ```
+1. **Get the material.** Students: download `environment.yml` and the datasets zip from Canvas's *Start here* module into a course folder, `Documents/FDS2`, and unzip the zip there (it makes `FDS2/data`). Each week, download the notebook from Canvas into the same folder. In-class exercise 01 walks through it. Teaching team: clone this repository.
 2. **Install conda.** Install [Anaconda](https://www.anaconda.com/download) (or the smaller Miniconda), which provides the `conda` command.
-3. **Create the course environment** from the `FDS-CourseTwo` folder. It installs Python 3.12 and every library the tutorials use, in versions that work together (in-class exercise 01 walks you through it):
+3. **Create the course environment** from the folder that holds `environment.yml`. It installs Python 3.12 and every library the tutorials use, in versions that work together (in-class exercise 01 walks you through it):
    ```bash
    conda env create -f environment.yml
    conda activate fds2
@@ -191,7 +189,7 @@ Students do two group projects, in groups of two or three: analysing a dataset o
 
 ## Found a mistake?
 
-Open an [issue](https://github.com/psychdatascience/FDS-CourseTwo/issues), or fix it yourself with a pull request: fork the repository, make the change on a branch and open a pull request, exactly as practised in Tutorials 1 and 2.
+Teaching team: open an issue in this repository, or fix it on a branch and open a pull request into the current semester's branch. Students: please tell us on Canvas.
 
 ## License
 

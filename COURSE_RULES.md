@@ -5,20 +5,20 @@ Welcome, and thank you for helping with Foundations of Psychological Data Scienc
 ## The big picture
 
 - **Students learn in a flipped format.** Before each class they work through a **pre-class tutorial**; in class they solve an **in-class exercise**. An optional **reading** for each tutorial gives history, background, extra code examples and help for the exercise.
-- **Everything students use is on GitHub**, in the public repository `psychdatascience/FDS-CourseTwo`. Canvas is where they submit work, watch videos and see grades.
-- **Private material stays private:** solutions (`FDS-solutions`), the syllabus and Canvas material (`FDS-CourseTwo-syllabus`), and videos and data for Canvas (`FDS-CourseTwo-media`).
+- **Everything students use is on Canvas:** tutorials, in-class exercises, readings, datasets, videos, submissions and grades. Each file opens at its set time. The material is kept in the **private** repository `psychdatascience/FDS-CourseTwo`, and the Canvas course is built from it. Please don't share links to the course repositories with students.
+- **All course repositories are private:** the material (`FDS-CourseTwo`), solutions (`FDS-solutions`), the syllabus and Canvas builder (`FDS-CourseTwo-syllabus`), videos and data for Canvas (`FDS-CourseTwo-media`), and the autograder (`FDS-autograder`).
 
 ## Protecting students
 
 - Never put student information in any repository or send it to an outside service: names, IDs, emails, submissions, grades, attendance, survey answers. Student work is a FERPA record and stays on Canvas or on our own computers.
 - Never mention a student by name in a commit, pull request or comment.
-- Solutions never go in the public repository.
+- Solutions live only in `FDS-solutions`.
 - Before sharing a class recording, check that no student's face, name or screen is visible.
 
 ## Branches: one per semester
 
 - Each semester has its own branch, for example `2027/spring`, in the course repository and in the syllabus repository. **All changes for this semester go to that branch**, through a pull request.
-- The current semester's branch is the **default branch** of `FDS-CourseTwo`, so students who clone the repository get the right material.
+- The current semester's branch is the **default branch** of `FDS-CourseTwo`, so the teaching team lands on the right material.
 - Old semester branches are a record of what was taught; we leave them alone. `main` is not the current course.
 - **Starting a new semester:** create the new branch from the last one (for example `2028/spring` from `2027/spring`) in both repositories, make it the default in `FDS-CourseTwo` (Settings → General → Default branch), and update the syllabus dates from the official UT calendar.
 

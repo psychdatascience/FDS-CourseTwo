@@ -5,7 +5,7 @@
 ## The study
 The imaginary researchers wanted to know how people trade speed for accuracy when they make quick perceptual decisions, and whether personality differences show up in how cautious people are. Sixty adults (`P001` to `P060`) watched clouds of moving dots on a screen. On each trial some of the dots moved together to the left or to the right, and the rest moved randomly; participants pressed a key to say which way the dots were going. The share of dots moving together (the **motion coherence**) was set to one of five levels, from very hard (3.2%) to easy (51.2%). Everyone did two blocks of 400 trials: in one block they were told to respond **as fast as possible**, and in the other to respond **as accurately as possible** (half the participants did the speed block first). Coherence and direction are within-subject and randomized from trial to trial; instruction is within-subject and blocked. Before the task, participants filled in a short impulsivity questionnaire.
 
-This is a classic paradigm for studying decision making. You will find it in the files as `projects/datasets/p2_perceptual_decisions_rt/` in the course repository.
+On Canvas, this dataset is in the Project 2 datasets zip (`project2_datasets.zip`), in the folder `p2_perceptual_decisions_rt/`.
 
 ## Files
 | File | One row is | Rows |

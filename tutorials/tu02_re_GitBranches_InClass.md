@@ -8,27 +8,25 @@
 >
 > Working through these problems yourself is how the skills stick, and the instructor and TAs are always glad to help, in class and in office hours.
 
-This exercise has two parts. In **Part A** (about 20 minutes, on your own) you check that you can start Jupyter from the terminal, find the course files and run a notebook. In **Part B** (about 25 minutes, with a partner) you propose a change to your partner's repository with a pull request, and review and merge theirs: the way your group will work on its project. The whole exercise takes about 45 to 50 minutes. You will take a **screenshot after each step** and hand in all the screenshots as **one PDF on Canvas**.
+This exercise has two parts. In **Part A** (about 20 minutes, on your own) you check that you can start Jupyter from the terminal, find your course files and run a notebook. In **Part B** (about 25 minutes, with a partner) you propose a change to your partner's repository with a pull request, and review and merge theirs: the way your group will work on its project. The whole exercise takes about 45 to 50 minutes. You will take a **screenshot after each step** and hand in all the screenshots as **one PDF on Canvas**.
 
 **Due:** at the end of class (11:59 pm the same day at the latest).
 
-You need the `FDS2` folder, the course repository and the `fds2` environment from [in-class exercise 01](tu01_re_GitGitHub_InClass.md), and, for Part B, the repository with `myFirstBranchNotebook.ipynb` that you made in Part 2 of the [pre-class tutorial](tu02_re_GitBranches_PreClass.md). Use the same terminal as in exercise 01 (**Windows: use Git Bash**). Screenshots: `command-shift-4` on Mac, `Windows-shift-S` on Windows.
+You need the `FDS2` folder (with the `data` folder in it) and the `fds2` environment from [in-class exercise 01](tu01_re_GitGitHub_InClass.md), and, for Part B, the repository with `myFirstBranchNotebook.ipynb` that you made in Part 2 of the [pre-class tutorial](tu02_re_GitBranches_PreClass.md). Use the same terminal as in exercise 01 (**Windows: use Git Bash**). Screenshots: `command-shift-4` on Mac, `Windows-shift-S` on Windows.
 
 ---
 
 ## Part A: Jupyter from the terminal (on your own)
 
-### Step 1: Go to your course folder and update it
+### Step 1: Go to your course folder
 
 ```bash
 conda activate fds2
-cd ~/Documents/FDS2/FDS-CourseTwo
-git pull
-cd ..
+cd ~/Documents/FDS2
 ls
 ```
 
-`conda activate fds2` switches on the course environment you created in exercise 01 (your prompt shows `(fds2)`). `git pull` brings in any changes made to the course since you cloned it. After `cd ..` you are back in `FDS2`, and `ls` shows the `FDS-CourseTwo` folder. **Screenshot 1.**
+`conda activate fds2` switches on the course environment you created in exercise 01 (your prompt shows `(fds2)`). `ls` shows the `data` folder and `environment.yml`. **Screenshot 1.**
 
 ### Step 2: Start Jupyter from the terminal
 
@@ -38,13 +36,15 @@ jupyter lab
 
 (`jupyter notebook` also works.) Jupyter opens in your web browser, and the terminal prints a few lines, including an address that starts with `http://localhost:8888`. Leave this terminal open: closing it stops Jupyter. **Screenshot 2: the terminal, showing the address.**
 
-### Step 3: Find the tutorials in Jupyter
+### Step 3: Find your course files in Jupyter
 
-In Jupyter's file browser (left side), double-click `FDS-CourseTwo`, then `tutorials`. Open `tu03_re_PythonVariables_PreClass.ipynb`, the tutorial for our next class. **Screenshot 3: the browser, showing the file list and the open tutorial.**
+Jupyter's file browser (left side) shows the `FDS2` folder, where you started it. Double-click `data` to see the datasets, then double-click one `.csv` file to open it in Jupyter's table viewer. **Screenshot 3: the browser, showing the file list and the open dataset.** Click the folder icon at the top of the file list to go back to `FDS2`.
+
+Each pre-class tutorial opens on Canvas at the end of the class before it. Download it into this `FDS2` folder, and it shows up here, ready to open.
 
 ### Step 4: Make and run a notebook
 
-Go back to the `FDS2` folder in the file browser (click the folder icon at the top of the file list), and create a new notebook (**File → New → Notebook**, Python 3 kernel). Rename it `setup_check.ipynb`. In the first cell, type and run (`shift-return`):
+In the `FDS2` folder, create a new notebook (**File → New → Notebook**, Python 3 kernel). Rename it `setup_check.ipynb`. In the first cell, type and run (`shift-return`):
 
 ```python
 import sys

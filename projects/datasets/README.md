@@ -4,7 +4,7 @@ These folders hold **simulated** datasets for the two group projects. Each one w
 
 They are **suggestions**. Your group can pick one, or propose your own public dataset or simulation (see the [project guidelines](../ProjectGuidelines.md)). Either way, your group writes its own questions in the proposal. The starter questions show what the tutorials make possible, without giving away the answers.
 
-In your proposal, give the dataset's folder link on GitHub as its URL, for example `https://github.com/psychdatascience/FDS-CourseTwo/tree/2027/spring/projects/datasets/<folder>`.
+In your proposal, name the dataset by the title of its Canvas page, for example "Project 1 dataset: <title>".
 
 ## Project 1
 
