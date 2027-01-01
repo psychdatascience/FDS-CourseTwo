@@ -1,6 +1,6 @@
 # Foundations of Psychological Data Science II
 
-> **This repository is private.** It is the source of the Canvas course, for the teaching team. Students get every file (tutorials, in-class exercises, datasets and the environment file) from Canvas, where each one opens at its set time. The Canvas package is built from this repository by `tools/build_canvas.py` in `FDS-CourseTwo-syllabus`. Please don't share links to this repository with students.
+> **This repository is public, but students don't use it.** It is the source of the Canvas course, for the teaching team. Students get every file (tutorials, in-class exercises, datasets and the environment file) from Canvas, where each one opens at its set time. The Canvas package is built from this repository by `tools/build_canvas.py` in `FDS-CourseTwo-syllabus`. Please don't share links to this repository with students.
 
 The second course in data science for psychology students (**FDS-II, PSY 371F**). It starts by reviewing the tools of the first course, then covers data wrangling, reshaping, time series, simulation, inference by resampling, regression and machine learning, and ends with neural networks, AI and learning models, each used on real data. Three more kinds of neural network and an introduction to SQL are available as optional self-study.
 

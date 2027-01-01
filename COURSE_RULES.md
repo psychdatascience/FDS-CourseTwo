@@ -5,8 +5,8 @@ Welcome, and thank you for helping with Foundations of Psychological Data Scienc
 ## The big picture
 
 - **Students learn in a flipped format.** Before each class they work through a **pre-class tutorial**; in class they solve an **in-class exercise**. An optional **reading** for each tutorial gives history, background, extra code examples and help for the exercise.
-- **Everything students use is on Canvas:** tutorials, in-class exercises, readings, datasets, videos, submissions and grades. Each file opens at its set time. The material is kept in the **private** repository `psychdatascience/FDS-CourseTwo`, and the Canvas course is built from it. Please don't share links to the course repositories with students.
-- **All course repositories are private:** the material (`FDS-CourseTwo`), solutions (`FDS-solutions`), the syllabus and Canvas builder (`FDS-CourseTwo-syllabus`), videos and data for Canvas (`FDS-CourseTwo-media`), and the autograder (`FDS-autograder`).
+- **Everything students use is on Canvas:** tutorials, in-class exercises, readings, datasets, videos, submissions and grades. Each file opens at its set time. The material is kept in the repository `psychdatascience/FDS-CourseTwo`, and the Canvas course is built from it. That repository is **public**, but no course material links to it. Please don't share links to the course repositories with students.
+- **The other course repositories are private:** solutions (`FDS-solutions`), the syllabus and Canvas builder (`FDS-CourseTwo-syllabus`), videos and data for Canvas (`FDS-CourseTwo-media`), and the autograder (`FDS-autograder`). Because the material repository is public, solutions and student work never go there.
 
 ## Protecting students
 
