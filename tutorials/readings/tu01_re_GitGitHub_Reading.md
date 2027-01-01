@@ -117,11 +117,11 @@ cat notes.txt               # the file as it is now
 
 ## Getting ready for the in-class exercise
 
-The in-class exercise for Tutorial 01 is a setup check. You use the terminal to look around your computer, connect conda to your terminal, create the course's Python environment, get the course material with `git clone`, and check it with `git status`. You take a screenshot after each step and hand them all in as one PDF. Here is the background that makes those steps make sense.
+The in-class exercise for Tutorial 01 is a setup check. You use the terminal to look around your computer, connect conda to your terminal, create the course's Python environment, download the course files from Canvas into a folder called `FDS2` and unzip the datasets there, and check your own repository (the one you made in the tutorial) with `git status`. You take a screenshot after each step and hand them all in as one PDF. Here is the background that makes those steps make sense.
 
 **Pick the right terminal.** On a Mac, use the **Terminal** app; on Linux, any terminal. On Windows, use **Git Bash**, which is installed with Git for Windows. Windows has other text windows too (the Command Prompt, PowerShell and the Anaconda Prompt), but they speak different command languages: `pwd` and `ls` behave differently or not at all, and options such as `mkdir -p` are not understood. Git Bash speaks the same language (called **bash**) as Mac and Linux terminals, so every command in this course works the same way for everyone.
 
-**Know where you are.** Almost every terminal problem in this class comes from being in the wrong directory. Make `pwd` a reflex before you run `git clone` or any Git command. Paths work like addresses: a path that starts with `/` begins at the root of the file system, a path that starts with `~` begins at your home directory, and a path with neither begins where you are now. `..` means "one level up". For example, this makes a folder for a different project and moves into it:
+**Know where you are.** Almost every terminal problem in this class comes from being in the wrong directory. Make `pwd` a reflex before you unzip files, run `git clone` or any Git command. Paths work like addresses: a path that starts with `/` begins at the root of the file system, a path that starts with `~` begins at your home directory, and a path with neither begins where you are now. `..` means "one level up". For example, this makes a folder for a different project and moves into it:
 
 ```bash
 cd ~/Documents
