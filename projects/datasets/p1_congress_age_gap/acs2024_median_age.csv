@@ -1,0 +1,491 @@
+GEO_ID,NAME,B01002_E001,B01002_M001,B01002_E002,B01002_M002,B01002_E003,B01002_M003
+0100000US,United States,39.2,0.1,38.1,0.2,40.3,0.1
+0400000US01,Alabama,39.6,0.2,38.4,0.3,40.8,0.2
+0400000US02,Alaska,36.3,0.3,35.9,0.4,36.6,0.5
+0400000US04,Arizona,39.4,0.1,38.2,0.2,40.6,0.2
+0400000US05,Arkansas,39.1,0.3,37.8,0.3,40.2,0.3
+0400000US06,California,38.4,0.1,37.5,0.1,39.3,0.1
+0400000US08,Colorado,38.0,0.1,37.3,0.2,38.8,0.2
+0400000US09,Connecticut,41.2,0.2,39.9,0.3,42.6,0.2
+0400000US10,Delaware,42.1,0.3,40.6,0.5,43.3,0.4
+0400000US11,District of Columbia,34.9,0.1,35.0,0.1,34.9,0.1
+0400000US12,Florida,42.7,0.1,41.4,0.2,44.0,0.1
+0400000US13,Georgia,38.0,0.2,36.7,0.2,39.3,0.2
+0400000US15,Hawaii,41.5,0.3,40.1,0.3,42.9,0.2
+0400000US16,Idaho,37.8,0.2,37.1,0.3,38.4,0.3
+0400000US17,Illinois,39.4,0.1,38.4,0.2,40.4,0.2
+0400000US18,Indiana,38.3,0.1,37.1,0.2,39.4,0.2
+0400000US19,Iowa,39.0,0.2,38.1,0.3,39.9,0.3
+0400000US20,Kansas,38.0,0.2,37.1,0.2,39.0,0.3
+0400000US21,Kentucky,39.3,0.2,37.9,0.2,40.5,0.3
+0400000US22,Louisiana,38.7,0.2,37.9,0.3,39.6,0.2
+0400000US23,Maine,44.9,0.2,43.8,0.3,46.1,0.3
+0400000US24,Maryland,39.8,0.2,38.5,0.2,40.9,0.2
+0400000US25,Massachusetts,40.1,0.2,39.1,0.2,41.3,0.2
+0400000US26,Michigan,40.4,0.2,39.2,0.1,41.6,0.1
+0400000US27,Minnesota,39.2,0.1,38.5,0.2,39.9,0.2
+0400000US28,Mississippi,39.3,0.3,38.0,0.4,40.6,0.4
+0400000US29,Missouri,39.4,0.2,38.2,0.2,40.6,0.2
+0400000US30,Montana,41.3,0.3,40.3,0.4,42.3,0.4
+0400000US31,Nebraska,37.4,0.2,36.5,0.3,38.4,0.3
+0400000US32,Nevada,39.5,0.2,38.9,0.3,40.1,0.3
+0400000US33,New Hampshire,43.6,0.2,42.6,0.4,44.8,0.3
+0400000US34,New Jersey,40.1,0.1,38.9,0.2,41.4,0.2
+0400000US35,New Mexico,39.9,0.3,38.4,0.4,41.4,0.4
+0400000US36,New York,40.1,0.2,38.9,0.2,41.3,0.2
+0400000US37,North Carolina,39.4,0.2,38.1,0.1,40.7,0.2
+0400000US38,North Dakota,36.7,0.4,35.9,0.6,37.4,0.5
+0400000US39,Ohio,39.8,0.1,38.6,0.1,41.1,0.2
+0400000US40,Oklahoma,37.4,0.1,36.2,0.2,38.6,0.2
+0400000US41,Oregon,40.8,0.2,39.7,0.3,41.9,0.2
+0400000US42,Pennsylvania,41.2,0.1,40.2,0.2,42.4,0.2
+0400000US44,Rhode Island,41.0,0.3,39.7,0.6,42.5,0.6
+0400000US45,South Carolina,40.7,0.2,38.9,0.3,42.2,0.3
+0400000US46,South Dakota,38.7,0.4,37.7,0.4,39.7,0.5
+0400000US47,Tennessee,39.1,0.2,37.8,0.2,40.3,0.2
+0400000US48,Texas,35.9,0.1,35.1,0.1,36.7,0.1
+0400000US49,Utah,32.5,0.1,32.0,0.2,33.0,0.2
+0400000US50,Vermont,43.9,0.3,43.1,0.5,44.8,0.4
+0400000US51,Virginia,39.4,0.2,38.3,0.2,40.6,0.2
+0400000US53,Washington,38.7,0.2,37.8,0.2,39.5,0.2
+0400000US54,West Virginia,42.9,0.3,41.6,0.4,44.3,0.3
+0400000US55,Wisconsin,40.7,0.2,39.8,0.2,41.5,0.2
+0400000US56,Wyoming,40.2,0.4,39.5,0.4,41.0,0.6
+0400000US72,Puerto Rico,45.4,0.2,43.4,0.3,47.6,0.2
+5001900US0101,"Congressional District 1 (119th Congress), Alabama",41.9,0.6,41.1,0.7,42.6,0.6
+5001900US0102,"Congressional District 2 (119th Congress), Alabama",38.6,0.5,37.4,0.9,39.9,0.9
+5001900US0103,"Congressional District 3 (119th Congress), Alabama",40.2,0.4,39.1,0.5,41.4,0.6
+5001900US0104,"Congressional District 4 (119th Congress), Alabama",40.6,0.8,39.2,0.5,42.1,0.8
+5001900US0105,"Congressional District 5 (119th Congress), Alabama",39.4,0.5,37.9,0.6,40.7,0.5
+5001900US0106,"Congressional District 6 (119th Congress), Alabama",39.3,0.6,38.0,1.0,40.3,0.6
+5001900US0107,"Congressional District 7 (119th Congress), Alabama",37.3,0.6,36.0,0.7,38.6,0.8
+5001900US0200,"Congressional District (at Large) (119th Congress), Alaska",36.3,0.3,35.9,0.4,36.6,0.5
+5001900US0401,"Congressional District 1 (119th Congress), Arizona",43.9,1.0,42.1,1.1,45.4,1.2
+5001900US0402,"Congressional District 2 (119th Congress), Arizona",43.0,0.6,41.8,0.7,44.2,0.7
+5001900US0403,"Congressional District 3 (119th Congress), Arizona",31.6,0.6,31.2,0.7,32.1,0.8
+5001900US0404,"Congressional District 4 (119th Congress), Arizona",36.2,0.9,35.2,0.9,37.4,0.7
+5001900US0405,"Congressional District 5 (119th Congress), Arizona",37.9,0.9,37.1,1.1,38.9,1.0
+5001900US0406,"Congressional District 6 (119th Congress), Arizona",44.1,0.7,41.9,0.9,47.1,1.3
+5001900US0407,"Congressional District 7 (119th Congress), Arizona",34.4,0.7,33.8,0.7,34.8,1.0
+5001900US0408,"Congressional District 8 (119th Congress), Arizona",43.7,1.3,42.4,1.3,44.9,1.7
+5001900US0409,"Congressional District 9 (119th Congress), Arizona",42.2,0.9,40.8,1.1,43.1,0.8
+5001900US0501,"Congressional District 1 (119th Congress), Arkansas",41.0,0.5,39.4,0.6,42.4,0.6
+5001900US0502,"Congressional District 2 (119th Congress), Arkansas",38.7,0.5,37.4,0.5,40.0,0.5
+5001900US0503,"Congressional District 3 (119th Congress), Arkansas",36.1,0.3,35.6,0.4,36.6,0.4
+5001900US0504,"Congressional District 4 (119th Congress), Arkansas",41.3,0.7,40.2,0.9,42.6,0.9
+5001900US0601,"Congressional District 1 (119th Congress), California",39.2,0.4,37.6,0.5,40.6,0.5
+5001900US0602,"Congressional District 2 (119th Congress), California",45.3,0.6,44.3,0.8,46.5,0.6
+5001900US0603,"Congressional District 3 (119th Congress), California",43.3,0.4,42.2,0.7,44.1,0.7
+5001900US0604,"Congressional District 4 (119th Congress), California",39.9,0.7,39.0,0.7,40.8,0.7
+5001900US0605,"Congressional District 5 (119th Congress), California",42.8,0.8,41.9,0.9,43.7,1.0
+5001900US0606,"Congressional District 6 (119th Congress), California",37.2,0.6,36.2,0.6,38.3,0.7
+5001900US0607,"Congressional District 7 (119th Congress), California",38.3,0.6,36.8,0.8,39.5,0.8
+5001900US0608,"Congressional District 8 (119th Congress), California",39.7,0.7,38.4,0.8,40.7,0.7
+5001900US0609,"Congressional District 9 (119th Congress), California",36.7,0.3,35.9,0.4,37.4,0.4
+5001900US0610,"Congressional District 10 (119th Congress), California",41.4,0.5,41.0,0.6,41.9,0.7
+5001900US0611,"Congressional District 11 (119th Congress), California",39.7,0.5,39.6,0.5,39.7,0.7
+5001900US0612,"Congressional District 12 (119th Congress), California",38.6,0.5,38.5,0.7,38.7,0.6
+5001900US0613,"Congressional District 13 (119th Congress), California",32.1,0.5,32.1,0.6,32.2,0.7
+5001900US0614,"Congressional District 14 (119th Congress), California",40.8,0.7,39.8,0.6,42.2,0.9
+5001900US0615,"Congressional District 15 (119th Congress), California",41.6,0.4,40.4,0.7,43.0,0.6
+5001900US0616,"Congressional District 16 (119th Congress), California",40.7,0.7,39.0,0.8,42.4,1.0
+5001900US0617,"Congressional District 17 (119th Congress), California",37.1,0.6,36.8,0.6,37.8,0.8
+5001900US0618,"Congressional District 18 (119th Congress), California",34.9,0.5,34.8,0.6,35.1,0.7
+5001900US0619,"Congressional District 19 (119th Congress), California",42.7,0.8,41.0,1.2,44.3,1.0
+5001900US0620,"Congressional District 20 (119th Congress), California",35.7,0.6,34.9,0.7,36.5,0.8
+5001900US0621,"Congressional District 21 (119th Congress), California",32.3,0.5,31.7,0.7,33.0,0.6
+5001900US0622,"Congressional District 22 (119th Congress), California",31.2,0.5,31.3,0.6,31.2,0.6
+5001900US0623,"Congressional District 23 (119th Congress), California",36.2,0.7,35.5,0.6,37.3,1.0
+5001900US0624,"Congressional District 24 (119th Congress), California",37.3,0.6,36.5,0.6,38.4,1.0
+5001900US0625,"Congressional District 25 (119th Congress), California",37.1,1.0,36.2,1.1,38.2,1.2
+5001900US0626,"Congressional District 26 (119th Congress), California",40.2,0.6,39.0,0.5,41.3,0.8
+5001900US0627,"Congressional District 27 (119th Congress), California",37.8,0.9,36.1,1.0,39.3,1.0
+5001900US0628,"Congressional District 28 (119th Congress), California",42.7,0.7,40.9,1.0,44.4,1.2
+5001900US0629,"Congressional District 29 (119th Congress), California",37.7,0.7,36.8,0.9,38.7,1.0
+5001900US0630,"Congressional District 30 (119th Congress), California",40.3,0.7,40.0,0.8,40.6,0.9
+5001900US0631,"Congressional District 31 (119th Congress), California",40.4,0.8,38.9,0.9,41.7,1.3
+5001900US0632,"Congressional District 32 (119th Congress), California",41.0,0.7,40.1,0.9,41.8,0.9
+5001900US0633,"Congressional District 33 (119th Congress), California",33.9,0.6,32.6,0.8,34.9,0.7
+5001900US0634,"Congressional District 34 (119th Congress), California",36.7,0.6,36.3,0.7,37.4,1.0
+5001900US0635,"Congressional District 35 (119th Congress), California",35.5,0.5,35.3,0.7,35.8,0.6
+5001900US0636,"Congressional District 36 (119th Congress), California",39.3,0.8,39.0,1.3,39.4,0.9
+5001900US0637,"Congressional District 37 (119th Congress), California",35.3,0.8,35.4,0.8,35.2,1.1
+5001900US0638,"Congressional District 38 (119th Congress), California",41.1,0.9,40.3,1.0,42.1,1.2
+5001900US0639,"Congressional District 39 (119th Congress), California",34.1,0.6,33.3,0.7,35.0,0.8
+5001900US0640,"Congressional District 40 (119th Congress), California",42.7,0.9,41.4,0.9,44.2,1.3
+5001900US0641,"Congressional District 41 (119th Congress), California",41.4,1.0,40.9,1.3,42.0,1.0
+5001900US0642,"Congressional District 42 (119th Congress), California",36.4,0.8,35.8,1.0,37.0,1.1
+5001900US0643,"Congressional District 43 (119th Congress), California",36.8,0.8,35.6,0.9,38.1,1.3
+5001900US0644,"Congressional District 44 (119th Congress), California",38.7,0.6,37.6,1.0,39.9,1.2
+5001900US0645,"Congressional District 45 (119th Congress), California",42.2,1.0,41.5,0.8,43.1,1.4
+5001900US0646,"Congressional District 46 (119th Congress), California",35.3,0.6,34.6,0.6,36.2,1.2
+5001900US0647,"Congressional District 47 (119th Congress), California",39.1,0.8,38.7,1.2,39.4,0.9
+5001900US0648,"Congressional District 48 (119th Congress), California",39.2,1.1,38.8,1.0,39.7,1.4
+5001900US0649,"Congressional District 49 (119th Congress), California",42.3,1.0,39.7,1.2,44.8,1.1
+5001900US0650,"Congressional District 50 (119th Congress), California",37.9,0.7,37.1,0.9,38.8,1.0
+5001900US0651,"Congressional District 51 (119th Congress), California",36.5,0.8,35.9,0.8,37.1,0.8
+5001900US0652,"Congressional District 52 (119th Congress), California",36.7,0.8,35.6,0.8,37.9,0.8
+5001900US0801,"Congressional District 1 (119th Congress), Colorado",35.4,0.2,35.4,0.2,35.5,0.2
+5001900US0802,"Congressional District 2 (119th Congress), Colorado",38.3,0.7,37.5,1.0,39.3,0.8
+5001900US0803,"Congressional District 3 (119th Congress), Colorado",42.9,0.6,41.7,0.9,44.0,0.7
+5001900US0804,"Congressional District 4 (119th Congress), Colorado",39.4,0.6,38.7,0.7,40.0,0.9
+5001900US0805,"Congressional District 5 (119th Congress), Colorado",35.4,0.1,34.3,0.2,36.7,0.3
+5001900US0806,"Congressional District 6 (119th Congress), Colorado",37.6,0.5,36.8,0.5,38.6,0.8
+5001900US0807,"Congressional District 7 (119th Congress), Colorado",41.1,0.5,40.2,0.6,42.1,0.7
+5001900US0808,"Congressional District 8 (119th Congress), Colorado",35.8,0.4,35.3,0.5,36.4,0.6
+5001900US0901,"Congressional District 1 (119th Congress), Connecticut",40.1,0.7,38.8,0.9,41.5,0.9
+5001900US0902,"Congressional District 2 (119th Congress), Connecticut",43.2,0.6,42.0,0.7,44.4,0.6
+5001900US0903,"Congressional District 3 (119th Congress), Connecticut",40.2,0.7,39.0,0.9,41.6,0.9
+5001900US0904,"Congressional District 4 (119th Congress), Connecticut",39.9,0.5,39.4,0.7,40.3,0.6
+5001900US0905,"Congressional District 5 (119th Congress), Connecticut",43.1,0.9,40.7,1.2,45.3,1.4
+5001900US1000,"Congressional District (at Large) (119th Congress), Delaware",42.1,0.3,40.6,0.5,43.3,0.4
+5001900US1198,"Delegate District (at Large) (119th Congress), District of Columbia",34.9,0.1,35.0,0.1,34.9,0.1
+5001900US1201,"Congressional District 1 (119th Congress), Florida",39.0,0.5,37.4,0.5,40.5,0.6
+5001900US1202,"Congressional District 2 (119th Congress), Florida",39.0,0.6,37.6,0.4,40.4,0.6
+5001900US1203,"Congressional District 3 (119th Congress), Florida",40.6,0.7,39.1,0.9,42.1,0.9
+5001900US1204,"Congressional District 4 (119th Congress), Florida",39.6,0.6,38.7,1.0,40.3,1.0
+5001900US1205,"Congressional District 5 (119th Congress), Florida",39.5,0.6,38.5,1.1,40.3,1.0
+5001900US1206,"Congressional District 6 (119th Congress), Florida",48.7,1.2,47.4,1.3,49.9,1.1
+5001900US1207,"Congressional District 7 (119th Congress), Florida",42.0,0.6,40.5,0.8,43.5,0.8
+5001900US1208,"Congressional District 8 (119th Congress), Florida",48.0,0.2,46.0,0.3,50.1,0.2
+5001900US1209,"Congressional District 9 (119th Congress), Florida",37.4,0.7,37.3,0.8,37.5,1.1
+5001900US1210,"Congressional District 10 (119th Congress), Florida",35.9,0.6,35.1,0.8,36.7,0.8
+5001900US1211,"Congressional District 11 (119th Congress), Florida",45.6,1.1,44.1,1.0,47.3,1.1
+5001900US1212,"Congressional District 12 (119th Congress), Florida",46.5,0.7,45.1,0.6,47.6,0.6
+5001900US1213,"Congressional District 13 (119th Congress), Florida",51.0,0.6,49.5,0.7,52.4,0.8
+5001900US1214,"Congressional District 14 (119th Congress), Florida",39.0,0.9,37.8,0.9,40.1,1.0
+5001900US1215,"Congressional District 15 (119th Congress), Florida",39.1,0.8,38.6,0.9,39.5,0.9
+5001900US1216,"Congressional District 16 (119th Congress), Florida",43.9,1.0,42.4,1.1,45.5,1.2
+5001900US1217,"Congressional District 17 (119th Congress), Florida",54.7,0.6,53.2,0.8,56.1,0.7
+5001900US1218,"Congressional District 18 (119th Congress), Florida",41.2,0.7,39.6,0.9,43.0,0.6
+5001900US1219,"Congressional District 19 (119th Congress), Florida",53.7,0.8,52.6,1.0,54.8,0.9
+5001900US1220,"Congressional District 20 (119th Congress), Florida",40.0,0.8,39.4,0.9,40.6,1.0
+5001900US1221,"Congressional District 21 (119th Congress), Florida",48.6,0.9,46.8,1.4,50.0,0.9
+5001900US1222,"Congressional District 22 (119th Congress), Florida",45.9,0.8,44.2,1.1,47.8,1.2
+5001900US1223,"Congressional District 23 (119th Congress), Florida",44.9,0.9,43.5,1.3,46.2,1.4
+5001900US1224,"Congressional District 24 (119th Congress), Florida",39.4,0.8,37.8,0.9,41.0,1.0
+5001900US1225,"Congressional District 25 (119th Congress), Florida",40.7,1.1,39.4,0.9,41.6,0.8
+5001900US1226,"Congressional District 26 (119th Congress), Florida",42.7,0.9,41.1,0.8,44.7,1.4
+5001900US1227,"Congressional District 27 (119th Congress), Florida",41.9,0.8,40.8,1.0,43.3,1.2
+5001900US1228,"Congressional District 28 (119th Congress), Florida",41.0,0.8,39.9,1.0,42.0,1.2
+5001900US1301,"Congressional District 1 (119th Congress), Georgia",37.6,0.5,35.8,0.5,39.5,0.8
+5001900US1302,"Congressional District 2 (119th Congress), Georgia",38.2,0.7,36.1,0.6,40.9,0.9
+5001900US1303,"Congressional District 3 (119th Congress), Georgia",40.0,0.5,39.2,0.8,41.1,1.0
+5001900US1304,"Congressional District 4 (119th Congress), Georgia",36.7,0.7,35.3,0.5,38.0,0.8
+5001900US1305,"Congressional District 5 (119th Congress), Georgia",34.7,0.5,34.4,0.6,34.9,0.7
+5001900US1306,"Congressional District 6 (119th Congress), Georgia",36.4,0.6,35.1,0.9,38.1,0.8
+5001900US1307,"Congressional District 7 (119th Congress), Georgia",40.2,0.5,39.6,0.7,40.7,0.7
+5001900US1308,"Congressional District 8 (119th Congress), Georgia",37.3,0.7,36.2,0.7,38.3,0.8
+5001900US1309,"Congressional District 9 (119th Congress), Georgia",40.0,0.8,39.1,0.8,40.9,0.9
+5001900US1310,"Congressional District 10 (119th Congress), Georgia",38.2,0.5,36.7,0.8,39.3,0.8
+5001900US1311,"Congressional District 11 (119th Congress), Georgia",39.9,0.6,39.2,0.8,40.6,0.7
+5001900US1312,"Congressional District 12 (119th Congress), Georgia",37.6,0.5,35.8,0.4,39.8,0.6
+5001900US1313,"Congressional District 13 (119th Congress), Georgia",37.2,0.7,35.1,0.9,38.8,0.9
+5001900US1314,"Congressional District 14 (119th Congress), Georgia",39.3,0.5,38.1,0.7,40.6,0.8
+5001900US1501,"Congressional District 1 (119th Congress), Hawaii",42.0,0.7,40.0,0.5,43.8,0.7
+5001900US1502,"Congressional District 2 (119th Congress), Hawaii",41.2,0.7,40.2,0.6,42.3,0.6
+5001900US1601,"Congressional District 1 (119th Congress), Idaho",39.4,0.4,38.4,0.4,40.5,0.6
+5001900US1602,"Congressional District 2 (119th Congress), Idaho",36.0,0.4,35.7,0.5,36.3,0.6
+5001900US1701,"Congressional District 1 (119th Congress), Illinois",39.8,1.1,37.4,1.1,41.7,1.5
+5001900US1702,"Congressional District 2 (119th Congress), Illinois",40.3,1.1,38.5,1.7,41.6,1.4
+5001900US1703,"Congressional District 3 (119th Congress), Illinois",37.4,0.8,36.3,0.9,38.4,0.9
+5001900US1704,"Congressional District 4 (119th Congress), Illinois",38.1,0.6,38.0,0.9,38.2,0.8
+5001900US1705,"Congressional District 5 (119th Congress), Illinois",37.4,0.7,37.1,0.7,37.8,0.9
+5001900US1706,"Congressional District 6 (119th Congress), Illinois",41.3,0.9,40.0,0.9,43.1,1.3
+5001900US1707,"Congressional District 7 (119th Congress), Illinois",34.5,0.6,34.2,0.7,34.8,0.9
+5001900US1708,"Congressional District 8 (119th Congress), Illinois",40.3,0.8,39.4,0.8,41.3,1.1
+5001900US1709,"Congressional District 9 (119th Congress), Illinois",41.3,0.9,39.8,1.1,42.3,0.8
+5001900US1710,"Congressional District 10 (119th Congress), Illinois",40.1,0.6,39.3,0.6,41.2,1.1
+5001900US1711,"Congressional District 11 (119th Congress), Illinois",39.6,1.0,38.0,1.0,41.3,1.0
+5001900US1712,"Congressional District 12 (119th Congress), Illinois",42.0,0.4,41.0,0.4,43.1,0.6
+5001900US1713,"Congressional District 13 (119th Congress), Illinois",37.2,0.6,36.1,0.5,38.4,0.8
+5001900US1714,"Congressional District 14 (119th Congress), Illinois",38.4,0.6,37.9,0.8,38.8,0.7
+5001900US1715,"Congressional District 15 (119th Congress), Illinois",43.6,0.5,42.5,0.6,44.8,0.7
+5001900US1716,"Congressional District 16 (119th Congress), Illinois",42.2,0.7,41.0,0.8,43.2,0.8
+5001900US1717,"Congressional District 17 (119th Congress), Illinois",38.4,0.6,37.2,0.6,39.7,0.7
+5001900US1801,"Congressional District 1 (119th Congress), Indiana",40.7,0.5,39.4,0.5,42.0,0.5
+5001900US1802,"Congressional District 2 (119th Congress), Indiana",37.7,0.4,36.7,0.6,38.7,0.5
+5001900US1803,"Congressional District 3 (119th Congress), Indiana",37.8,0.4,36.5,0.5,39.1,0.5
+5001900US1804,"Congressional District 4 (119th Congress), Indiana",37.4,0.3,36.2,0.5,38.5,0.5
+5001900US1805,"Congressional District 5 (119th Congress), Indiana",39.4,0.4,38.3,0.5,40.6,0.4
+5001900US1806,"Congressional District 6 (119th Congress), Indiana",38.1,0.6,36.7,0.6,39.5,0.6
+5001900US1807,"Congressional District 7 (119th Congress), Indiana",34.5,0.4,33.6,0.6,35.3,0.8
+5001900US1808,"Congressional District 8 (119th Congress), Indiana",40.0,0.4,39.1,0.5,40.9,0.6
+5001900US1809,"Congressional District 9 (119th Congress), Indiana",39.3,0.5,38.3,0.5,40.4,0.4
+5001900US1901,"Congressional District 1 (119th Congress), Iowa",39.6,0.4,38.8,0.5,40.5,0.5
+5001900US1902,"Congressional District 2 (119th Congress), Iowa",40.4,0.3,39.7,0.5,41.1,0.5
+5001900US1903,"Congressional District 3 (119th Congress), Iowa",37.2,0.3,36.5,0.4,37.9,0.4
+5001900US1904,"Congressional District 4 (119th Congress), Iowa",39.0,0.4,37.5,0.7,40.5,0.5
+5001900US2001,"Congressional District 1 (119th Congress), Kansas",36.5,0.3,35.5,0.5,37.7,0.6
+5001900US2002,"Congressional District 2 (119th Congress), Kansas",38.2,0.5,37.3,0.5,39.2,0.5
+5001900US2003,"Congressional District 3 (119th Congress), Kansas",39.4,0.4,38.7,0.5,40.1,0.4
+5001900US2004,"Congressional District 4 (119th Congress), Kansas",37.8,0.3,36.8,0.3,38.6,0.5
+5001900US2101,"Congressional District 1 (119th Congress), Kentucky",40.2,0.5,38.7,0.8,41.5,0.7
+5001900US2102,"Congressional District 2 (119th Congress), Kentucky",39.1,0.5,37.4,0.6,40.8,0.6
+5001900US2103,"Congressional District 3 (119th Congress), Kentucky",38.3,0.3,37.1,0.4,39.4,0.4
+5001900US2104,"Congressional District 4 (119th Congress), Kentucky",39.7,0.4,38.2,0.5,41.1,0.6
+5001900US2105,"Congressional District 5 (119th Congress), Kentucky",41.7,0.5,39.9,0.7,43.3,0.6
+5001900US2106,"Congressional District 6 (119th Congress), Kentucky",37.2,0.4,36.3,0.5,38.0,0.6
+5001900US2201,"Congressional District 1 (119th Congress), Louisiana",39.9,0.6,39.1,0.8,40.7,0.8
+5001900US2202,"Congressional District 2 (119th Congress), Louisiana",39.6,0.6,38.9,0.7,40.3,0.9
+5001900US2203,"Congressional District 3 (119th Congress), Louisiana",38.7,0.5,38.1,0.7,39.4,0.7
+5001900US2204,"Congressional District 4 (119th Congress), Louisiana",39.2,0.7,38.4,0.6,40.1,0.9
+5001900US2205,"Congressional District 5 (119th Congress), Louisiana",38.1,0.8,37.6,1.2,38.5,0.8
+5001900US2206,"Congressional District 6 (119th Congress), Louisiana",36.5,0.8,34.6,0.8,38.4,0.7
+5001900US2301,"Congressional District 1 (119th Congress), Maine",44.3,0.3,43.0,0.4,45.8,0.4
+5001900US2302,"Congressional District 2 (119th Congress), Maine",45.5,0.3,44.6,0.4,46.4,0.6
+5001900US2401,"Congressional District 1 (119th Congress), Maryland",42.0,0.5,41.2,0.7,43.0,0.7
+5001900US2402,"Congressional District 2 (119th Congress), Maryland",40.3,0.5,39.0,0.9,40.9,0.7
+5001900US2403,"Congressional District 3 (119th Congress), Maryland",40.5,0.4,39.3,0.5,41.6,0.6
+5001900US2404,"Congressional District 4 (119th Congress), Maryland",37.2,0.5,35.8,0.6,38.7,1.0
+5001900US2405,"Congressional District 5 (119th Congress), Maryland",40.5,0.6,39.2,0.8,41.6,0.8
+5001900US2406,"Congressional District 6 (119th Congress), Maryland",39.6,0.6,38.3,0.6,40.9,0.7
+5001900US2407,"Congressional District 7 (119th Congress), Maryland",37.0,0.4,35.5,0.6,38.0,0.6
+5001900US2408,"Congressional District 8 (119th Congress), Maryland",41.7,0.5,40.5,1.0,42.4,0.5
+5001900US2501,"Congressional District 1 (119th Congress), Massachusetts",41.5,0.5,40.7,0.5,42.2,0.7
+5001900US2502,"Congressional District 2 (119th Congress), Massachusetts",40.7,0.8,39.0,0.8,42.4,0.8
+5001900US2503,"Congressional District 3 (119th Congress), Massachusetts",39.8,0.7,38.6,0.8,41.0,1.2
+5001900US2504,"Congressional District 4 (119th Congress), Massachusetts",41.8,0.7,41.1,0.9,42.5,0.8
+5001900US2505,"Congressional District 5 (119th Congress), Massachusetts",38.8,0.8,38.3,0.9,39.3,0.9
+5001900US2506,"Congressional District 6 (119th Congress), Massachusetts",42.2,0.7,40.6,0.7,44.0,0.8
+5001900US2507,"Congressional District 7 (119th Congress), Massachusetts",32.5,0.5,31.8,0.5,33.1,0.6
+5001900US2508,"Congressional District 8 (119th Congress), Massachusetts",39.6,0.6,38.6,0.8,40.6,0.9
+5001900US2509,"Congressional District 9 (119th Congress), Massachusetts",46.7,0.6,45.1,1.0,48.5,1.1
+5001900US2601,"Congressional District 1 (119th Congress), Michigan",47.4,0.3,45.8,0.3,48.9,0.4
+5001900US2602,"Congressional District 2 (119th Congress), Michigan",42.2,0.6,41.4,0.6,43.1,0.8
+5001900US2603,"Congressional District 3 (119th Congress), Michigan",36.5,0.4,35.7,0.5,37.3,0.5
+5001900US2604,"Congressional District 4 (119th Congress), Michigan",37.7,0.6,36.7,0.6,38.6,0.7
+5001900US2605,"Congressional District 5 (119th Congress), Michigan",42.4,0.5,41.5,0.5,43.3,0.7
+5001900US2606,"Congressional District 6 (119th Congress), Michigan",39.7,0.7,38.7,0.7,40.6,0.6
+5001900US2607,"Congressional District 7 (119th Congress), Michigan",39.2,0.4,37.7,0.4,40.8,0.6
+5001900US2608,"Congressional District 8 (119th Congress), Michigan",41.5,0.4,39.8,0.5,43.4,0.4
+5001900US2609,"Congressional District 9 (119th Congress), Michigan",43.5,0.8,42.2,1.0,44.6,0.8
+5001900US2610,"Congressional District 10 (119th Congress), Michigan",41.3,0.6,40.2,0.6,42.5,0.7
+5001900US2611,"Congressional District 11 (119th Congress), Michigan",40.5,0.7,39.4,0.6,41.9,0.9
+5001900US2612,"Congressional District 12 (119th Congress), Michigan",38.7,1.0,36.3,1.0,41.4,1.5
+5001900US2613,"Congressional District 13 (119th Congress), Michigan",35.9,0.6,34.8,0.9,37.2,0.8
+5001900US2701,"Congressional District 1 (119th Congress), Minnesota",39.6,0.4,39.1,0.5,40.2,0.5
+5001900US2702,"Congressional District 2 (119th Congress), Minnesota",38.6,0.4,37.9,0.4,39.3,0.5
+5001900US2703,"Congressional District 3 (119th Congress), Minnesota",40.6,0.9,39.5,0.6,42.0,1.0
+5001900US2704,"Congressional District 4 (119th Congress), Minnesota",37.7,0.3,36.6,0.4,38.8,0.4
+5001900US2705,"Congressional District 5 (119th Congress), Minnesota",35.2,0.5,35.0,0.6,35.5,0.6
+5001900US2706,"Congressional District 6 (119th Congress), Minnesota",38.6,0.4,38.0,0.5,39.1,0.5
+5001900US2707,"Congressional District 7 (119th Congress), Minnesota",41.3,0.4,40.7,0.4,42.1,0.5
+5001900US2708,"Congressional District 8 (119th Congress), Minnesota",43.1,0.4,42.2,0.4,44.0,0.5
+5001900US2801,"Congressional District 1 (119th Congress), Mississippi",38.5,0.5,37.3,0.8,39.4,1.1
+5001900US2802,"Congressional District 2 (119th Congress), Mississippi",40.7,0.7,39.0,1.0,41.7,0.7
+5001900US2803,"Congressional District 3 (119th Congress), Mississippi",39.1,0.6,37.4,1.0,40.6,0.8
+5001900US2804,"Congressional District 4 (119th Congress), Mississippi",39.3,0.4,38.0,0.6,40.5,0.5
+5001900US2901,"Congressional District 1 (119th Congress), Missouri",37.5,0.4,36.0,0.5,38.9,0.7
+5001900US2902,"Congressional District 2 (119th Congress), Missouri",42.1,0.6,41.0,0.7,43.1,0.7
+5001900US2903,"Congressional District 3 (119th Congress), Missouri",39.7,0.5,39.0,0.5,40.6,0.8
+5001900US2904,"Congressional District 4 (119th Congress), Missouri",39.3,0.7,37.6,1.0,41.0,0.7
+5001900US2905,"Congressional District 5 (119th Congress), Missouri",37.4,0.5,36.5,0.6,38.2,0.6
+5001900US2906,"Congressional District 6 (119th Congress), Missouri",40.2,0.4,39.1,0.5,41.2,0.6
+5001900US2907,"Congressional District 7 (119th Congress), Missouri",38.3,0.5,37.2,0.4,39.8,0.6
+5001900US2908,"Congressional District 8 (119th Congress), Missouri",40.2,0.3,39.0,0.5,41.7,0.6
+5001900US3001,"Congressional District 1 (119th Congress), Montana",41.2,0.4,40.2,0.6,42.0,0.6
+5001900US3002,"Congressional District 2 (119th Congress), Montana",41.5,0.4,40.4,0.6,42.5,0.6
+5001900US3101,"Congressional District 1 (119th Congress), Nebraska",35.9,0.4,34.9,0.5,36.9,0.6
+5001900US3102,"Congressional District 2 (119th Congress), Nebraska",35.9,0.3,35.3,0.3,36.6,0.4
+5001900US3103,"Congressional District 3 (119th Congress), Nebraska",40.9,0.6,39.7,0.6,42.3,0.5
+5001900US3201,"Congressional District 1 (119th Congress), Nevada",39.3,0.9,39.1,1.1,39.4,1.0
+5001900US3202,"Congressional District 2 (119th Congress), Nevada",40.2,0.4,39.3,0.4,41.2,0.4
+5001900US3203,"Congressional District 3 (119th Congress), Nevada",41.4,0.8,40.7,0.7,42.2,1.1
+5001900US3204,"Congressional District 4 (119th Congress), Nevada",36.7,0.7,35.8,0.9,37.4,1.0
+5001900US3301,"Congressional District 1 (119th Congress), New Hampshire",43.4,0.5,42.5,0.6,44.6,0.7
+5001900US3302,"Congressional District 2 (119th Congress), New Hampshire",43.8,0.5,42.8,0.9,45.1,1.0
+5001900US3401,"Congressional District 1 (119th Congress), New Jersey",39.2,0.4,38.0,0.5,40.7,0.6
+5001900US3402,"Congressional District 2 (119th Congress), New Jersey",43.6,0.6,41.6,0.8,45.1,0.6
+5001900US3403,"Congressional District 3 (119th Congress), New Jersey",42.0,0.6,40.9,0.6,43.4,0.6
+5001900US3404,"Congressional District 4 (119th Congress), New Jersey",40.5,0.7,38.4,0.8,42.8,1.0
+5001900US3405,"Congressional District 5 (119th Congress), New Jersey",43.2,0.6,42.0,0.9,44.0,0.7
+5001900US3406,"Congressional District 6 (119th Congress), New Jersey",39.0,0.7,38.3,0.7,39.9,1.1
+5001900US3407,"Congressional District 7 (119th Congress), New Jersey",43.6,0.5,42.3,0.8,45.0,0.7
+5001900US3408,"Congressional District 8 (119th Congress), New Jersey",35.2,0.4,35.0,0.5,35.4,0.5
+5001900US3409,"Congressional District 9 (119th Congress), New Jersey",38.8,0.7,37.5,0.8,40.5,0.9
+5001900US3410,"Congressional District 10 (119th Congress), New Jersey",37.3,0.8,35.5,0.8,39.0,1.1
+5001900US3411,"Congressional District 11 (119th Congress), New Jersey",41.5,0.6,40.7,0.7,42.3,0.7
+5001900US3412,"Congressional District 12 (119th Congress), New Jersey",39.4,0.7,38.4,0.9,40.5,0.8
+5001900US3501,"Congressional District 1 (119th Congress), New Mexico",41.3,0.7,40.0,0.8,42.8,0.9
+5001900US3502,"Congressional District 2 (119th Congress), New Mexico",38.0,0.7,37.0,0.8,39.6,1.0
+5001900US3503,"Congressional District 3 (119th Congress), New Mexico",40.2,0.6,38.6,0.6,41.9,0.9
+5001900US3601,"Congressional District 1 (119th Congress), New York",43.5,1.0,41.4,1.3,45.2,1.0
+5001900US3602,"Congressional District 2 (119th Congress), New York",39.7,0.7,38.5,0.9,40.9,1.1
+5001900US3603,"Congressional District 3 (119th Congress), New York",45.1,0.9,43.2,0.9,46.9,1.4
+5001900US3604,"Congressional District 4 (119th Congress), New York",41.4,0.7,40.3,0.9,42.5,0.6
+5001900US3605,"Congressional District 5 (119th Congress), New York",41.6,0.7,39.3,0.8,44.0,0.9
+5001900US3606,"Congressional District 6 (119th Congress), New York",44.2,1.0,43.3,1.5,44.7,1.0
+5001900US3607,"Congressional District 7 (119th Congress), New York",34.2,0.5,33.8,0.7,34.5,0.7
+5001900US3608,"Congressional District 8 (119th Congress), New York",39.9,0.9,38.6,1.0,40.9,1.2
+5001900US3609,"Congressional District 9 (119th Congress), New York",38.0,0.9,35.8,0.8,40.2,1.1
+5001900US3610,"Congressional District 10 (119th Congress), New York",35.4,0.6,34.8,0.8,36.1,1.0
+5001900US3611,"Congressional District 11 (119th Congress), New York",41.0,0.7,39.6,0.7,42.5,0.7
+5001900US3612,"Congressional District 12 (119th Congress), New York",39.5,0.7,39.9,0.9,39.1,0.9
+5001900US3613,"Congressional District 13 (119th Congress), New York",39.0,0.8,37.9,1.0,40.2,1.8
+5001900US3614,"Congressional District 14 (119th Congress), New York",36.6,0.8,36.4,0.9,36.7,1.1
+5001900US3615,"Congressional District 15 (119th Congress), New York",35.5,0.8,33.7,1.2,37.4,1.0
+5001900US3616,"Congressional District 16 (119th Congress), New York",41.6,0.6,39.9,0.8,43.4,0.7
+5001900US3617,"Congressional District 17 (119th Congress), New York",39.8,0.7,39.0,0.7,41.0,0.8
+5001900US3618,"Congressional District 18 (119th Congress), New York",39.8,0.4,38.9,0.6,40.8,0.7
+5001900US3619,"Congressional District 19 (119th Congress), New York",42.5,0.4,41.7,0.5,43.4,0.6
+5001900US3620,"Congressional District 20 (119th Congress), New York",39.3,0.5,38.5,0.7,40.3,0.7
+5001900US3621,"Congressional District 21 (119th Congress), New York",43.0,0.5,41.8,0.5,44.6,0.6
+5001900US3622,"Congressional District 22 (119th Congress), New York",40.5,0.4,39.4,0.8,41.4,0.6
+5001900US3623,"Congressional District 23 (119th Congress), New York",43.2,0.5,41.9,0.5,44.5,0.8
+5001900US3624,"Congressional District 24 (119th Congress), New York",43.1,0.4,41.5,0.7,44.6,0.6
+5001900US3625,"Congressional District 25 (119th Congress), New York",40.1,0.4,38.6,0.4,41.6,0.4
+5001900US3626,"Congressional District 26 (119th Congress), New York",40.0,0.5,38.6,0.9,40.9,0.6
+5001900US3701,"Congressional District 1 (119th Congress), North Carolina",41.9,0.6,40.3,0.7,43.4,0.6
+5001900US3702,"Congressional District 2 (119th Congress), North Carolina",36.5,0.5,35.8,0.7,37.3,0.5
+5001900US3703,"Congressional District 3 (119th Congress), North Carolina",36.5,0.5,33.5,0.6,39.7,0.5
+5001900US3704,"Congressional District 4 (119th Congress), North Carolina",38.0,0.5,37.4,0.7,38.5,0.6
+5001900US3705,"Congressional District 5 (119th Congress), North Carolina",41.8,0.6,41.2,0.9,42.4,0.7
+5001900US3706,"Congressional District 6 (119th Congress), North Carolina",39.3,0.8,38.4,1.0,40.5,0.8
+5001900US3707,"Congressional District 7 (119th Congress), North Carolina",42.1,0.5,40.7,0.9,43.6,0.6
+5001900US3708,"Congressional District 8 (119th Congress), North Carolina",40.6,0.5,39.7,0.6,41.7,0.8
+5001900US3709,"Congressional District 9 (119th Congress), North Carolina",38.2,0.6,35.5,0.8,40.4,0.7
+5001900US3710,"Congressional District 10 (119th Congress), North Carolina",41.2,0.7,39.5,0.8,42.7,0.7
+5001900US3711,"Congressional District 11 (119th Congress), North Carolina",45.4,0.4,43.6,0.6,47.4,0.5
+5001900US3712,"Congressional District 12 (119th Congress), North Carolina",33.5,0.4,32.5,0.7,34.5,0.4
+5001900US3713,"Congressional District 13 (119th Congress), North Carolina",39.2,0.6,38.5,0.6,39.9,0.8
+5001900US3714,"Congressional District 14 (119th Congress), North Carolina",40.5,0.6,38.8,0.7,42.2,0.7
+5001900US3800,"Congressional District (at Large) (119th Congress), North Dakota",36.7,0.4,35.9,0.6,37.4,0.5
+5001900US3901,"Congressional District 1 (119th Congress), Ohio",36.6,0.5,35.2,0.5,38.1,0.5
+5001900US3902,"Congressional District 2 (119th Congress), Ohio",41.1,0.4,39.8,0.6,42.2,0.4
+5001900US3903,"Congressional District 3 (119th Congress), Ohio",34.8,0.6,33.8,0.6,35.8,0.6
+5001900US3904,"Congressional District 4 (119th Congress), Ohio",40.5,0.4,39.6,0.4,41.5,0.4
+5001900US3905,"Congressional District 5 (119th Congress), Ohio",40.7,0.3,39.8,0.4,41.7,0.4
+5001900US3906,"Congressional District 6 (119th Congress), Ohio",44.2,0.5,42.8,0.6,46.0,0.7
+5001900US3907,"Congressional District 7 (119th Congress), Ohio",42.7,0.7,41.1,0.8,44.3,0.6
+5001900US3908,"Congressional District 8 (119th Congress), Ohio",39.7,0.6,38.6,0.9,40.6,0.9
+5001900US3909,"Congressional District 9 (119th Congress), Ohio",40.7,0.4,39.2,0.5,42.6,0.4
+5001900US3910,"Congressional District 10 (119th Congress), Ohio",38.7,0.5,37.3,0.5,40.2,0.6
+5001900US3911,"Congressional District 11 (119th Congress), Ohio",38.8,0.6,37.1,0.7,40.4,0.8
+5001900US3912,"Congressional District 12 (119th Congress), Ohio",39.8,0.3,38.8,0.5,41.0,0.6
+5001900US3913,"Congressional District 13 (119th Congress), Ohio",41.0,0.5,39.5,0.5,42.2,0.6
+5001900US3914,"Congressional District 14 (119th Congress), Ohio",43.2,0.3,41.9,0.6,44.3,0.4
+5001900US3915,"Congressional District 15 (119th Congress), Ohio",37.6,0.7,36.9,1.0,38.2,0.7
+5001900US4001,"Congressional District 1 (119th Congress), Oklahoma",37.1,0.3,35.8,0.3,38.2,0.3
+5001900US4002,"Congressional District 2 (119th Congress), Oklahoma",39.7,0.4,38.3,0.5,41.1,0.5
+5001900US4003,"Congressional District 3 (119th Congress), Oklahoma",36.1,0.5,35.0,0.5,37.3,0.8
+5001900US4004,"Congressional District 4 (119th Congress), Oklahoma",36.7,0.4,35.5,0.4,38.0,0.4
+5001900US4005,"Congressional District 5 (119th Congress), Oklahoma",37.7,0.5,36.7,0.5,38.5,0.6
+5001900US4101,"Congressional District 1 (119th Congress), Oregon",39.7,0.6,39.3,0.6,40.2,1.0
+5001900US4102,"Congressional District 2 (119th Congress), Oregon",43.1,0.5,41.7,0.7,44.6,0.7
+5001900US4103,"Congressional District 3 (119th Congress), Oregon",38.9,0.6,38.3,0.6,39.7,0.7
+5001900US4104,"Congressional District 4 (119th Congress), Oregon",42.6,0.4,40.9,0.6,44.4,0.5
+5001900US4105,"Congressional District 5 (119th Congress), Oregon",42.3,0.6,41.3,0.7,43.2,0.7
+5001900US4106,"Congressional District 6 (119th Congress), Oregon",38.8,0.9,37.6,0.7,40.0,0.8
+5001900US4201,"Congressional District 1 (119th Congress), Pennsylvania",44.2,0.4,43.0,0.5,45.4,0.6
+5001900US4202,"Congressional District 2 (119th Congress), Pennsylvania",37.1,0.7,36.1,1.1,37.7,0.8
+5001900US4203,"Congressional District 3 (119th Congress), Pennsylvania",34.4,0.6,33.1,0.6,36.0,0.9
+5001900US4204,"Congressional District 4 (119th Congress), Pennsylvania",41.9,0.5,40.6,0.6,43.1,0.7
+5001900US4205,"Congressional District 5 (119th Congress), Pennsylvania",39.0,0.5,38.0,0.6,39.9,0.5
+5001900US4206,"Congressional District 6 (119th Congress), Pennsylvania",40.3,0.5,39.7,0.6,41.0,0.6
+5001900US4207,"Congressional District 7 (119th Congress), Pennsylvania",41.3,0.4,40.3,0.5,42.3,0.4
+5001900US4208,"Congressional District 8 (119th Congress), Pennsylvania",43.1,0.3,42.0,0.5,44.3,0.4
+5001900US4209,"Congressional District 9 (119th Congress), Pennsylvania",42.9,0.5,42.1,0.6,43.8,0.7
+5001900US4210,"Congressional District 10 (119th Congress), Pennsylvania",40.3,0.6,39.5,0.8,41.3,0.6
+5001900US4211,"Congressional District 11 (119th Congress), Pennsylvania",40.6,0.5,39.2,0.8,41.8,0.6
+5001900US4212,"Congressional District 12 (119th Congress), Pennsylvania",40.5,0.9,39.7,0.9,41.4,1.1
+5001900US4213,"Congressional District 13 (119th Congress), Pennsylvania",43.7,0.3,42.4,0.5,45.1,0.4
+5001900US4214,"Congressional District 14 (119th Congress), Pennsylvania",45.3,0.4,43.8,0.7,47.3,0.6
+5001900US4215,"Congressional District 15 (119th Congress), Pennsylvania",42.4,0.3,41.3,0.4,43.9,0.4
+5001900US4216,"Congressional District 16 (119th Congress), Pennsylvania",43.4,0.2,41.8,0.4,44.9,0.3
+5001900US4217,"Congressional District 17 (119th Congress), Pennsylvania",42.8,0.7,41.5,0.9,44.5,0.8
+5001900US4401,"Congressional District 1 (119th Congress), Rhode Island",40.6,0.7,39.4,1.1,41.6,1.3
+5001900US4402,"Congressional District 2 (119th Congress), Rhode Island",41.3,0.6,40.1,1.3,43.6,0.8
+5001900US4501,"Congressional District 1 (119th Congress), South Carolina",41.5,0.5,39.9,0.8,43.1,0.7
+5001900US4502,"Congressional District 2 (119th Congress), South Carolina",40.2,0.5,38.2,0.7,42.0,0.8
+5001900US4503,"Congressional District 3 (119th Congress), South Carolina",41.4,0.6,40.0,0.8,42.6,0.8
+5001900US4504,"Congressional District 4 (119th Congress), South Carolina",38.3,0.6,36.8,0.6,39.7,0.6
+5001900US4505,"Congressional District 5 (119th Congress), South Carolina",40.1,0.5,38.8,0.5,41.6,0.7
+5001900US4506,"Congressional District 6 (119th Congress), South Carolina",37.3,0.8,35.9,0.8,38.9,1.1
+5001900US4507,"Congressional District 7 (119th Congress), South Carolina",46.0,0.4,44.2,0.6,48.1,0.5
+5001900US4600,"Congressional District (at Large) (119th Congress), South Dakota",38.7,0.4,37.7,0.4,39.7,0.5
+5001900US4701,"Congressional District 1 (119th Congress), Tennessee",43.9,0.4,42.9,0.4,44.9,0.5
+5001900US4702,"Congressional District 2 (119th Congress), Tennessee",40.3,0.4,38.8,0.5,41.3,0.4
+5001900US4703,"Congressional District 3 (119th Congress), Tennessee",40.8,0.4,39.5,0.4,42.3,0.5
+5001900US4704,"Congressional District 4 (119th Congress), Tennessee",37.7,0.4,36.3,0.5,39.3,0.5
+5001900US4705,"Congressional District 5 (119th Congress), Tennessee",37.9,0.6,37.4,0.7,38.5,0.9
+5001900US4706,"Congressional District 6 (119th Congress), Tennessee",39.9,0.6,39.2,0.8,40.7,0.9
+5001900US4707,"Congressional District 7 (119th Congress), Tennessee",35.7,0.4,34.7,0.5,36.7,0.6
+5001900US4708,"Congressional District 8 (119th Congress), Tennessee",41.9,0.5,40.4,0.8,43.4,0.8
+5001900US4709,"Congressional District 9 (119th Congress), Tennessee",34.3,0.4,32.7,0.7,36.1,0.6
+5001900US4801,"Congressional District 1 (119th Congress), Texas",38.6,0.4,37.2,0.5,40.0,0.8
+5001900US4802,"Congressional District 2 (119th Congress), Texas",36.5,1.1,34.7,1.2,37.7,0.9
+5001900US4803,"Congressional District 3 (119th Congress), Texas",38.3,0.5,37.7,0.7,38.8,0.7
+5001900US4804,"Congressional District 4 (119th Congress), Texas",38.0,0.7,37.5,0.9,38.6,1.2
+5001900US4805,"Congressional District 5 (119th Congress), Texas",37.0,0.8,36.6,0.9,37.5,1.4
+5001900US4806,"Congressional District 6 (119th Congress), Texas",35.4,0.5,34.9,0.7,35.9,0.7
+5001900US4807,"Congressional District 7 (119th Congress), Texas",35.2,0.8,35.5,0.9,35.0,0.8
+5001900US4808,"Congressional District 8 (119th Congress), Texas",37.3,0.8,36.9,1.0,37.7,1.1
+5001900US4809,"Congressional District 9 (119th Congress), Texas",34.3,0.8,32.9,1.1,35.4,1.1
+5001900US4810,"Congressional District 10 (119th Congress), Texas",37.1,0.7,35.9,0.8,38.3,0.7
+5001900US4811,"Congressional District 11 (119th Congress), Texas",34.2,0.4,33.7,0.9,34.6,0.5
+5001900US4812,"Congressional District 12 (119th Congress), Texas",35.4,0.8,34.8,0.8,36.2,1.0
+5001900US4813,"Congressional District 13 (119th Congress), Texas",35.8,0.5,34.8,0.7,36.6,0.6
+5001900US4814,"Congressional District 14 (119th Congress), Texas",39.1,0.5,38.3,0.7,39.7,0.5
+5001900US4815,"Congressional District 15 (119th Congress), Texas",33.2,0.5,32.5,0.6,33.8,0.6
+5001900US4816,"Congressional District 16 (119th Congress), Texas",34.4,0.3,32.8,0.5,36.1,0.4
+5001900US4817,"Congressional District 17 (119th Congress), Texas",36.7,0.5,35.7,0.8,37.9,1.0
+5001900US4818,"Congressional District 18 (119th Congress), Texas",33.2,0.7,33.4,0.8,33.1,1.0
+5001900US4819,"Congressional District 19 (119th Congress), Texas",34.0,0.4,33.2,0.5,35.1,0.4
+5001900US4820,"Congressional District 20 (119th Congress), Texas",34.1,0.9,33.8,1.1,34.6,0.9
+5001900US4821,"Congressional District 21 (119th Congress), Texas",41.9,0.7,40.4,0.8,43.4,1.1
+5001900US4822,"Congressional District 22 (119th Congress), Texas",38.0,0.8,37.5,1.2,38.4,1.0
+5001900US4823,"Congressional District 23 (119th Congress), Texas",35.0,0.6,33.8,0.7,36.5,0.7
+5001900US4824,"Congressional District 24 (119th Congress), Texas",39.7,0.9,39.0,1.1,40.3,1.0
+5001900US4825,"Congressional District 25 (119th Congress), Texas",38.1,0.7,36.9,1.0,39.4,1.0
+5001900US4826,"Congressional District 26 (119th Congress), Texas",38.8,0.6,38.0,0.7,39.8,0.8
+5001900US4827,"Congressional District 27 (119th Congress), Texas",38.7,0.6,37.7,0.9,39.7,0.8
+5001900US4828,"Congressional District 28 (119th Congress), Texas",33.3,0.7,32.0,0.8,34.6,1.0
+5001900US4829,"Congressional District 29 (119th Congress), Texas",33.3,0.6,33.1,0.8,33.5,0.9
+5001900US4830,"Congressional District 30 (119th Congress), Texas",34.3,0.8,33.4,1.0,35.2,1.3
+5001900US4831,"Congressional District 31 (119th Congress), Texas",37.2,0.5,36.2,0.8,37.9,0.6
+5001900US4832,"Congressional District 32 (119th Congress), Texas",33.1,0.8,32.3,0.8,34.3,1.1
+5001900US4833,"Congressional District 33 (119th Congress), Texas",32.3,0.7,32.1,0.8,32.5,0.9
+5001900US4834,"Congressional District 34 (119th Congress), Texas",32.5,0.6,31.0,0.8,34.2,0.7
+5001900US4835,"Congressional District 35 (119th Congress), Texas",33.3,0.7,33.4,0.9,33.2,0.7
+5001900US4836,"Congressional District 36 (119th Congress), Texas",36.2,0.7,35.0,0.9,37.6,1.5
+5001900US4837,"Congressional District 37 (119th Congress), Texas",35.3,0.5,35.0,0.6,35.8,0.7
+5001900US4838,"Congressional District 38 (119th Congress), Texas",37.8,0.9,36.6,1.2,39.3,1.0
+5001900US4901,"Congressional District 1 (119th Congress), Utah",32.4,0.4,32.0,0.5,32.8,0.6
+5001900US4902,"Congressional District 2 (119th Congress), Utah",34.9,0.5,34.0,0.6,35.6,0.5
+5001900US4903,"Congressional District 3 (119th Congress), Utah",31.4,0.6,30.7,0.7,32.2,0.7
+5001900US4904,"Congressional District 4 (119th Congress), Utah",31.2,0.5,30.8,0.7,31.6,0.6
+5001900US5000,"Congressional District (at Large) (119th Congress), Vermont",43.9,0.3,43.1,0.5,44.8,0.4
+5001900US5101,"Congressional District 1 (119th Congress), Virginia",42.6,0.6,41.4,0.6,43.7,0.6
+5001900US5102,"Congressional District 2 (119th Congress), Virginia",39.9,0.5,38.6,0.5,41.1,0.5
+5001900US5103,"Congressional District 3 (119th Congress), Virginia",35.0,0.3,32.8,0.4,37.5,0.5
+5001900US5104,"Congressional District 4 (119th Congress), Virginia",37.6,0.5,36.5,0.6,38.7,0.6
+5001900US5105,"Congressional District 5 (119th Congress), Virginia",41.8,0.6,40.4,0.9,43.2,0.6
+5001900US5106,"Congressional District 6 (119th Congress), Virginia",41.2,0.6,40.4,0.5,42.6,0.7
+5001900US5107,"Congressional District 7 (119th Congress), Virginia",37.2,0.5,36.5,0.7,37.8,0.5
+5001900US5108,"Congressional District 8 (119th Congress), Virginia",37.6,0.4,37.1,0.5,38.2,0.6
+5001900US5109,"Congressional District 9 (119th Congress), Virginia",43.9,0.4,42.2,0.6,45.6,0.6
+5001900US5110,"Congressional District 10 (119th Congress), Virginia",39.1,0.5,38.5,0.7,39.6,0.6
+5001900US5111,"Congressional District 11 (119th Congress), Virginia",39.6,0.4,38.5,0.7,40.6,0.6
+5001900US5301,"Congressional District 1 (119th Congress), Washington",37.4,0.6,36.8,0.7,38.1,0.7
+5001900US5302,"Congressional District 2 (119th Congress), Washington",40.8,0.5,39.7,0.5,41.8,0.7
+5001900US5303,"Congressional District 3 (119th Congress), Washington",41.0,0.4,39.7,0.6,42.1,0.4
+5001900US5304,"Congressional District 4 (119th Congress), Washington",35.6,0.3,34.5,0.5,36.9,0.5
+5001900US5305,"Congressional District 5 (119th Congress), Washington",38.9,0.4,38.1,0.5,39.8,0.5
+5001900US5306,"Congressional District 6 (119th Congress), Washington",42.3,0.4,40.9,0.7,43.6,0.7
+5001900US5307,"Congressional District 7 (119th Congress), Washington",36.0,0.5,36.0,0.5,35.9,0.7
+5001900US5308,"Congressional District 8 (119th Congress), Washington",40.2,0.7,40.1,0.7,40.3,0.8
+5001900US5309,"Congressional District 9 (119th Congress), Washington",38.2,0.6,37.1,0.8,39.4,0.9
+5001900US5310,"Congressional District 10 (119th Congress), Washington",37.3,0.6,36.0,0.6,38.6,0.6
+5001900US5401,"Congressional District 1 (119th Congress), West Virginia",44.2,0.3,42.9,0.5,45.6,0.4
+5001900US5402,"Congressional District 2 (119th Congress), West Virginia",41.5,0.4,40.3,0.6,42.9,0.5
+5001900US5501,"Congressional District 1 (119th Congress), Wisconsin",41.2,0.6,40.0,0.9,42.3,0.7
+5001900US5502,"Congressional District 2 (119th Congress), Wisconsin",37.4,0.3,36.5,0.3,38.5,0.5
+5001900US5503,"Congressional District 3 (119th Congress), Wisconsin",39.8,0.3,39.1,0.4,40.8,0.6
+5001900US5504,"Congressional District 4 (119th Congress), Wisconsin",34.2,0.5,33.4,0.5,35.1,0.5
+5001900US5505,"Congressional District 5 (119th Congress), Wisconsin",43.7,0.4,42.9,0.5,44.5,0.4
+5001900US5506,"Congressional District 6 (119th Congress), Wisconsin",42.8,0.3,42.0,0.5,43.6,0.6
+5001900US5507,"Congressional District 7 (119th Congress), Wisconsin",45.7,0.3,45.4,0.4,46.0,0.4
+5001900US5508,"Congressional District 8 (119th Congress), Wisconsin",41.6,0.3,40.7,0.3,42.6,0.4
+5001900US5600,"Congressional District (at Large) (119th Congress), Wyoming",40.2,0.4,39.5,0.4,41.0,0.6
+5001900US7298,"Resident Commissioner District (at Large) (119th Congress), Puerto Rico",45.4,0.2,43.4,0.3,47.6,0.2

@@ -23,12 +23,12 @@ Your project starts once the instructor has approved the group and the proposal.
 
 #### Example datasets to start from
 
-To help you get going, Canvas has **10 example datasets for each project**, in the module where each project starts: one page per dataset and one zip with all ten. Each one is a simulated study in psychology or neuroscience (no real people took part). Each comes with a `README.md` that tells the story of the study, explains every column in a codebook, and suggests starter questions.
+To help you get going, Canvas has example datasets for each project, in the module where each project starts: one page per dataset and one zip with all of them. Most are simulated studies in psychology or neuroscience (no real people took part); Project 1 also has one **real, public dataset**, on the age of the U.S. Congress and the people it represents, with two example projects. Each comes with a `README.md` that tells the story of the study, explains every column in a codebook, and suggests starter questions.
 
 - **Project 1:** the datasets and their questions use what tutorials 01–14 teach: cleaning and combining files, reshaping, time series, simulation, resampling tests and confidence intervals, fitting models and regression. They come as they were recorded, so plan time for cleaning.
 - **Project 2:** the datasets add machine learning, neural networks, text, brain data and learning models (tutorials 15–21). Treat them as starting points: for Project 2 we especially hope you will go further, with your own questions, by combining data, or with a public dataset you find.
 
-The starter questions are suggestions, not a checklist. Your group writes its own questions in the proposal. In the proposal, use the dataset folder's GitHub link as its URL.
+The starter questions are suggestions, not a checklist. Your group writes its own questions in the proposal. In the proposal, name the dataset by the title of its Canvas page, for example "Project 1 dataset: <title>", instead of a URL.
 
 #### Analyzing an existing dataset (or sets)
 
