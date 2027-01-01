@@ -24,7 +24,7 @@ These are the rules for any AI agent (Claude Code or another tool) working on Fo
 
 | Repository | Visibility | What it holds | Branches |
 |---|---|---|---|
-| `psychdatascience/FDS-CourseTwo` | **private** (since Dec 31, 2026; students get everything from Canvas) | tutorials, in-class exercises, readings, data, project guidelines and proposal template | one per semester (`2027/spring`, the **default branch**), plus `main` |
+| `psychdatascience/FDS-CourseTwo` | **public**, but not linked from any course material (students get everything from Canvas; never put solutions or student data here) | tutorials, in-class exercises, readings, data, project guidelines and proposal template | one per semester (`2027/spring`, the **default branch**), plus `main` |
 | `psychdatascience/FDS-CourseTwo-syllabus` | private | syllabus builder and docx, semester plans, Canvas material (week-1 survey), these rules | one per semester, plus `main` |
 | `psychdatascience/FDS-solutions` | private | solutions for FDS I and FDS II | `main` only |
 | `psychdatascience/FDS-CourseTwo-media` | private | `VIDEOS.md` (list of course videos) and the Canvas data zip; video files are kept on the instructor's computer in `videos/`, which Git ignores | `main` only |
